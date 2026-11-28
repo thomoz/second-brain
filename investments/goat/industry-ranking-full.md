@@ -2,7 +2,7 @@
 
 Advisor notes only; no trade action is ever suggested here (see SOUL.md). Sourced from Finviz's own Groups performance view (finviz.com/groups.ashx?g=industry&v=140), covering all 144 Finviz industries -- not just the 39 with a dedicated, currently-trading ETF (see industry-ranking.md for that narrower, breakout-gated report). This is a pure informational ranking: no breakout signal, no candidate staging, no WhatsApp alert. Ranked throughout by Perf Week -- the nearest-term read on where money is moving into/out of an industry right now, not a longer trend (see industry-ranking.md for that).
 
-## Run: 2026-11-28
+## Run: 2026-11-29
 
 ## Top 10 Rising (by Perf Week)
 | Rank | Industry | Perf Week | Perf Month | Perf Quarter | Perf Half | Perf Year | Perf YTD |
@@ -26,7 +26,7 @@ Advisor notes only; no trade action is ever suggested here (see SOUL.md). Source
 | 142 | Computer Hardware | -2.91% | -28.36% | -31.10% | -32.52% | +63.99% | +61.90% |
 | 141 | Oil & Gas Refining & Marketing | -1.98% | -16.24% | -6.26% | +31.94% | +71.59% | +88.35% |
 | 140 | Electronic Components | -1.89% | -13.89% | -16.38% | -26.81% | +6.97% | +5.95% |
-| 139 | Semiconductors | -1.77% | -25.21% | -23.07% | -28.17% | +7.20% | +4.43% |
+| 139 | Semiconductors | -1.81% | -25.30% | -23.14% | -28.21% | +7.85% | +4.98% |
 | 138 | Electronics & Computer Distribution | -1.55% | -14.27% | -9.50% | -7.41% | +56.35% | +56.71% |
 | 137 | Solar | -1.54% | -12.74% | -24.29% | -55.33% | -39.08% | -38.98% |
 | 136 | Electrical Equipment & Parts | -1.51% | -21.93% | -24.91% | -40.78% | +6.08% | +8.44% |
@@ -71,14 +71,14 @@ All 144/144 industries, ranked by Perf Week.
 | 32 | Credit Services | +5.44% | +4.28% | +5.41% | +21.06% | +11.27% | +6.52% |
 | 33 | Food Distribution | +5.44% | +5.09% | +2.64% | +15.55% | +19.86% | +24.80% |
 | 34 | Advertising Agencies | +5.38% | +39.66% | +18.82% | -23.94% | -20.51% | -32.22% |
-| 35 | Other Industrial Metals & Mining | +5.19% | -11.70% | -26.92% | -27.46% | +12.10% | +0.86% |
+| 35 | Other Industrial Metals & Mining | +5.19% | -11.70% | -26.91% | -27.45% | +12.12% | +0.89% |
 | 36 | Farm & Heavy Construction Machinery | +5.09% | -9.68% | -17.04% | -16.77% | +9.88% | +10.62% |
 | 37 | Paper & Paper Products | +4.84% | +9.57% | +7.93% | +15.59% | +4.82% | +0.40% |
 | 38 | Broadcasting | +4.67% | +22.88% | +6.67% | +12.33% | -5.79% | -5.67% |
 | 39 | Gambling | +4.63% | -3.66% | -24.01% | -20.46% | -44.91% | -48.96% |
 | 40 | REIT - Residential | +4.63% | +6.46% | -2.46% | -1.03% | +0.71% | -0.05% |
 | 41 | Discount Stores | +4.58% | +12.92% | +24.21% | +17.20% | +27.40% | +24.16% |
-| 42 | Drug Manufacturers - Specialty & Generic | +4.53% | +4.71% | +9.26% | +12.84% | +17.68% | +11.00% |
+| 42 | Drug Manufacturers - Specialty & Generic | +4.53% | +4.71% | +9.26% | +12.83% | +17.70% | +11.00% |
 | 43 | Specialty Chemicals | +4.33% | +2.32% | +1.82% | +3.88% | +18.55% | +18.04% |
 | 44 | Drug Manufacturers - General | +4.32% | +4.84% | +8.74% | +19.53% | +22.58% | +23.96% |
 | 45 | Entertainment | +4.30% | +5.24% | -9.15% | -8.39% | -17.08% | -14.71% |
@@ -94,7 +94,7 @@ All 144/144 industries, ranked by Perf Week.
 | 55 | Uranium | +3.74% | -23.97% | -39.62% | -45.82% | -33.19% | -35.48% |
 | 56 | Apparel Retail | +3.55% | +2.82% | +2.68% | -3.91% | +1.80% | -2.05% |
 | 57 | Auto & Truck Dealerships | +3.52% | +9.95% | -6.00% | -0.09% | +1.00% | -7.34% |
-| 58 | Telecom Services | +3.50% | +9.72% | -4.98% | -5.81% | -2.50% | -2.43% |
+| 58 | Telecom Services | +3.50% | +9.72% | -4.98% | -5.81% | -2.50% | -2.42% |
 | 59 | Confectioners | +3.48% | +9.87% | +6.68% | +6.19% | +13.33% | +18.39% |
 | 60 | Resorts & Casinos | +3.44% | +12.52% | -6.99% | -11.82% | -19.45% | -18.18% |
 | 61 | REIT - Diversified | +3.40% | +5.29% | -6.02% | -11.57% | -8.37% | -6.01% |
@@ -108,7 +108,7 @@ All 144/144 industries, ranked by Perf Week.
 | 69 | REIT - Healthcare Facilities | +3.16% | +9.48% | +2.36% | +13.46% | +16.33% | +25.10% |
 | 70 | Financial Data & Stock Exchanges | +3.12% | +3.58% | +2.91% | +9.36% | +3.37% | +1.21% |
 | 71 | Metal Fabrication | +3.11% | +1.89% | -18.88% | -16.01% | +7.73% | +3.22% |
-| 72 | Personal Services | +3.10% | +1.71% | -2.88% | -3.55% | -20.51% | -20.06% |
+| 72 | Personal Services | +3.10% | +1.70% | -2.88% | -3.50% | -20.43% | -19.99% |
 | 73 | REIT - Industrial | +3.08% | +4.60% | -1.85% | -2.59% | +8.07% | +9.73% |
 | 74 | Packaged Foods | +3.05% | +5.60% | -5.61% | +4.45% | -8.66% | -6.94% |
 | 75 | Insurance - Property & Casualty | +3.03% | +6.49% | +8.80% | +24.96% | +16.95% | +16.28% |
@@ -159,7 +159,7 @@ All 144/144 industries, ranked by Perf Week.
 | 120 | Diagnostics & Research | +0.96% | -5.32% | +7.80% | +33.07% | +12.22% | +18.12% |
 | 121 | Specialty Industrial Machinery | +0.96% | -6.60% | -9.54% | -10.32% | +4.29% | +2.77% |
 | 122 | Real Estate - Diversified | +0.94% | +1.27% | +8.79% | +10.85% | +1.37% | +7.55% |
-| 123 | Engineering & Construction | +0.73% | -5.77% | -12.63% | -26.35% | +0.86% | +3.27% |
+| 123 | Engineering & Construction | +0.73% | -5.78% | -12.65% | -26.42% | +0.44% | +2.88% |
 | 124 | Trucking | +0.65% | -0.12% | -9.69% | -21.23% | +31.47% | +17.38% |
 | 125 | Chemicals | +0.37% | -8.44% | -2.68% | -15.45% | +22.92% | +19.52% |
 | 126 | Marine Shipping | +0.32% | -11.66% | -7.17% | +6.00% | +37.06% | +38.72% |
@@ -168,14 +168,14 @@ All 144/144 industries, ranked by Perf Week.
 | 129 | Internet Retail | +0.13% | -0.83% | -7.53% | -7.24% | -0.86% | -0.41% |
 | 130 | Shell Companies | +0.11% | +0.81% | -0.58% | +1.22% | +2.61% | +2.07% |
 | 131 | Rental & Leasing Services | -0.03% | -4.19% | +1.55% | +2.00% | +18.23% | +15.30% |
-| 132 | Software - Infrastructure | -0.04% | -9.95% | -6.68% | +1.41% | +4.44% | +3.07% |
+| 132 | Software - Infrastructure | -0.04% | -9.95% | -6.68% | +1.42% | +4.44% | +3.07% |
 | 133 | Beverages - Brewers | -0.37% | -0.01% | +0.19% | -2.12% | +20.43% | +17.88% |
 | 134 | REIT - Specialty | -0.38% | -2.57% | -3.97% | -9.36% | +6.67% | +8.16% |
 | 135 | Capital Markets | -1.19% | -9.54% | -21.21% | -17.73% | -6.51% | -11.15% |
 | 136 | Electrical Equipment & Parts | -1.51% | -21.93% | -24.91% | -40.78% | +6.08% | +8.44% |
 | 137 | Solar | -1.54% | -12.74% | -24.29% | -55.33% | -39.08% | -38.98% |
 | 138 | Electronics & Computer Distribution | -1.55% | -14.27% | -9.50% | -7.41% | +56.35% | +56.71% |
-| 139 | Semiconductors | -1.77% | -25.21% | -23.07% | -28.17% | +7.20% | +4.43% |
+| 139 | Semiconductors | -1.81% | -25.30% | -23.14% | -28.21% | +7.85% | +4.98% |
 | 140 | Electronic Components | -1.89% | -13.89% | -16.38% | -26.81% | +6.97% | +5.95% |
 | 141 | Oil & Gas Refining & Marketing | -1.98% | -16.24% | -6.26% | +31.94% | +71.59% | +88.35% |
 | 142 | Computer Hardware | -2.91% | -28.36% | -31.10% | -32.52% | +63.99% | +61.90% |
@@ -183,85 +183,13 @@ All 144/144 industries, ranked by Perf Week.
 | 144 | Semiconductor Equipment & Materials | -3.20% | -20.45% | -26.63% | -28.05% | +29.65% | +20.20% |
 
 ### Rotation Flow
-8 newly rising, 1 newly falling since the prior snapshot (68 still rising, 67 still falling unchanged).
+0 newly rising, 0 newly falling since the prior snapshot (76 still rising, 68 still falling unchanged).
 
-| Ticker | Label | From | To |
-|--------|-------|------|----|
-| Information Technology Services | Information Technology Services | Rising | Falling |
-| Apparel Manufacturing | Apparel Manufacturing | Falling | Rising |
-| Recreational Vehicles | Recreational Vehicles | Falling | Rising |
-| Tools & Accessories | Tools & Accessories | Falling | Rising |
-| Utilities - Regulated Electric | Utilities - Regulated Electric | Falling | Rising |
-| Beverages - Wineries & Distilleries | Beverages - Wineries & Distilleries | Falling | Rising |
-| Oil & Gas Midstream | Oil & Gas Midstream | Falling | Rising |
-| Banks - Diversified | Banks - Diversified | Falling | Rising |
-| Rental & Leasing Services | Rental & Leasing Services | Falling | Rising |
+No transitions since the prior snapshot.
 
 ### Short-Window Flow (1-Week)
-61 newly rising, 0 newly falling since the prior snapshot (69 still rising, 14 still falling unchanged).
+0 newly rising, 0 newly falling since the prior snapshot (130 still rising, 14 still falling unchanged).
 
-| Ticker | Label | From | To |
-|--------|-------|------|----|
-| Silver | Silver | Falling | Rising |
-| Gold | Gold | Falling | Rising |
-| Electronic Gaming & Multimedia | Electronic Gaming & Multimedia | Falling | Rising |
-| Footwear & Accessories | Footwear & Accessories | Falling | Rising |
-| Other Precious Metals & Mining | Other Precious Metals & Mining | Falling | Rising |
-| Pharmaceutical Retailers | Pharmaceutical Retailers | Falling | Rising |
-| Auto Manufacturers | Auto Manufacturers | Falling | Rising |
-| Advertising Agencies | Advertising Agencies | Falling | Rising |
-| Other Industrial Metals & Mining | Other Industrial Metals & Mining | Falling | Rising |
-| Farm & Heavy Construction Machinery | Farm & Heavy Construction Machinery | Falling | Rising |
-| Broadcasting | Broadcasting | Falling | Rising |
-| Gambling | Gambling | Falling | Rising |
-| Healthcare Plans | Healthcare Plans | Falling | Rising |
-| Asset Management | Asset Management | Falling | Rising |
-| Copper | Copper | Falling | Rising |
-| Uranium | Uranium | Falling | Rising |
-| Auto & Truck Dealerships | Auto & Truck Dealerships | Falling | Rising |
-| Resorts & Casinos | Resorts & Casinos | Falling | Rising |
-| Staffing & Employment Services | Staffing & Employment Services | Falling | Rising |
-| Airlines | Airlines | Falling | Rising |
-| Metal Fabrication | Metal Fabrication | Falling | Rising |
-| Luxury Goods | Luxury Goods | Falling | Rising |
-| Railroads | Railroads | Falling | Rising |
-| Industrial Distribution | Industrial Distribution | Falling | Rising |
-| Travel Services | Travel Services | Falling | Rising |
-| Steel | Steel | Falling | Rising |
-| Thermal Coal | Thermal Coal | Falling | Rising |
-| Insurance - Life | Insurance - Life | Falling | Rising |
-| Scientific & Technical Instruments | Scientific & Technical Instruments | Falling | Rising |
-| Specialty Retail | Specialty Retail | Falling | Rising |
-| Business Equipment & Supplies | Business Equipment & Supplies | Falling | Rising |
-| Internet Content & Information | Internet Content & Information | Falling | Rising |
-| Tobacco | Tobacco | Falling | Rising |
-| Textile Manufacturing | Textile Manufacturing | Falling | Rising |
-| Utilities - Regulated Gas | Utilities - Regulated Gas | Falling | Rising |
-| REIT - Hotel & Motel | REIT - Hotel & Motel | Falling | Rising |
-| Education & Training Services | Education & Training Services | Falling | Rising |
-| Aluminum | Aluminum | Falling | Rising |
-| Lodging | Lodging | Falling | Rising |
-| Tools & Accessories | Tools & Accessories | Falling | Rising |
-| Health Information Services | Health Information Services | Falling | Rising |
-| Oil & Gas Equipment & Services | Oil & Gas Equipment & Services | Falling | Rising |
-| Beverages - Non-Alcoholic | Beverages - Non-Alcoholic | Falling | Rising |
-| Utilities - Renewable | Utilities - Renewable | Falling | Rising |
-| Integrated Freight & Logistics | Integrated Freight & Logistics | Falling | Rising |
-| Oil & Gas Midstream | Oil & Gas Midstream | Falling | Rising |
-| Software - Application | Software - Application | Falling | Rising |
-| Leisure | Leisure | Falling | Rising |
-| Communication Equipment | Communication Equipment | Falling | Rising |
-| Oil & Gas Integrated | Oil & Gas Integrated | Falling | Rising |
-| Banks - Diversified | Banks - Diversified | Falling | Rising |
-| Diagnostics & Research | Diagnostics & Research | Falling | Rising |
-| Specialty Industrial Machinery | Specialty Industrial Machinery | Falling | Rising |
-| Real Estate - Diversified | Real Estate - Diversified | Falling | Rising |
-| Engineering & Construction | Engineering & Construction | Falling | Rising |
-| Trucking | Trucking | Falling | Rising |
-| Chemicals | Chemicals | Falling | Rising |
-| Marine Shipping | Marine Shipping | Falling | Rising |
-| Aerospace & Defense | Aerospace & Defense | Falling | Rising |
-| Farm Products | Farm Products | Falling | Rising |
-| Internet Retail | Internet Retail | Falling | Rising |
+No transitions since the prior snapshot.
 
-Last auto-generated: 2026-11-28.
+Last auto-generated: 2026-11-29.
