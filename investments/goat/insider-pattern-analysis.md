@@ -51,4 +51,4 @@ Among filings whose 7-day move already confirmed the signal, what fraction still
 
 n=3419: 69% still confirmed direction at 30/90d, avg excess return -6.4%
 
-Last auto-generated: 2026-11-29 08:50 AEDT.
+Last auto-generated: 2026-11-30 08:50 AEDT.
