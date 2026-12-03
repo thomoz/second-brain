@@ -4,34 +4,35 @@ What this is: 14 historical market-crash warning markers, checked daily so an ea
 
 Auto-generated daily -- overwritten every run. Advisor notes only; no trade action is ever suggested here (see SOUL.md). Per-marker source: investments/my-trader/14-signals-crash-warning-handoff.md.
 
-## Run: 2026-12-03
+## Run: 2026-12-04
 
 ## Hot Company Watchlist (shared input for markers 1-4, 8, 10-13)
 Dynamically recomputed every run from currently-rising GICS sectors + S&P 500 mega-cap constituents -- never hardcoded to a fixed ticker list.
 
 | Rank | Ticker | Sector | Market Cap |
 |------|--------|--------|------------|
-| 1 | AMZN | Consumer Discretionary | $2838B |
-| 2 | TSLA | Consumer Discretionary | $1678B |
-| 3 | LLY | Health Care | $1256B |
-| 4 | WMT | Consumer Staples | $1003B |
-| 5 | JNJ | Health Care | $644B |
-| 6 | ABBV | Health Care | $506B |
-| 7 | COST | Consumer Staples | $483B |
-| 8 | KO | Consumer Staples | $407B |
-| 9 | PG | Consumer Staples | $404B |
-| 10 | HD | Consumer Discretionary | $356B |
+| 1 | AMZN | Consumer Discretionary | $2798B |
+| 2 | TSLA | Consumer Discretionary | $1679B |
+| 3 | LLY | Health Care | $1239B |
+| 4 | WMT | Consumer Staples | $998B |
+| 5 | JNJ | Health Care | $636B |
+| 6 | ABBV | Health Care | $505B |
+| 7 | COST | Consumer Staples | $485B |
+| 8 | KO | Consumer Staples | $408B |
+| 9 | PG | Consumer Staples | $406B |
+| 10 | HD | Consumer Discretionary | $354B |
 
 ## Markers
 
 | # | Marker | Status | Detail |
 |---|--------|--------|--------|
 | 1 | Record debt issuance, hot sector (AMZN) | flag | AMZN: 9 debt-prospectus filing(s) in the trailing 180d (own 730d average: 4.4/period) -- counts filing events, not dollar principal |
-| 1 | Record debt issuance, hot sector (TSLA) | ok | TSLA: 0 debt-prospectus filing(s) in the trailing 180d (own 730d average: 0.0/period) -- counts filing events, not dollar principal |
 | 1 | Record debt issuance, hot sector (LLY) | ok | LLY: 0 debt-prospectus filing(s) in the trailing 180d (own 730d average: 2.2/period) -- counts filing events, not dollar principal |
 | 1 | Record debt issuance, hot sector (WMT) | flag | WMT: 6 debt-prospectus filing(s) in the trailing 180d (own 730d average: 3.0/period) -- counts filing events, not dollar principal |
 | 1 | Record debt issuance, hot sector (JNJ) | ok | JNJ: 0 debt-prospectus filing(s) in the trailing 180d (own 730d average: 1.5/period) -- counts filing events, not dollar principal |
 | 1 | Record debt issuance, hot sector (ABBV) | ok | ABBV: 3 debt-prospectus filing(s) in the trailing 180d (own 730d average: 2.5/period) -- counts filing events, not dollar principal |
+| 1 | Record debt issuance, hot sector (COST) | ok | COST: 0 debt-prospectus filing(s) in the trailing 180d (own 730d average: 0.0/period) -- counts filing events, not dollar principal |
+| 1 | Record debt issuance, hot sector (KO) | ok | KO: 0 debt-prospectus filing(s) in the trailing 180d (own 730d average: 0.0/period) -- counts filing events, not dollar principal |
 | 1 | Record debt issuance, hot sector (PG) | ok | PG: 8 debt-prospectus filing(s) in the trailing 180d (own 730d average: 4.7/period) -- counts filing events, not dollar principal |
 | 1 | Record debt issuance, hot sector (HD) | ok | HD: 0 debt-prospectus filing(s) in the trailing 180d (own 730d average: 0.7/period) -- counts filing events, not dollar principal |
 | 2 | Debt moves off balance sheet (AMZN) | ok | AMZN: $164.9B uncommenced lease commitments (+0.0% since last filing, 10-Q filed 2026-10-30) |
@@ -47,24 +48,24 @@ Dynamically recomputed every run from currently-rising GICS sectors + S&P 500 me
 | 4 | Capex outruns cash flow (PG) | ok | PG: Free Cash Flow $+15.1B, Capital Expenditure $4.4B (period ending 2026-06-30) |
 | 4 | Capex outruns cash flow (HD) | ok | HD: Free Cash Flow $+12.6B, Capital Expenditure $3.7B (period ending 2026-01-31) |
 | 5 | Margin debt YoY growth | ok | Margin debt $1.45T as of 2026-10-01, +22.4% YoY vs 2025-10-01 |
-| 6 | Record IPO/equity issuance | ok | S-1 (intent to register): 135 filing(s) in the trailing 30d vs 189 in the same window a year ago (0.71x); 424B4 (priced IPO): 20 filing(s) in the trailing 30d vs 46 in the same window a year ago (0.43x) |
-| 7 | Retail piles into leverage | ok | Equity put/call ratio 0.56 (z=-0.54 vs trailing 88d mean 0.60) -- options positioning proxy, not the video's ETF/fund-flow mechanism |
-| 8 | Insider selling (AMZN) | flag | AMZN: $450,112,196 sold vs $0 bought, trailing 365 days |
+| 6 | Record IPO/equity issuance | ok | S-1 (intent to register): 133 filing(s) in the trailing 30d vs 199 in the same window a year ago (0.67x); 424B4 (priced IPO): 23 filing(s) (no prior-year comparison available) |
+| 7 | Retail piles into leverage | ok | Equity put/call ratio 0.55 (z=-0.66 vs trailing 88d mean 0.60) -- options positioning proxy, not the video's ETF/fund-flow mechanism |
+| 8 | Insider selling (AMZN) | flag | AMZN: $449,783,666 sold vs $0 bought, trailing 365 days |
 | 8 | Insider selling (TSLA) | flag | TSLA: $87,688,429 sold vs $0 bought, trailing 365 days |
 | 8 | Insider selling (LLY) | flag | LLY: $15,798,026 sold vs $0 bought, trailing 365 days |
-| 8 | Insider selling (WMT) | flag | WMT: $2,533,181,508 sold vs $0 bought, trailing 365 days |
+| 8 | Insider selling (WMT) | flag | WMT: $2,533,597,967 sold vs $0 bought, trailing 365 days |
 | 8 | Insider selling (JNJ) | flag | JNJ: $154,384,808 sold vs $0 bought, trailing 365 days |
 | 8 | Insider selling (ABBV) | flag | ABBV: $30,847,936 sold vs $0 bought, trailing 365 days |
 | 8 | Insider selling (COST) | flag | COST: $13,466,818 sold vs $0 bought, trailing 365 days |
 | 8 | Insider selling (KO) | flag | KO: $265,409,298 sold vs $0 bought, trailing 365 days |
 | 8 | Insider selling (PG) | flag | PG: $93,911,490 sold vs $0 bought, trailing 365 days |
 | 8 | Insider selling (HD) | flag | HD: $18,593,454 sold vs $0 bought, trailing 365 days |
-| 9 | The Super Bowl signal | unknown | Next Super Bowl is 2027-02-14 (74 day(s) away) -- ad-share content is not automatable, nothing to check yet |
-| 10 | Most-valuable-company milestone | flag | AMZN is the largest company in the current hot-sector watchlist ($2.84T, most recently crossed the $2.5T rung) |
-| 11 | Regulators sound the alarm | flag | SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations (https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations) |
+| 9 | The Super Bowl signal | unknown | Next Super Bowl is 2027-02-14 (73 day(s) away) -- ad-share content is not automatable, nothing to check yet |
+| 10 | Most-valuable-company milestone | flag | AMZN is the largest company in the current hot-sector watchlist ($2.80T, most recently crossed the $2.5T rung) |
+| 11 | Regulators sound the alarm | ok | No new matching regulator statements this run. |
 | 12 | Credit turns in the hot sector while broad market stays calm (AMZN) | unknown | AMZN: bond CUSIP 023135EA0 found, but no live or manually-entered yield reading available -- run `record-bond-yield AMZN <yield_pct>` |
 | 12 | Credit turns in the hot sector while broad market stays calm (JNJ) | unknown | JNJ: bond CUSIP 478160CY8 found, but no live or manually-entered yield reading available -- run `record-bond-yield JNJ <yield_pct>` |
 | 12 | Credit turns in the hot sector while broad market stays calm (ABBV) | unknown | ABBV: bond CUSIP 00287YDR7 found, but no live or manually-entered yield reading available -- run `record-bond-yield ABBV <yield_pct>` |
 | 12 | Credit turns in the hot sector while broad market stays calm (HD) | unknown | HD: bond CUSIP 437076CX8 found, but no live or manually-entered yield reading available -- run `record-bond-yield HD <yield_pct>` |
 | 13 | Funding markets start choking | flag | CP-Treasury spread (DCPN3M-DTB3) 0.11pp (z=1.05 vs trailing 365d); corroborating stress index(es) elevated: STLFSI4=-0.143 (z=2.31), NFCI=-0.407 (z=2.72) |
-| 14 | High-yield credit spread streak | ok | ICE BofA US HY OAS at 3.51pp (as of 2026-12-01); 9 consecutive day(s) at/above 3.5pp (needs 21 to flag) -- WATCH: within 0.3pp of the flag threshold (WATCH) |
+| 14 | High-yield credit spread streak | ok | ICE BofA US HY OAS at 3.48pp (as of 2026-12-02); 0 consecutive day(s) at/above 3.5pp (needs 21 to flag) -- WATCH: within 0.3pp of the flag threshold (WATCH) |
