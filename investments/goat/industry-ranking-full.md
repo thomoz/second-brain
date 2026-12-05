@@ -2,7 +2,7 @@
 
 Advisor notes only; no trade action is ever suggested here (see SOUL.md). Sourced from Finviz's own Groups performance view (finviz.com/groups.ashx?g=industry&v=140), covering all 144 Finviz industries -- not just the 39 with a dedicated, currently-trading ETF (see industry-ranking.md for that narrower, breakout-gated report). This is a pure informational ranking: no breakout signal, no candidate staging, no WhatsApp alert. Ranked throughout by Perf Week -- the nearest-term read on where money is moving into/out of an industry right now, not a longer trend (see industry-ranking.md for that).
 
-## Run: 2026-12-05
+## Run: 2026-12-06
 
 ## Top 10 Rising (by Perf Week)
 | Rank | Industry | Perf Week | Perf Month | Perf Quarter | Perf Half | Perf Year | Perf YTD |
@@ -21,7 +21,7 @@ Advisor notes only; no trade action is ever suggested here (see SOUL.md). Source
 ## Bottom 10 Falling (by Perf Week)
 | Rank | Industry | Perf Week | Perf Month | Perf Quarter | Perf Half | Perf Year | Perf YTD |
 |------|----------|--- | --- | --- | --- | --- | ---|
-| 144 | Department Stores | -8.03% | -10.98% | -6.02% | +2.03% | -7.36% | -1.12% |
+| 144 | Department Stores | -8.01% | -10.95% | -6.01% | +2.06% | -7.36% | -1.11% |
 | 143 | Resorts & Casinos | -6.76% | -5.77% | -11.36% | -19.27% | -25.48% | -23.71% |
 | 142 | Thermal Coal | -6.48% | -6.82% | -24.31% | -21.13% | -17.08% | -18.66% |
 | 141 | Footwear & Accessories | -6.26% | -12.89% | -2.74% | -15.23% | -33.93% | -32.81% |
@@ -49,10 +49,10 @@ All 144/144 industries, ranked by Perf Week.
 | 10 | Oil & Gas Refining & Marketing | +5.15% | -4.83% | -6.04% | +33.46% | +77.73% | +98.06% |
 | 11 | Utilities - Independent Power Producers | +4.98% | +5.67% | -14.09% | -11.06% | -31.25% | -27.81% |
 | 12 | Other Precious Metals & Mining | +4.93% | -9.89% | -30.80% | -15.64% | -21.62% | -27.22% |
-| 13 | Copper | +4.87% | -13.61% | -23.41% | -11.85% | +17.07% | +8.74% |
+| 13 | Copper | +4.87% | -13.61% | -23.42% | -11.86% | +17.06% | +8.73% |
 | 14 | Electronic Components | +4.76% | -2.65% | -15.25% | -20.56% | +10.70% | +10.99% |
 | 15 | Gold | +4.69% | -1.35% | -15.56% | +4.95% | +6.07% | -0.60% |
-| 16 | Trucking | +4.57% | +0.92% | -4.89% | -21.39% | +25.68% | +22.75% |
+| 16 | Trucking | +4.58% | +0.92% | -4.85% | -21.34% | +25.74% | +22.81% |
 | 17 | Information Technology Services | +4.46% | +1.69% | +11.36% | +5.94% | -14.77% | -13.65% |
 | 18 | Oil & Gas Midstream | +4.45% | +3.88% | -1.52% | +2.17% | +22.96% | +24.09% |
 | 19 | Marine Shipping | +4.25% | +0.28% | -6.54% | +8.91% | +39.05% | +44.60% |
@@ -61,7 +61,7 @@ All 144/144 industries, ranked by Perf Week.
 | 22 | Steel | +4.01% | -1.03% | -7.19% | -3.37% | +38.51% | +37.22% |
 | 23 | Specialty Industrial Machinery | +3.96% | -1.32% | -5.75% | -5.59% | +6.99% | +7.08% |
 | 24 | Furnishings, Fixtures & Appliances | +3.95% | +4.93% | +16.06% | +40.22% | +23.30% | +25.57% |
-| 25 | Other Industrial Metals & Mining | +3.66% | -5.64% | -22.36% | -18.86% | +8.28% | +4.57% |
+| 25 | Other Industrial Metals & Mining | +3.67% | -5.65% | -22.38% | -18.86% | +8.27% | +4.57% |
 | 26 | Beverages - Wineries & Distilleries | +3.48% | +5.23% | +16.35% | +9.01% | -4.58% | +1.17% |
 | 27 | Health Information Services | +3.19% | -9.39% | +4.55% | +40.24% | +11.71% | +20.69% |
 | 28 | Textile Manufacturing | +3.13% | -5.13% | +6.84% | +1.86% | +36.33% | +30.12% |
@@ -120,7 +120,7 @@ All 144/144 industries, ranked by Perf Week.
 | 81 | Beverages - Brewers | -0.21% | -3.93% | -0.91% | -1.03% | +18.58% | +17.63% |
 | 82 | Insurance - Diversified | -0.21% | -0.32% | +12.58% | +17.09% | +14.64% | +14.01% |
 | 83 | Gambling | -0.26% | -11.91% | -22.60% | -22.57% | -48.10% | -49.09% |
-| 84 | Publishing | -0.30% | +1.19% | +5.71% | -0.73% | +20.67% | +14.76% |
+| 84 | Publishing | -0.30% | +1.19% | +5.71% | -0.73% | +20.66% | +14.76% |
 | 85 | Utilities - Regulated Water | -0.36% | +4.94% | +6.00% | +14.08% | +13.26% | +16.35% |
 | 86 | Building Materials | -0.51% | -2.61% | +1.91% | -5.98% | -10.35% | -11.69% |
 | 87 | Internet Retail | -0.57% | -6.08% | -4.92% | -0.15% | -2.78% | -0.98% |
@@ -152,7 +152,7 @@ All 144/144 industries, ranked by Perf Week.
 | 113 | Packaging & Containers | -1.85% | -4.64% | -0.70% | +11.98% | +9.44% | +6.51% |
 | 114 | Confectioners | -1.88% | -0.52% | +7.01% | +4.44% | +12.97% | +16.16% |
 | 115 | Airports & Air Services | -1.90% | -7.45% | -4.94% | -16.83% | -28.90% | -30.50% |
-| 116 | Medical Devices | -2.03% | -5.79% | +2.40% | +12.49% | -12.64% | -10.60% |
+| 116 | Medical Devices | -2.03% | -5.76% | +2.41% | +12.48% | -12.67% | -10.64% |
 | 117 | Insurance - Life | -2.06% | -4.35% | -3.51% | +7.20% | +11.38% | +8.21% |
 | 118 | Real Estate Services | -2.10% | -3.40% | -4.36% | +4.28% | -19.96% | -18.36% |
 | 119 | Medical Care Facilities | -2.14% | -5.11% | +10.26% | +26.21% | +12.81% | +15.63% |
@@ -180,54 +180,16 @@ All 144/144 industries, ranked by Perf Week.
 | 141 | Footwear & Accessories | -6.26% | -12.89% | -2.74% | -15.23% | -33.93% | -32.81% |
 | 142 | Thermal Coal | -6.48% | -6.82% | -24.31% | -21.13% | -17.08% | -18.66% |
 | 143 | Resorts & Casinos | -6.76% | -5.77% | -11.36% | -19.27% | -25.48% | -23.71% |
-| 144 | Department Stores | -8.03% | -10.98% | -6.02% | +2.03% | -7.36% | -1.12% |
+| 144 | Department Stores | -8.01% | -10.95% | -6.01% | +2.06% | -7.36% | -1.11% |
 
 ### Rotation Flow
-7 newly rising, 1 newly falling since the prior snapshot (72 still rising, 64 still falling unchanged).
+0 newly rising, 0 newly falling since the prior snapshot (79 still rising, 65 still falling unchanged).
 
-| Ticker | Label | From | To |
-|--------|-------|------|----|
-| Gold | Gold | Falling | Rising |
-| Textile Manufacturing | Textile Manufacturing | Falling | Rising |
-| Oil & Gas E&P | Oil & Gas E&P | Falling | Rising |
-| Electronic Gaming & Multimedia | Electronic Gaming & Multimedia | Falling | Rising |
-| Utilities - Regulated Gas | Utilities - Regulated Gas | Rising | Falling |
-| Recreational Vehicles | Recreational Vehicles | Falling | Rising |
-| Residential Construction | Residential Construction | Falling | Rising |
-| Department Stores | Department Stores | Falling | Rising |
+No transitions since the prior snapshot.
 
 ### Short-Window Flow (1-Week)
-6 newly rising, 22 newly falling since the prior snapshot (70 still rising, 46 still falling unchanged).
+0 newly rising, 0 newly falling since the prior snapshot (76 still rising, 68 still falling unchanged).
 
-| Ticker | Label | From | To |
-|--------|-------|------|----|
-| Consulting Services | Consulting Services | Falling | Rising |
-| Drug Manufacturers - General | Drug Manufacturers - General | Falling | Rising |
-| REIT - Residential | REIT - Residential | Falling | Rising |
-| Mortgage Finance | Mortgage Finance | Falling | Rising |
-| REIT - Industrial | REIT - Industrial | Falling | Rising |
-| Grocery Stores | Grocery Stores | Falling | Rising |
-| Asset Management | Asset Management | Rising | Falling |
-| Entertainment | Entertainment | Rising | Falling |
-| Shell Companies | Shell Companies | Rising | Falling |
-| Chemicals | Chemicals | Rising | Falling |
-| Gambling | Gambling | Rising | Falling |
-| Utilities - Regulated Water | Utilities - Regulated Water | Rising | Falling |
-| Building Materials | Building Materials | Rising | Falling |
-| Internet Retail | Internet Retail | Rising | Falling |
-| Credit Services | Credit Services | Rising | Falling |
-| Solar | Solar | Rising | Falling |
-| Luxury Goods | Luxury Goods | Rising | Falling |
-| Telecom Services | Telecom Services | Rising | Falling |
-| Capital Markets | Capital Markets | Rising | Falling |
-| Oil & Gas Drilling | Oil & Gas Drilling | Rising | Falling |
-| Farm Products | Farm Products | Rising | Falling |
-| Banks - Diversified | Banks - Diversified | Rising | Falling |
-| Real Estate - Diversified | Real Estate - Diversified | Rising | Falling |
-| Advertising Agencies | Advertising Agencies | Rising | Falling |
-| Airlines | Airlines | Rising | Falling |
-| Software - Infrastructure | Software - Infrastructure | Rising | Falling |
-| Coking Coal | Coking Coal | Rising | Falling |
-| Financial Conglomerates | Financial Conglomerates | Rising | Falling |
+No transitions since the prior snapshot.
 
-Last auto-generated: 2026-12-05.
+Last auto-generated: 2026-12-06.
