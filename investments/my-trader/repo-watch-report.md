@@ -4,7 +4,7 @@ What this is: polls the NY Fed's public Repo Operations API every 6 hours for Re
 
 ## Run: 2026-12-07
 
-Trailing 3-day Repo total: $0.00B
+Trailing 3-day Repo total: $3.62B
 
 | Date | Term | Amount Accepted |
 |------|------|------------------|
@@ -20,8 +20,6 @@ Trailing 3-day Repo total: $0.00B
 | 2026-11-30 | Overnight | $24.75B |
 
 ### New Alerts This Run
-- **2026-12-01** (Overnight) -- $34.01B accepted
-- **2026-11-30** (Overnight) -- $24.75B accepted
-- **2026-11-30** (Overnight) -- $16.92B accepted
+No new alert-worthy operations this run.
 
 Last auto-generated: 2026-12-07.
