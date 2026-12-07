@@ -13,7 +13,7 @@ No CPI/PPI/jobs releases scheduled in the next 48 hours.
 ### Holdings (this run)
 
 **AG** (None, No strategic bucket assigned yet)
-40.0264 @ avg $20.98 | now $12.62 | P&L $-334.62 (-39.8%) | 5.2% of tracked portfolio
+40.0264 @ avg $20.98 | now $12.62 | P&L $-334.62 (-39.8%) | 5.1% of tracked portfolio
 Bottom line: 1 opportunity signal(s) (opportunity), no active flags.
 - OPEN ALERT (earnings_watch_trend, since 2026-11-07): EPS estimate down 7.2% over the trailing 30 days (0.93 -> 0.86); corroborating: 2 analyst downward revisions vs 1 upward in the last 30 days
 - OPEN ALERT (earnings_watch_guidance, since 2026-09-17): First Majestic’s most recent reported quarter showed a meaningful consensus miss, and while 2026 production guidance was raised, management also raised AISC and capital-spending guidance, which could pressure margins/free cash flow versus expectations. I did not find demand-softening commentary or monthly operating metrics indicating a slowdown. (Q2 2026 adjusted EPS missed consensus: $0.21 vs. $0.25, and revenue missed: about $415.5M vs. $496M consensus (MarketBeat/TipRanks).; Company raised 2026 production guidance, but also raised 2026 AISC guidance to $27.69-$28.77/AgEq oz from $26.15-$27.91 and lifted capex guidance 47% to $318M-$344M from $213M-$236M (First Majestic July 2026 release: https://firstmajestic.com/investors/news-releases/first-majestic-reports-q2-2026-production-results-announces-updated-2026-production-and-cost-guidance-and-q2-conference-call-details).; Q2 costs rose year over year: cash costs +20% and AISC +22%; management cited Mexican peso strength, higher contractor/haulage/maintenance/reagent costs, royalties/taxes, and temporary disruptions at Los Gatos and San Dimas, though the disruptions were described as resolved (SEC Q2 release: https://www.sec.gov/Archives/edgar/data/1308648/000162828026050781/ag-2026q2financialnrxex995.htm).)
@@ -49,26 +49,25 @@ Bottom line: Nothing notable this run.
 - [unknown] going_concern: No market data available
 
 **CYL.AX** (None, No strategic bucket assigned yet)
-200.0 @ avg $5.86 | now $4.57 | P&L $-257.05 (-22.0%) | 9.3% of tracked portfolio
+200.0 @ avg $5.86 | now $4.75 | P&L $-221.05 (-18.9%) | 9.6% of tracked portfolio
 Bottom line: 1 opportunity signal(s) (opportunity), no active flags.
-- OPEN ALERT (earnings_watch_trend, since 2026-11-01): EPS estimate down 19.3% over the trailing 30 days (1.01 -> 0.81); corroborating: 2 analyst downward revisions vs 0 upward in the last 30 days
 - OPEN ALERT (earnings_watch_guidance, since 2026-10-25): Management’s September commentary indicates timing risk to the production growth ramp, potentially weakening near-term earnings versus the earlier trajectory. FY26 profit also missed one broker’s estimate, although recent quarterly production strengthened. (At the 28 September 2026 Mining Forum, the CEO targeted 200,000oz annual production over the next two years and cautioned that development timing would move around, indicating risk of a slower ramp: [management presentation](https://americas.miningforum.com/webcasts/2026/catalyst-metals-cyl).; FNArena’s 2 September broker summary reported FY26 NPAT of A$171m, 12% below Canaccord Genuity’s estimate because of higher depreciation; this was a full-year miss, not a verified quarterly consensus miss: [broker summary](https://fnarena.com/stock-price-analysis/gold-silver/CYL/).; Offsetting evidence: June-quarter production reached a record 31,886oz, and FY26 production met guidance. No fresh guidance cut or monthly/weekly operating slowdown was verified: [quarterly report summary](https://www.fool.com.au/2026/07/31/catalyst-metals-posts-record-gold-output-drives-strong-cash-growth/).)
 - [info] company_profile: Catalyst Metals Limited engages in the mineral exploration and evaluation in Australia. The company explores for gold and silver deposits.
 - [info] dividend: No dividend history
-- [ok] valuation: PE 7.1 at/below cheap threshold (12.0) -- lower is generally cheaper (10/10 — excellent)
+- [ok] valuation: PE 7.4 at/below cheap threshold (12.0) -- lower is generally cheaper (10/10 — excellent)
 - [ok] balance_sheet: Debt/Equity 3.7 -- lower is generally safer (10/10 — excellent), Current Ratio 3.02 -- higher is generally safer, up to a point (10/10 — excellent) — within thresholds
 - [info] fx: AUD-denominated, no FX exposure
 - [unknown] concentration: Berkshire: Berkshire 13F holdings list not populated (manual data entry required). Sector: Basic Materials is 13.9% of holdings value
 - [ok] sector_risk: No known active geopolitical flashpoint for this sector/industry
-- [interesting] opportunity: Graham [PE 7.1 x P/B 1.70 = 12.2, below 22.5]; Lynch [PEG 0.04 at/below 1.0 — growth at a reasonable price]; Buffett/Smith [ROE 29.2% at/above 15.0% (10/10 — excellent), not richly valued]; Marks/Neilson [down -33.6% over 3 months with no other flags — possible overreaction, not a fundamental problem] (4 independent signals) (you already hold this — reads as an add-to-position signal, not a new-buy signal)
-- [info] price_action: 1mo +30.9%, 3mo -33.6%
+- [interesting] opportunity: Graham [PE 7.4 x P/B 1.77 = 13.1, below 22.5]; Lynch [PEG 0.04 at/below 1.0 — growth at a reasonable price]; Buffett/Smith [ROE 29.2% at/above 15.0% (10/10 — excellent), not richly valued]; Marks/Neilson [down -28.0% over 3 months with no other flags — possible overreaction, not a fundamental problem] (4 independent signals) (you already hold this — reads as an add-to-position signal, not a new-buy signal)
+- [info] price_action: 1mo +7.0%, 3mo -28.0%
 - [info] crash_resilience: 2008 financial crisis -85.0%; Dec 2018 correction -15.4%; COVID crash (2020) -40.1%; 2022 bear market -49.8%
-- [info] technical_levels: Price $4.57 vs 50DMA $4.73 (below, -3.4%); 150DMA $5.53 (below, -17.3%); 200DMA $5.78 (below, -21.0%)
+- [info] technical_levels: Price $4.75 vs 50DMA $4.71 (above, +0.8%); 150DMA $5.52 (below, -14.0%); 200DMA $5.77 (below, -17.6%)
 - [ok] going_concern: Free Cash Flow positive ($14M) -- cash-generative, no bankruptcy/cash-runway risk from this signal
 
 **GOLD.AX** (None, No strategic bucket assigned yet)
-20.0 @ avg $59.31 | now $50.81 | P&L $-170.05 (-14.3%) | 10.4% of tracked portfolio
-Bottom line: 1 opportunity signal(s) (opportunity), no active flags.
+20.0 @ avg $59.31 | now $52.32 | P&L $-139.85 (-11.8%) | 10.6% of tracked portfolio
+Bottom line: Nothing notable this run.
 Open alerts: none
 - [unknown] company_profile: No business summary available
 - [info] dividend: No dividend history
@@ -77,15 +76,15 @@ Open alerts: none
 - [info] fx: AUD-denominated, no FX exposure
 - [unknown] concentration: Berkshire: Berkshire 13F holdings list not populated (manual data entry required). Sector: No sector data for candidate
 - [ok] sector_risk: No known active geopolitical flashpoint for this sector/industry
-- [interesting] opportunity: Marks/Neilson [down -10.4% over 3 months with no other flags — possible overreaction, not a fundamental problem] (you already hold this — reads as an add-to-position signal, not a new-buy signal)
-- [info] price_action: 1mo -1.8%, 3mo -10.4%
+- [ok] opportunity: No standout positive signal this run
+- [info] price_action: 1mo -4.3%, 3mo -6.0%
 - [info] crash_resilience: 2008 financial crisis -7.2%; Dec 2018 correction -0.2%; COVID crash (2020) -1.6%; 2022 bear market -13.4%
-- [info] technical_levels: Price $50.81 vs 50DMA $52.66 (below, -3.5%); 150DMA $54.71 (below, -7.1%); 200DMA $56.61 (below, -10.3%)
+- [info] technical_levels: Price $52.32 vs 50DMA $52.62 (below, -0.6%); 150DMA $54.66 (below, -4.3%); 200DMA $56.54 (below, -7.5%)
 - [unknown] going_concern: Total Cash and/or Free Cash Flow unavailable -- cannot assess bankruptcy/cash-runway risk
 
 **GXLD.AX** (None, No strategic bucket assigned yet)
-25.0 @ avg $61.82 | now $55.46 | P&L $-159.06 (-10.3%) | 14.2% of tracked portfolio
-Bottom line: 1 opportunity signal(s) (opportunity), no active flags.
+25.0 @ avg $61.82 | now $57.04 | P&L $-119.56 (-7.7%) | 14.4% of tracked portfolio
+Bottom line: Nothing notable this run.
 Open alerts: none
 - [unknown] company_profile: No business summary available
 - [info] dividend: No dividend history
@@ -95,10 +94,10 @@ Open alerts: none
 - [unknown] concentration: Berkshire: Berkshire 13F holdings list not populated (manual data entry required). Sector: No sector data for candidate
 - [ok] sector_risk: No known active geopolitical flashpoint for this sector/industry
 - [info] etf_mechanics: Expense ratio unavailable, AUM $759,208,192
-- [interesting] opportunity: Marks/Neilson [down -10.3% over 3 months with no other flags — possible overreaction, not a fundamental problem] (you already hold this — reads as an add-to-position signal, not a new-buy signal)
-- [info] price_action: 1mo -2.0%, 3mo -10.3%
+- [ok] opportunity: No standout positive signal this run
+- [info] price_action: 1mo -4.3%, 3mo -5.9%
 - [info] crash_resilience: No historical crash-window data available (likely IPO'd after all tracked windows)
-- [info] technical_levels: Price $55.46 vs 50DMA $57.47 (below, -3.5%); 150DMA $59.64 (below, -7.0%); 200DMA $61.71 (below, -10.1%)
+- [info] technical_levels: Price $57.04 vs 50DMA $57.42 (below, -0.7%); 150DMA $59.58 (below, -4.3%); 200DMA $61.63 (below, -7.5%)
 - [unknown] going_concern: Total Cash and/or Free Cash Flow unavailable -- cannot assess bankruptcy/cash-runway risk
 
 **LLY** (Eli Lilly & Co, Long-term hold — never timed, dips are expected and not a reason to act alone)
@@ -119,7 +118,7 @@ Bottom line: 1 flag(s) active (valuation) — worth a look.
 - [ok] going_concern: Free Cash Flow positive ($9,344M) -- cash-generative, no bankruptcy/cash-runway risk from this signal
 
 **LULU** (lululemon athletica inc., Long-term hold — never timed, dips are expected and not a reason to act alone)
-22.0 @ avg $113.22 | now $102.56 | P&L $-234.41 (-9.4%) | 23.0% of tracked portfolio
+22.0 @ avg $113.22 | now $102.56 | P&L $-234.41 (-9.4%) | 22.8% of tracked portfolio
 Bottom line: 1 opportunity signal(s) (opportunity), no active flags.
 - OPEN ALERT (earnings_watch_guidance, since 2026-09-17): Material deterioration signals found: lululemon’s Sep. 3, 2026 Q2 release cut FY2026 revenue/EPS guidance well below prior guidance, reported a revenue miss, and showed worsening comps/traffic pressure. Management commentary pointed to pressured traffic, negative conversion, inconsistent product launches, weaker brand sentiment in North America/China, and Q3 revenue expected down 10%-11%. (FY2026 revenue guide cut to $10.35B-$10.50B from $11.00B-$11.15B; EPS guide cut to $9.48-$9.73 from $10.95-$11.15. Source: https://corporate.lululemon.com/newsroom/press-releases/2026/09-03-2026-210528733; Q2 revenue of about $2.42B missed consensus of about $2.46B; comparable sales fell 9% reported/10% constant currency, with Americas comps down 12%. Sources: https://corporate.lululemon.com/newsroom/press-releases/2026/09-03-2026-210528733 and https://www.marketbeat.com/earnings/reports/2026-9-3-lululemon-athletica-inc-stock/; Management said Q3 began slowly and guided Q3 revenue down 10%-11%; commentary cited traffic pressure, negative conversion, inconsistent product response, China brand-sentiment issues, leggings down about 20%, and accessories down 13%. Source: https://www.fool.com/earnings/call-transcripts/2026/09/09/lululemon-lulu-q2-2026-earnings-call-transcript/)
 - [info] company_profile: lululemon athletica inc., together with its subsidiaries, designs, distributes, and retails technical athletic apparel, footwear, and accessories for women and men under the lululemon brand in the United States, Canada, Mexico, China, Hong Kong, Taiwan, Macau, Greece, and internationally. It offers pants, shorts, tops, and jackets for athletic activities, such as yoga, running, training, and ot...
@@ -138,6 +137,7 @@ Bottom line: 1 opportunity signal(s) (opportunity), no active flags.
 **LYV** (Live Nation Entertainment Inc, Long-term hold — never timed, dips are expected and not a reason to act alone)
 0.4 @ avg $167.29 | now $191.65 | P&L +$9.75 (+14.6%) | 0.8% of tracked portfolio
 Bottom line: 2 flag(s) active (valuation, balance_sheet) — worth a look.
+- OPEN ALERT (earnings_watch_guidance, since 2026-12-06): At its November 10 investor presentation, LYV projected $40–50 million of additional venue pre-opening costs in 2027, creating a potential earnings headwind for estimates that omit this increase. This is a cost-pressure signal rather than demand deterioration: Q3 beat estimates, and management maintained or raised operating growth expectations. (Management expects 2027 venue pre-opening costs to increase $40–50 million, explicitly noting the impact on analysts' annual models. [Investor presentation transcript](https://equibles.com/stocks/lyv/documents/4299f349-7ce7-44e7-8e2b-095dd763bfcb); Management acknowledged flat profit per fan in 2026, citing venue pre-opening costs and marketing spending for next year's shows. [Investor presentation transcript](https://equibles.com/stocks/lyv/documents/4299f349-7ce7-44e7-8e2b-095dd763bfcb); No latest-quarter earnings miss: Q3 EPS of $1.69 exceeded $1.50 consensus; revenue of $10.11 billion exceeded $9.60 billion consensus. [Earnings comparison](https://www.marketbeat.com/stocks/NYSE/LYV/earnings/); No guidance cut or monthly demand slowdown identified: October ticket sales rose over 20%; full-year Concerts and Sponsorship AOI growth remained double-digit, while Ticketing AOI growth was expected at high single digits. [Q3 release](https://news.livenationentertainment.com/news/live-nation-entertainment-reports-third-quarter-2026-results))
 - OPEN ALERT (balance_sheet, since 2026-11-04): Debt/Equity 620.2 >= 150.0 -- lower is generally safer (0/10 — poor); Current Ratio 0.85 <= 1.0 -- higher is generally safer, up to a point (0/10 — poor)
 - OPEN ALERT (valuation, since 2026-11-04): PE 94.0 above rich threshold (35.0) -- lower is generally cheaper (0/10 — poor)
 - [info] company_profile: Live Nation Entertainment, Inc. operates as a live entertainment company worldwide.
@@ -154,7 +154,7 @@ Bottom line: 2 flag(s) active (valuation, balance_sheet) — worth a look.
 - [ok] going_concern: Free Cash Flow positive ($1,278M) -- cash-generative, no bankruptcy/cash-runway risk from this signal
 
 **PDD** (None, No strategic bucket assigned yet)
-10.0 @ avg $92.53 | now $83.94 | P&L $-85.94 (-9.3%) | 8.6% of tracked portfolio
+10.0 @ avg $92.53 | now $83.94 | P&L $-85.94 (-9.3%) | 8.5% of tracked portfolio
 Bottom line: 1 opportunity signal(s) (opportunity), no active flags.
 - OPEN ALERT (earnings_watch_guidance, since 2026-09-17): PDD’s most recent quarter showed a revenue miss, profit decline, and management commentary pointing to heavier ecosystem investments, intense competition, regulatory/trade challenges, and lower cross-border fulfillment efficiency/higher costs in affected markets. I found no company guidance cut or published monthly operating metric slowdown, but the Q2 miss and commentary are material deterioration signals. (Q2 2026 revenue of RMB112.4B/$16.6B missed consensus estimates, while non-GAAP EPS beat.; Q2 net income fell 12% YoY and non-GAAP net income fell 13% YoY despite 8% revenue growth; non-GAAP operating margin narrowed to 26% from 27%.; Management said competition remained intense and that platform/ecosystem investments partly weighed on performance.; Management said the first-party brand rollout over the prior six months was slower than expected due to external factors.; Management noted evolving trade/regulatory conditions and said affected cross-border orders face lower fulfillment efficiency and higher costs.)
 - [info] company_profile: PDD Holdings Inc., a multinational commerce group that owns and operates a portfolio of businesses. The company operates Pinduoduo platform, which provides various product categories and interactive shopping experiences; and Temu, an online platform, which enables merchants to streamline their manufacturing and commercial operations.
@@ -171,8 +171,8 @@ Bottom line: 1 opportunity signal(s) (opportunity), no active flags.
 - [ok] going_concern: Free Cash Flow positive ($55,054M) -- cash-generative, no bankruptcy/cash-runway risk from this signal
 
 **PMGOLD.AX** (None, Gold tactical — timed sleeve, evaluate against your entry thesis)
-50.0 @ avg $62.06 | now $17.94 | P&L $-2,206.18 (-71.1%) | 9.2% of tracked portfolio
-Bottom line: 1 opportunity signal(s) (opportunity), no active flags.
+50.0 @ avg $62.06 | now $17.94 | P&L $-2,206.18 (-71.1%) | 9.1% of tracked portfolio
+Bottom line: Nothing notable this run.
 Open alerts: none
 - [unknown] company_profile: No business summary available
 - [info] dividend: No dividend history
@@ -182,14 +182,14 @@ Open alerts: none
 - [unknown] concentration: Berkshire: Berkshire 13F holdings list not populated (manual data entry required). Sector: No sector data for candidate
 - [ok] sector_risk: No known active geopolitical flashpoint for this sector/industry
 - [info] etf_mechanics: Expense ratio unavailable, AUM $2,219,378,944
-- [interesting] opportunity: Marks/Neilson [down -10.3% over 3 months with no other flags — possible overreaction, not a fundamental problem] (you already hold this — reads as an add-to-position signal, not a new-buy signal)
-- [info] price_action: 1mo -2.0%, 3mo -10.3%
+- [ok] opportunity: No standout positive signal this run
+- [info] price_action: 1mo -7.0%, 3mo -8.7%
 - [info] crash_resilience: Dec 2018 correction +0.0%; COVID crash (2020) +0.0%; 2022 bear market -13.1%
 - [info] technical_levels: Price $55.24 vs 50DMA $57.24 (below, -3.5%); 150DMA $59.43 (below, -7.1%); 200DMA $61.49 (below, -10.2%)
 - [unknown] going_concern: Total Cash and/or Free Cash Flow unavailable -- cannot assess bankruptcy/cash-runway risk
 
 **SILJ** (None, No strategic bucket assigned yet)
-25.0 @ avg $32.27 | now $22.61 | P&L $-241.59 (-29.9%) | 5.8% of tracked portfolio
+25.0 @ avg $32.27 | now $22.61 | P&L $-241.59 (-29.9%) | 5.7% of tracked portfolio
 Bottom line: 1 flag(s) active (dividend) — worth a look.
 - OPEN ALERT (dividend, since 2026-11-04): Dividend declined -23.2% vs prior 12 months
 - OPEN ALERT (earnings_watch_guidance, since 2026-09-17): Recent top SILJ holdings show several earnings-risk signals: Coeur and Aya missed Q2 consensus, SSR Mining missed estimates with higher sustaining capital, and Hecla cut Keno Hill production guidance despite better consolidated costs. These are operational/estimate-risk items rather than broad end-demand deterioration, but they are material enough to watch for weaker-than-expected fund constituent earnings. (Coeur Mining, a top SILJ holding, missed Q2 EPS/revenue estimates and lowered 2026 production guidance for New Afton and Rainy River while raising capex guidance: https://www.coeur.com/investors/news/news-details/2026/Coeur-Reports-Second-Quarter-2026-Results/default.aspx; Aya Gold & Silver missed Q2 profit and sales expectations, with EPS and revenue below consensus despite record operational performance: https://www.investing.com/news/transcripts/earnings-call-transcript-aya-gold--silver-misses-q2-2026-profit-and-sales-targets-93CH-4861224; SSR Mining missed Q2 estimates, reported AISC/cost pressure, and raised sustaining capital guidance while keeping full-year production guidance intact: https://www.investing.com/equities/silver-standard-resources-earnings; Hecla lowered Keno Hill 2026 silver production guidance to 2.2-2.6 Moz from 2.9-3.2 Moz and narrowed total silver production guidance, partly offset by lower cost guidance: https://www.sec.gov/Archives/edgar/data/719413/000119312526333077/hl-ex99_1.htm)
@@ -208,7 +208,7 @@ Bottom line: 1 flag(s) active (dividend) — worth a look.
 - [unknown] going_concern: Total Cash and/or Free Cash Flow unavailable -- cannot assess bankruptcy/cash-runway risk
 
 **SOFI** (None, No strategic bucket assigned yet)
-50.0 @ avg $19.01 | now $12.94 | P&L $-303.33 (-31.9%) | 6.6% of tracked portfolio
+50.0 @ avg $19.01 | now $12.94 | P&L $-303.33 (-31.9%) | 6.5% of tracked portfolio
 Bottom line: 1 flag(s) active (going_concern) — worth a look.
 - OPEN ALERT (going_concern, since 2026-11-04): BANKRUPTCY RISK: Cash $2,810M / burn ~$333M per month (annual FCF) = ~8.4 months of runway at the current rate -- more runway is safer (0/10 — poor), inside the standard one-year going-concern horizon -- will likely need to raise capital, cut spending, or sell assets soon
 - [info] company_profile: SoFi Technologies, Inc. provides various financial services in the United States, Latin America, Canada, and Hong Kong.
@@ -225,7 +225,7 @@ Bottom line: 1 flag(s) active (going_concern) — worth a look.
 - [flag] going_concern: BANKRUPTCY RISK: Cash $2,846M / burn ~$333M per month (annual FCF) = ~8.6 months of runway at the current rate -- more runway is safer (0/10 — poor), inside the standard one-year going-concern horizon -- will likely need to raise capital, cut spending, or sell assets soon
 
 **UBER** (None, No strategic bucket assigned yet)
-10.0 @ avg $79.08 | now $64.56 | P&L $-145.16 (-18.4%) | 6.6% of tracked portfolio
+10.0 @ avg $79.08 | now $64.56 | P&L $-145.16 (-18.4%) | 6.5% of tracked portfolio
 Bottom line: 1 flag(s) active (valuation) — worth a look.
 - OPEN ALERT (earnings_watch_trend, since 2026-11-08): EPS estimate down 17.3% over the trailing 30 days (3.18 -> 2.63); corroborating: 3 analyst downward revisions vs 1 upward in the last 30 days
 - OPEN ALERT (valuation, since 2026-11-05): PE 40.5 above rich threshold (35.0) -- lower is generally cheaper (0/10 — poor)
@@ -246,7 +246,6 @@ Bottom line: 1 flag(s) active (valuation) — worth a look.
 **V** (Visa Inc (Class A), Long-term hold — never timed, dips are expected and not a reason to act alone)
 0.1002 @ avg $318.47 | now $430.97 | P&L +$11.27 (+35.3%) | 0.4% of tracked portfolio
 Bottom line: 1 flag(s) active (balance_sheet) — worth a look.
-- OPEN ALERT (earnings_watch_guidance, since 2026-12-06): Visa's October 27 outlook signaled near-term results below then-current expectations: implied fiscal Q1 revenue of approximately $12.00 billion and EPS of $3.57 compared with consensus of $12.23 billion and $3.63. This was initial guidance rather than a cut; the latest reported quarter beat consensus, and operating metrics did not indicate weakening demand. (Fiscal Q1 guidance implied revenue approximately 1.9% and EPS approximately 1.7% below consensus at issuance. [Source](https://delta.earningswhispers.com/epsdetails/V/202609); Management expects faster client-incentive growth in FY2027 as approximately 25% of payments volume comes up for renewal, weighing on net revenue growth. [Source](https://www.fool.com/earnings/call-transcripts/2026/10/28/visa-v-q4-2026-earnings-call-transcript/); Offsetting evidence: Q4 adjusted EPS of $3.48 beat $3.44 consensus; through October 21, U.S. payments volume grew 10%, cross-border volume excluding intra-Europe grew 15%, and processed transactions grew 10%. [Results](https://www.investing.com/equities/visa-inc-earnings), [operating update](https://www.fool.com/earnings/call-transcripts/2026/10/28/visa-v-q4-2026-earnings-call-transcript/))
 - OPEN ALERT (balance_sheet, since 2026-11-04): Current Ratio 0.96 <= 1.0 -- higher is generally safer, up to a point (0/10 — poor)
 - [info] company_profile: Visa Inc. operates as a payments technology company in the United States and internationally.
 - [ok] dividend: Dividend grew 14.3% vs prior 12 months
@@ -265,7 +264,7 @@ Bottom line: 1 flag(s) active (balance_sheet) — worth a look.
 No new material changes.
 
 ### All Open Alerts
-- **V** (holdings) — earnings_watch_guidance: Visa's October 27 outlook signaled near-term results below then-current expectations: implied fiscal Q1 revenue of approximately $12.00 billion and EPS of $3.57 compared with consensus of $12.23 billion and $3.63. This was initial guidance rather than a cut; the latest reported quarter beat consensus, and operating metrics did not indicate weakening demand. (Fiscal Q1 guidance implied revenue approximately 1.9% and EPS approximately 1.7% below consensus at issuance. [Source](https://delta.earningswhispers.com/epsdetails/V/202609); Management expects faster client-incentive growth in FY2027 as approximately 25% of payments volume comes up for renewal, weighing on net revenue growth. [Source](https://www.fool.com/earnings/call-transcripts/2026/10/28/visa-v-q4-2026-earnings-call-transcript/); Offsetting evidence: Q4 adjusted EPS of $3.48 beat $3.44 consensus; through October 21, U.S. payments volume grew 10%, cross-border volume excluding intra-Europe grew 15%, and processed transactions grew 10%. [Results](https://www.investing.com/equities/visa-inc-earnings), [operating update](https://www.fool.com/earnings/call-transcripts/2026/10/28/visa-v-q4-2026-earnings-call-transcript/)) (first flagged 2026-12-06)
+- **LYV** (holdings) — earnings_watch_guidance: At its November 10 investor presentation, LYV projected $40–50 million of additional venue pre-opening costs in 2027, creating a potential earnings headwind for estimates that omit this increase. This is a cost-pressure signal rather than demand deterioration: Q3 beat estimates, and management maintained or raised operating growth expectations. (Management expects 2027 venue pre-opening costs to increase $40–50 million, explicitly noting the impact on analysts' annual models. [Investor presentation transcript](https://equibles.com/stocks/lyv/documents/4299f349-7ce7-44e7-8e2b-095dd763bfcb); Management acknowledged flat profit per fan in 2026, citing venue pre-opening costs and marketing spending for next year's shows. [Investor presentation transcript](https://equibles.com/stocks/lyv/documents/4299f349-7ce7-44e7-8e2b-095dd763bfcb); No latest-quarter earnings miss: Q3 EPS of $1.69 exceeded $1.50 consensus; revenue of $10.11 billion exceeded $9.60 billion consensus. [Earnings comparison](https://www.marketbeat.com/stocks/NYSE/LYV/earnings/); No guidance cut or monthly demand slowdown identified: October ticket sales rose over 20%; full-year Concerts and Sponsorship AOI growth remained double-digit, while Ticketing AOI growth was expected at high single digits. [Q3 release](https://news.livenationentertainment.com/news/live-nation-entertainment-reports-third-quarter-2026-results)) (first flagged 2026-12-06)
 - **BMS** (holdings) — earnings_watch_guidance: Bristol Myers Squibb’s October 29 Q3 report revealed continuing Cobenfy launch weakness: sales missed expectations for a second consecutive quarter, and management identified patient-start and repeat-prescribing problems. This suggests downside risk to product forecasts, although companywide revenue guidance increased and the EPS guidance cut reflected acquisition-related charges. (Cobenfy Q3 sales were $57 million versus approximately $68 million expected; prescriptions increased only 3%–4% sequentially. [Source](https://www.fiercepharma.com/pharma/bms-cobenfys-performance-called-under-question-amid-q3-beat); Management said new patient starts and repeat prescribing need improvement; gastrointestinal side effects complicate titration to effective doses. Inventory reductions also affected sales, with normalization expected in Q4. [Earnings call](https://stockanalysis.com/stocks/bmy/transcripts/660055-q3-2026/); FY2026 revenue guidance rose to $49.75–$50.25 billion. EPS guidance fell from $6.75–$7.00 to $6.35–$6.55 because of acquired R&D/licensing impacts; gross-margin guidance was unchanged. [Company release](https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/a2026q3ex991-filing.htm); No separate public monthly or weekly operating release establishing a broader slowdown was found.) (first flagged 2026-12-05)
 - **VRTX** (watchlist) — valuation: PE 35.2 above rich threshold (35.0) -- lower is generally cheaper (0/10 — poor) (first flagged 2026-12-04)
 - **TBIL** (watchlist) — dividend: Dividend declined -10.5% vs prior 12 months (first flagged 2026-12-02)
@@ -332,7 +331,6 @@ No new material changes.
 - **LYV** (holdings) — valuation: PE 94.0 above rich threshold (35.0) -- lower is generally cheaper (0/10 — poor) (first flagged 2026-11-04)
 - **LLY** (holdings) — valuation: PE 45.7 above rich threshold (35.0) -- lower is generally cheaper (0/10 — poor) (first flagged 2026-11-04)
 - **UBER** (holdings) — earnings_watch_guidance: A modest current downside signal emerged on October 28: BofA reduced its Q4 bookings and earnings forecasts, citing potential fuel-cost pressure. No company guidance cut or broad management warning of weakening demand was found; Q3 results are scheduled for November 4. (BofA lowered Q4 gross bookings estimates to $64.55 billion from $65.13 billion and adjusted EPS to $0.99 from $1.01, flagging elevated gasoline prices as a potential margin risk while expecting Q3 bookings to meet consensus. [Source](https://finance.yahoo.com/markets/stocks/articles/uber-poised-line-quarterly-gross-192319218.html); The latest reported quarter, Q2, had a small revenue miss: $14.19 billion versus approximately $14.24 billion expected; adjusted EPS essentially met expectations. This alone does not establish material deterioration. [Source](https://www.marketbeat.com/earnings/reports/2026-8-5-uber-technologies-inc-stock/); Management attributed Q2 trip-growth moderation to Brazilian driver-supply constraints, reported early Q3 improvement, and expected no profitability impact. No material slowdown was identified in available recent monthly or weekly operating disclosures. [Source](https://investor.uber.com/files/doc_earnings/2026/q2/transcript/Uber-Q2-26-Prepared-Remarks.pdf)) (first flagged 2026-11-03)
-- **CYL.AX** (holdings) — earnings_watch_trend: EPS estimate down 19.3% over the trailing 30 days (1.01 -> 0.81); corroborating: 2 analyst downward revisions vs 0 upward in the last 30 days (first flagged 2026-11-01)
 - **CYL.AX** (holdings) — earnings_watch_guidance: Management’s September commentary indicates timing risk to the production growth ramp, potentially weakening near-term earnings versus the earlier trajectory. FY26 profit also missed one broker’s estimate, although recent quarterly production strengthened. (At the 28 September 2026 Mining Forum, the CEO targeted 200,000oz annual production over the next two years and cautioned that development timing would move around, indicating risk of a slower ramp: [management presentation](https://americas.miningforum.com/webcasts/2026/catalyst-metals-cyl).; FNArena’s 2 September broker summary reported FY26 NPAT of A$171m, 12% below Canaccord Genuity’s estimate because of higher depreciation; this was a full-year miss, not a verified quarterly consensus miss: [broker summary](https://fnarena.com/stock-price-analysis/gold-silver/CYL/).; Offsetting evidence: June-quarter production reached a record 31,886oz, and FY26 production met guidance. No fresh guidance cut or monthly/weekly operating slowdown was verified: [quarterly report summary](https://www.fool.com.au/2026/07/31/catalyst-metals-posts-record-gold-output-drives-strong-cash-growth/).) (first flagged 2026-10-25)
 - **MACRO** (macro) — consumer_sentiment: UMich consumer sentiment at 48.1 (as of 2026-09-01), at/below the 50 stress threshold — readings this low have historically coincided with households pulling back on spending (first flagged 2026-10-23)
 - **MACRO** (macro) — real_yields: 10Y real yield +2.76% (as of 2026-10-21), above the 2.0% threshold -- elevated real yields historically pressure gold hard (first flagged 2026-10-22)
@@ -346,7 +344,7 @@ No new material changes.
 - **MACRO** (macro) — uk_cpi: UK headline CPI 3.1% YoY (reference month 2026-08-01), outside the 1-3% tolerance band around the BoE's 2% target — inflation running hotter than the BoE's comfort zone (first flagged 2026-09-16)
 
 ### Watchlist Opportunities (this run)
-- **3750.HK** — Lynch [PEG 0.27 at/below 1.0 — growth at a reasonable price]; Buffett/Smith [ROE 24.4% at/above 15.0% (10/10 — excellent), not richly valued]; Marks/Neilson [down -47.3% over 3 months with no other flags — possible overreaction, not a fundamental problem] (3 independent signals)
+- **3750.HK** — Lynch [PEG 0.27 at/below 1.0 — growth at a reasonable price]; Buffett/Smith [ROE 24.4% at/above 15.0% (10/10 — excellent), not richly valued]; Marks/Neilson [down -45.4% over 3 months with no other flags — possible overreaction, not a fundamental problem] (3 independent signals)
 - **AEM** — Lynch [PEG 0.41 at/below 1.0 — growth at a reasonable price]; Buffett/Smith [ROE 23.2% at/above 15.0% (10/10 — excellent), not richly valued] (2 independent signals)
 - **ARKQ** — Marks/Neilson [down -17.2% over 3 months with no other flags — possible overreaction, not a fundamental problem]
 - **ASML** — Buffett/Smith [ROE 65.6% at/above 15.0% (10/10 — excellent), not richly valued]; Marks/Neilson [down -24.9% over 3 months with no other flags — possible overreaction, not a fundamental problem] (2 independent signals)
@@ -376,21 +374,19 @@ No new material changes.
 - **NHF.AX** — Buffett/Smith [ROE 16.4% at/above 15.0% (10/10 — excellent), not richly valued]
 - **NU** — Lynch [PEG 0.13 at/below 1.0 — growth at a reasonable price]; Buffett/Smith [ROE 31.5% at/above 15.0% (10/10 — excellent), not richly valued]; Marks/Neilson [down -21.8% over 3 months with no other flags — possible overreaction, not a fundamental problem] (3 independent signals)
 - **PDD** — Graham [PE 9.3 x P/B 1.66 = 15.4, below 22.5]; Lynch [PEG 0.37 at/below 1.0 — growth at a reasonable price]; Buffett/Smith [ROE 21.3% at/above 15.0% (10/10 — excellent), not richly valued] (3 independent signals)
-- **PMGOLD** — Marks/Neilson [down -10.3% over 3 months with no other flags — possible overreaction, not a fundamental problem]
-- **PMGOLD** — Marks/Neilson [down -10.3% over 3 months with no other flags — possible overreaction, not a fundamental problem]
 - **RACE** — Crash-discount fit [ROE 43.8% at/above 15.0% (10/10 — excellent), but currently rich (PE 36.6) — quality worth watching for a crash-driven discount rather than buying at today's price]
 - **SHOP** — Crash-discount fit [ROE 16.8% at/above 15.0% (10/10 — excellent), but currently rich (PE 86.9) — quality worth watching for a crash-driven discount rather than buying at today's price]
 - **SII.TO** — Lynch [PEG 0.78 at/below 1.0 — growth at a reasonable price]; Buffett/Smith [ROE 29.1% at/above 15.0% (10/10 — excellent), not richly valued]; Marks/Neilson [down -16.5% over 3 months with no other flags — possible overreaction, not a fundamental problem] (3 independent signals)
 - **STNG** — Graham [PE 4.0 x P/B 0.94 = 3.8, below 22.5]; Lynch [PEG 0.12 at/below 1.0 — growth at a reasonable price]; Buffett/Smith [ROE 27.6% at/above 15.0% (10/10 — excellent), not richly valued] (3 independent signals)
 - **VGT** — Marks/Neilson [down -12.9% over 3 months with no other flags — possible overreaction, not a fundamental problem]
 - **VRTX** — Crash-discount fit [ROE 20.8% at/above 15.0% (10/10 — excellent), but currently rich (PE 35.2) — quality worth watching for a crash-driven discount rather than buying at today's price]
-- **XMET** — Marks/Neilson [down -25.5% over 3 months with no other flags — possible overreaction, not a fundamental problem]
+- **XMET** — Marks/Neilson [down -24.0% over 3 months with no other flags — possible overreaction, not a fundamental problem]
 
 ### Macro Indicators (this run)
 - **move_index** [ok] — MOVE index (bond market volatility) at 90.4, below the flag threshold
 - **housing_affordability** [ok] — Housing price-to-income ratio at 4.5x (price as of 2026-07-01, income as of 2025-01-01, higher = less affordable)
 - **consumer_sentiment** [flag] — UMich consumer sentiment at 48.0 (as of 2026-10-01), at/below the 50 stress threshold — readings this low have historically coincided with households pulling back on spending
-- **recession_signal** [ok] — 10Y-2Y spread +0.22pp (as of 2026-12-04), recession probability 1.2% (as of 2026-10-01) — higher probability means the market is pricing more chance of a downturn within the next year; 10Y-3M spread +0.67pp (as of 2026-12-04)
+- **recession_signal** [ok] — 10Y-2Y spread +0.22pp (as of 2026-12-04), recession probability 1.2% (as of 2026-10-01) — higher probability means the market is pricing more chance of a downturn within the next year; 10Y-3M spread +0.67pp (as of 2026-12-04); bear steepener (long rates rising — inflation/debt-concern driven, historically the more concerning pattern)
 - **inflation_expectations** [ok] — 10Y breakeven 2.11% (as of 2026-12-04), 5Y5Y forward 2.10% (as of 2026-12-04) — breakevens reflect market demand for inflation protection, not a literal CPI forecast; a wide gap between the 10Y breakeven and the 5Y5Y forward often signals a short-term supply shock rather than durable inflation
 - **credit_spreads** [ok] — ICE BofA US HY OAS at 3.48pp (as of 2026-12-03, tighter = less credit stress priced in)
 - **australia_cpi** [flag] — Australia headline CPI 4.9% YoY (reference month 2026-10-01), outside the RBA's 2-3% target band — inflation running hotter than the RBA's comfort zone
@@ -398,8 +394,8 @@ No new material changes.
 - **uk_cpi** [flag] — UK headline CPI 3.6% YoY (reference month 2026-10-01), outside the 1-3% tolerance band around the BoE's 2% target — inflation running hotter than the BoE's comfort zone
 - **real_yields** [flag] — 10Y real yield +2.95% (as of 2026-12-03), above the 2.0% threshold -- elevated real yields historically pressure gold hard
 - **dollar_index** [ok] — Broad USD index 124.0, +1.7% over the past 30 days
-- **gold_trend** [info] — GC=F $3,783 (50DMA $3,984, 200DMA $4,384, -13.7% from 200DMA); crossed below 200DMA on 2026-09-04 at $4,477, no cross back since; PMGOLD $55.24 AUD; AUD/USD 3mo move -8.6%
-- **gold_silver_ratio** [flag] — Gold/silver ratio at 82.0, at/above the 80 historical-extreme-high level — gold is expensive relative to silver, a level some see as a mean-reversion setup (contested signal)
+- **gold_trend** [info] — GC=F $3,792 (50DMA $3,973, 200DMA $4,377, -13.4% from 200DMA); crossed below 200DMA on 2026-09-04 at $4,477, no cross back since; PMGOLD $55.24 AUD; AUD/USD 3mo move -8.6%
+- **gold_silver_ratio** [flag] — Gold/silver ratio at 82.4, at/above the 80 historical-extreme-high level — gold is expensive relative to silver, a level some see as a mean-reversion setup (contested signal)
 - **vix** [ok] — VIX at 21.7, below the flag threshold
 
 ### Gold Outlook

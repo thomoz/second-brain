@@ -6,9 +6,9 @@ Auto-generated from the shared database by my-trader — edits here are overwrit
 |--------|------|-----|-----------|-----------|-----------------|--------|
 | AG |  | 40.0264 | $505.13 | $20.98 | $-334.62 | unassigned |
 | BMS |  | 250.0 | — | $2.32 | — | unassigned |
-| CYL.AX |  | 200.0 | $914.00 | $5.86 | $-257.05 | unassigned |
-| GOLD.AX |  | 20.0 | $1,016.20 | $59.31 | $-170.05 | unassigned |
-| GXLD.AX |  | 25.0 | $1,386.50 | $61.82 | $-159.06 | unassigned |
+| CYL.AX |  | 200.0 | $950.00 | $5.86 | $-221.05 | unassigned |
+| GOLD.AX |  | 20.0 | $1,046.40 | $59.31 | $-139.85 | unassigned |
+| GXLD.AX |  | 25.0 | $1,426.00 | $61.82 | $-119.56 | unassigned |
 | LLY | Eli Lilly & Co | 0.0001 | $0.14 | $1,148.00 | +$0.03 | 1 |
 | LULU | lululemon athletica inc. | 22.0 | $2,256.32 | $113.22 | $-234.41 | 1 |
 | LYV | Live Nation Entertainment Inc | 0.4 | $76.66 | $167.29 | +$9.75 | 1 |
