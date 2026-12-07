@@ -5,7 +5,7 @@ Six packages share `investments/briefs-finance/data/investments.db` (VPS-only si
 **my-trader**, **briefs-finance**, **goat**, **fourteen-crash-signals-daily-check**,
 **superinvestor-filings**, **ai-resistant-moat-scanner**.
 
-Last updated 2026-11-04 (Price Check added) — update this file whenever a tool's
+Last updated 2026-12-07 (Repo Watch added) — update this file whenever a tool's
 schedule, command, or output path changes; it isn't regenerated automatically.
 
 ## Daily Read
@@ -31,6 +31,7 @@ Freshest reports worth actually opening most days:
 | [investments/ai-resistant-moat-scanner/moat-candidates-pending-review.md](ai-resistant-moat-scanner/moat-candidates-pending-review.md) | AI-Resistant Moat Scan (daily, 23:30 UTC) | [→](#ai-moat-scan) |
 | [investments/my-trader/earnings-watch-report.md](my-trader/earnings-watch-report.md) | Earnings Deterioration Watch (daily, 23:55 UTC) | [→](#earnings-watch) |
 | [investments/my-trader/price-check-report.md](my-trader/price-check-report.md) | Price Check — ad-hoc ticker/target-price watch list (every 4 hours) | [→](#price-check) |
+| [investments/my-trader/repo-watch-report.md](my-trader/repo-watch-report.md) | Repo Watch — NY Fed Repo (liquidity-injection) operations (every 6 hours) | [→](#repo-watch) |
 
 Staging files (only worth checking when you want to review pending candidates, not a
 daily habit): `investments/my-trader/synced-candidates-pending-review.md`,
@@ -60,6 +61,7 @@ alerts/discoveries as they fire — these files are for batch review, not discov
 | <a id="ai-moat-scan"></a>[↑](#daily-read) **AI-Resistant Moat Scan** ([details + tuning ↓](#ai-moat-scan-how)) | Ranks US-listed firms by how AI-durable their embedded-software moat is (Salesforce-style lock-in). Scores 1/5 of a Finviz sector-screen → industry-allow-list universe (rotating by date) + all seed names + all staged names; blended 0–100 (50% quant yfinance margins/Rule-of-40/revenue-durability, 50% an LLM 6-part rubric against the latest 10-K, cached per accession). Stages fresh names ≥ 80 into `moat_pending_candidates`, one WhatsApp + toast "AI-Resistant Moat Alert" on a fresh name, silent on zero. Advisor notes only. | VPS systemd (`second-brain-ai-moat-scan.timer`) | Daily, 23:30 UTC (after the 22:45 Goat Heartbeat) | `moat-scan-report.md` (full ranked table) + `moat-candidates-pending-review.md` (fresh ≥ 80) |
 | <a id="earnings-watch"></a>[↑](#daily-read) **Earnings Deterioration Watch** | Daily early-warning check on **holdings only** (never watchlist) for signs earnings may be deteriorating before the next 10-Q/10-K confirms it — analyst estimate-revision trend (daily-recorded `yfinance` eps_trend/estimate/revisions history), earnings-relevant SEC 8-Ks (Item-code allowlist filter before any document fetch), and a guidance/management-commentary web search. Also wired as an always-on opt-in check into `find --ticker X`. Advisor notes only, never a sell verdict. | VPS systemd (`second-brain-mytrader-earnings-watch.timer`) | Daily, 23:55 UTC (after the 23:50 Goat Hated Industries Scan) | `investments/my-trader/earnings-watch-report.md` |
 | <a id="price-check"></a>[↑](#daily-read) **Price Check** | Tracks `investments/my-trader/price-check-list.md` — a plain hand-edited table (Ticker / Target Price / Name) you edit directly or ask Claude to edit for you. Every run re-syncs the DB from that file (add/remove/change a row there, it's picked up next run — no separate CLI add/remove step). Direction-agnostic: pings WhatsApp the moment a tracked ticker's price crosses its target in either direction, every time it crosses (not a one-time alert like the breakout scans). Separate from watchlist/holdings. First check after a ticker's added (or its target changes) just establishes a baseline side (no alert). | VPS systemd (`second-brain-mytrader-pricecheck.timer`) | Every 4 hours (00:00/04:00/08:00/12:00/16:00/20:00 UTC) | `investments/my-trader/price-check-report.md` |
+| <a id="repo-watch"></a>[↑](#daily-read) **Repo Watch** ([details ↓](#repo-watch-how)) | Polls the NY Fed's public Repo Operations API for Repo (liquidity-injection) operations; pings WhatsApp the moment a single operation's accepted amount clears $15B ("⚠️ ELEVATED"), bumping to "🚨 LARGE" at $30B+. Reverse Repo (draining) operations are out of scope — injections only. | VPS systemd (`second-brain-mytrader-repowatch.timer`) | Every 6 hours (00:00/06:00/12:00/18:00 UTC) | `investments/my-trader/repo-watch-report.md` |
 
 ## Manual / on-demand only
 
@@ -80,6 +82,8 @@ undoing the 2026-08-23 fix.
 | **Earnings Deterioration Watch (on-demand)** | Same daily holdings-only earnings-deterioration check, right now | `-Package my-trader -Command "scan-earnings-watch"` | `investments/my-trader/earnings-watch-report.md` |
 | **my-trader price-check list (read-only)** | Show current price checks + their status, without changing anything (to add/remove/change a ticker, edit `price-check-list.md` directly, or ask Claude to) | `-Package my-trader -Command "price-check-list"` | Terminal only |
 | **Price Check (on-demand)** | Syncs `price-check-list.md`, then runs the same 4-hourly price-crossed check right now | `-Package my-trader -Command "scan-price-check"` | `investments/my-trader/price-check-report.md` |
+| **Repo Watch status (read-only)** | Lists tracked NY Fed Repo operations + trailing 3-day rolling total, without polling | `-Package my-trader -Command "repo-watch-status"` | Terminal only |
+| **Repo Watch (on-demand)** | Same 6-hourly NY Fed Repo Operations API poll, right now | `-Package my-trader -Command "scan-repo-watch"` | `investments/my-trader/repo-watch-report.md` |
 | **my-trader IBKR sync** | Diff real IB Gateway positions against tracked holdings — fetch is local (IB Gateway only runs here), diff/write happens on the VPS | `uv run --directory investments/my-trader python -m mytrader.main sync-ibkr [--apply]` (this one stays local — see `ibkr-setup-guide.md`) | Terminal report; `--apply` writes DB corrections + stages new positions |
 | **Goat sector scan (on-demand)** | Same sector-rotation ranking, without the 150DMA holdings check | `-Package goat -Command "scan-sectors"` | `investments/goat/sector-ranking.md`, `sector-candidates-pending-review.md` |
 | **Goat industry scan (on-demand)** | Same industry-rotation ranking + breakout candidate staging (39 of 143 Finviz industries with a dedicated ETF, 6-month window), right now | `-Package goat -Command "scan-industries"` | `investments/goat/industry-ranking.md`, `industry-candidates-pending-review.md` |
@@ -233,6 +237,44 @@ cross-package row into my-trader's watchlist.
 | `MOAT_ANTI_SIGNAL_PENALTY_EACH` / `_CAP` | `4.0` / `16.0` | Points knocked off the qualitative half per rubric-flagged anti-signal, and the max total. Halved from `8.0`/`30.0` after the first live run (see `RUBRIC_VERSION` note). |
 | `MOAT_SEC_REQUEST_DELAY_SECONDS` / `_RETRY_BACKOFF_SECONDS` | `0.7` / `8.0` | Pause before every SEC EDGAR request + the extra wait before one retry on a throttled (None) response. Raised from `0.2` after the first run got ~35/46 names throttled to "no 10-K". |
 | `RUBRIC_VERSION` | `"2026-09b"` | Bump when the rubric prompt changes — invalidates every cached qualitative sub-score. |
+
+## <a id="repo-watch-how"></a>Repo Watch — how it works + tuning [↑](#daily-read)
+
+**The idea.** Shaun flagged (2026-12-07) that the Fed injected ~$98.83B via Repo
+operations over Nov 27–Dec 1 2026 ($23.15B + $41.67B + $34.01B — live-confirmed
+against this same API), and the market rallied on it; a daily/weekly cadence would
+have surfaced that too late to act on. Built same day, `mytrader/repo_watch.py`.
+
+**Data source.** The NY Fed's public Markets Data API,
+`https://markets.newyorkfed.org/api/rp/repo/all/results/last/10.json` — no scraping,
+no auth. Response shape (live-confirmed, not assumed): `{"repo": {"operations": [...]}}`,
+each entry carrying `operationId` / `operationDate` / `operationType` (`"Repo"` vs
+`"Reverse Repo"`) / `term` / `totalAmtAccepted`. Published same-day, shortly after each
+operation closes (~08:15/08:30 and ~13:30/13:45 ET) — a 6-hourly poll comfortably
+catches it. **Injections only** — Reverse Repo (draining) operations are filtered out
+entirely, per Shaun's explicit "just injections."
+
+**Dedupe + rolling total.** Every Repo-type operation polled (not just alert-worthy
+ones) is upserted into `repo_watch_operations` keyed by `operation_id` — the API's
+"last 10" window overlaps every poll, so re-seeing the same operation never
+double-alerts. That same table is the source for the trailing 3-day rolling total
+shown in both the report and the WhatsApp alert, for context (not itself a trigger).
+
+**Alert.** A single operation's `totalAmtAccepted` at/above `REPO_WATCH_ALERT_THRESHOLD_USD`
+fires one WhatsApp message: "⚠️ FED REPO INJECTION — ELEVATED" at $15B+, bumping to
+"🚨🚨 FED REPO INJECTION — LARGE 🚨🚨" at `REPO_WATCH_LARGE_THRESHOLD_USD` ($30B+).
+Below $15B (routine Standing Repo Facility baseline / test transactions) stays silent —
+no report-file spam either way; `repo_watch_operations` still records it for the
+rolling total.
+
+**Tweakable config** — all in `investments/my-trader/mytrader/config.py`:
+
+| Constant | Now | What it does |
+|----------|-----|--------------|
+| `REPO_WATCH_ALERT_THRESHOLD_USD` | `$15B` | **The headline knob.** Single-operation accepted amount at/above which a WhatsApp alert fires. Below this is treated as routine baseline. |
+| `REPO_WATCH_LARGE_THRESHOLD_USD` | `$30B` | Bumps the alert to the more urgent "LARGE" tier/emoji — doesn't change whether it fires, only how loud it reads. |
+| `REPO_WATCH_ROLLING_WINDOW_DAYS` | `3` | Trailing window summed for context in the report + alert. Matches the Nov 27–Dec 1 2026 event that prompted this tool. |
+| `REPO_WATCH_API_URL` | `.../last/10.json` | How many most-recent operations to pull per poll — comfortably covers a 6-hourly cadence (typically ~2 ops/day). |
 
 ## Notes on the schedule mismatch (resolved 2026-09-28)
 

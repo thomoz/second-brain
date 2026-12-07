@@ -793,3 +793,23 @@ EARNINGS_WATCH_SUMMARY_MODEL = "sonnet"  # mirrors SEC_FILING_SUMMARY_MODEL/
 # ---------------------------------------------------------------------------
 PRICE_CHECK_LIST_PATH = MY_TRADER_DIR / "price-check-list.md"
 PRICE_CHECK_REPORT_PATH = MY_TRADER_DIR / "price-check-report.md"
+
+# ---------------------------------------------------------------------------
+# Repo Watch -- mytrader/repo_watch.py. Polls the NY Fed's public Repo
+# Operations API every 6 hours (second-brain-mytrader-repowatch.timer),
+# pinging WhatsApp the moment a single Repo (liquidity-adding) operation's
+# totalAmtAccepted clears REPO_WATCH_ALERT_THRESHOLD_USD. Shaun's own request
+# 2026-12-07, triggered by the Nov 27-Dec 1 2026 $98.83B three-day injection
+# (live-confirmed against this same API: $23.15B + $41.67B + $34.01B) -- a
+# daily/weekly cadence would have caught the rally too late to act on it.
+#
+# Injections only -- Reverse Repo (liquidity-draining) operations are
+# deliberately out of scope per Shaun's explicit "just injections" (2026-12-07).
+# Endpoint response shape confirmed live: {"repo": {"operations": [...]}}, each
+# entry keyed by operationId/operationDate/operationType/term/totalAmtAccepted.
+# ---------------------------------------------------------------------------
+REPO_WATCH_API_URL = "https://markets.newyorkfed.org/api/rp/repo/all/results/last/10.json"
+REPO_WATCH_REPORT_PATH = MY_TRADER_DIR / "repo-watch-report.md"
+REPO_WATCH_ALERT_THRESHOLD_USD = 15_000_000_000.0  # single-op accepted amount at/above this triggers a WhatsApp alert
+REPO_WATCH_LARGE_THRESHOLD_USD = 30_000_000_000.0  # bumps the alert to the more urgent "LARGE" tier/emoji
+REPO_WATCH_ROLLING_WINDOW_DAYS = 3  # trailing window shown for context -- matches the 3-day event above

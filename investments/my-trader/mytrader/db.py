@@ -191,6 +191,13 @@ def init_mytrader_tables(conn: sqlite3.Connection) -> None:
                 last_checked_at TEXT,
                 added_at        TEXT NOT NULL
             );
+            CREATE TABLE IF NOT EXISTS repo_watch_operations (
+                operation_id      TEXT PRIMARY KEY,
+                operation_date    TEXT NOT NULL,
+                term              TEXT,
+                amount_accepted   REAL NOT NULL,
+                first_seen_at     TEXT NOT NULL
+            );
         """)
     _ensure_watchlist_return_columns(conn)
 
@@ -805,3 +812,44 @@ def update_price_check_name(conn: sqlite3.Connection, ticker: str, name: str | N
     unchanged) must not wipe an already-established crossing baseline."""
     with conn:
         conn.execute("UPDATE price_checks SET name = ? WHERE ticker = ?", (name, ticker))
+
+
+# ---------------------------------------------------------------------------
+# Repo Watch (mytrader/repo_watch.py) -- accumulates every Repo-type (liquidity-
+# adding) operation this tool has ever polled from the NY Fed's public API,
+# not just alert-worthy ones. INSERT OR IGNORE by operation_id keyed dedupe
+# (the API's "last N" window overlaps every 6-hourly poll) doubles as the
+# source for the trailing rolling-total shown in both the report and the
+# WhatsApp alert. No backfill of pre-build history, same convention as every
+# other scanner in this codebase.
+
+
+def has_seen_repo_operation(conn: sqlite3.Connection, operation_id: str) -> bool:
+    return conn.execute(
+        "SELECT 1 FROM repo_watch_operations WHERE operation_id = ?", (operation_id,)
+    ).fetchone() is not None
+
+
+def insert_repo_watch_operation(
+    conn: sqlite3.Connection, *, operation_id: str, operation_date: str, term: str | None, amount_accepted: float,
+) -> None:
+    with conn:
+        conn.execute(
+            "INSERT OR IGNORE INTO repo_watch_operations "
+            "(operation_id, operation_date, term, amount_accepted, first_seen_at) VALUES (?, ?, ?, ?, ?)",
+            (operation_id, operation_date, term, amount_accepted, _now()),
+        )
+
+
+def get_recent_repo_watch_operations(conn: sqlite3.Connection, limit: int = 15) -> list[sqlite3.Row]:
+    return conn.execute(
+        "SELECT * FROM repo_watch_operations ORDER BY operation_date DESC, operation_id DESC LIMIT ?", (limit,)
+    ).fetchall()
+
+
+def get_repo_watch_rolling_total(conn: sqlite3.Connection, since_date: str) -> float:
+    row = conn.execute(
+        "SELECT COALESCE(SUM(amount_accepted), 0) AS total FROM repo_watch_operations WHERE operation_date >= ?",
+        (since_date,),
+    ).fetchone()
+    return float(row["total"])

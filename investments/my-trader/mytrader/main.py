@@ -413,6 +413,43 @@ def cmd_scan_price_check(args) -> None:
     )
 
 
+def cmd_repo_watch_status(args) -> None:
+    """Read-only status view -- shows every Repo operation this tool has
+    tracked so far plus the trailing rolling total; run scan-repo-watch (or
+    wait for the 6-hourly timer) to pull fresh operations."""
+    from datetime import datetime, timedelta
+    from zoneinfo import ZoneInfo
+
+    from . import config, db
+
+    conn = _open_conn()
+    rows = db.get_recent_repo_watch_operations(conn, limit=15)
+    sydney = ZoneInfo("Australia/Sydney")
+    cutoff = (datetime.now(sydney).date() - timedelta(days=config.REPO_WATCH_ROLLING_WINDOW_DAYS - 1)).isoformat()
+    rolling_total = db.get_repo_watch_rolling_total(conn, cutoff)
+    conn.close()
+    if not rows:
+        print("No Repo operations tracked yet. Run scan-repo-watch or wait for the 6-hourly timer.")
+        return
+    print(f"Trailing {config.REPO_WATCH_ROLLING_WINDOW_DAYS}-day Repo total: ${rolling_total / 1e9:,.2f}B")
+    for r in rows:
+        print(f"{r['operation_date']}  {r['term'] or '—':<10} ${r['amount_accepted'] / 1e9:,.2f}B")
+
+
+def cmd_scan_repo_watch(args) -> None:
+    from .repo_watch import maybe_notify, run_repo_watch, write_report
+
+    conn = _open_conn()
+    result = run_repo_watch(conn)
+    write_report(conn, result)
+    conn.close()
+    maybe_notify(result)
+    print(
+        f"Repo watch complete: {len(result['new_alerts'])} new alert-worthy operation(s). "
+        "See investments/my-trader/repo-watch-report.md"
+    )
+
+
 def cmd_monitor(args) -> None:
     from .monitor import maybe_notify, run_monitor, write_report
 
@@ -528,6 +565,17 @@ def main() -> None:
              "(writes price-check-report.md)",
     )
 
+    subparsers.add_parser(
+        "repo-watch-status",
+        help="List tracked NY Fed Repo operations + trailing rolling total (read-only)",
+    )
+    subparsers.add_parser(
+        "scan-repo-watch",
+        help="Poll the NY Fed Repo Operations API, pinging WhatsApp on any new "
+             "Repo (liquidity-adding) operation at/above REPO_WATCH_ALERT_THRESHOLD_USD "
+             "(writes repo-watch-report.md)",
+    )
+
     p_promote = subparsers.add_parser(
         "promote-candidate", help="Move a pending synced candidate into the real watchlist",
     )
@@ -575,6 +623,8 @@ def main() -> None:
         "scan-earnings-watch": cmd_scan_earnings_watch,
         "price-check-list": cmd_price_check_list,
         "scan-price-check": cmd_scan_price_check,
+        "repo-watch-status": cmd_repo_watch_status,
+        "scan-repo-watch": cmd_scan_repo_watch,
         "promote-candidate": cmd_promote_candidate,
         "dismiss-candidate": cmd_dismiss_candidate,
         "refresh-watchlist-data": cmd_refresh_watchlist_data,
