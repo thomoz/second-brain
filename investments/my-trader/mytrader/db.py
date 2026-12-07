@@ -847,9 +847,21 @@ def get_recent_repo_watch_operations(conn: sqlite3.Connection, limit: int = 15) 
     ).fetchall()
 
 
-def get_repo_watch_rolling_total(conn: sqlite3.Connection, since_date: str) -> float:
+def get_repo_watch_rolling_total(conn: sqlite3.Connection, window_days: int) -> float:
+    """Sums amount_accepted over the N most recent TRADING days actually
+    present in the table -- not N calendar days back from today. Repo
+    operations only happen on business days, so a calendar-day cutoff reads
+    $0 every Monday/Tuesday right after a weekend even when Friday had a
+    huge injection; using the data's own most-recent distinct dates avoids
+    that."""
     row = conn.execute(
-        "SELECT COALESCE(SUM(amount_accepted), 0) AS total FROM repo_watch_operations WHERE operation_date >= ?",
-        (since_date,),
+        """SELECT COALESCE(SUM(amount_accepted), 0) AS total FROM repo_watch_operations
+           WHERE operation_date >= (
+               SELECT MIN(operation_date) FROM (
+                   SELECT DISTINCT operation_date FROM repo_watch_operations
+                   ORDER BY operation_date DESC LIMIT ?
+               )
+           )""",
+        (window_days,),
     ).fetchone()
     return float(row["total"])

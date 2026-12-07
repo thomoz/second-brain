@@ -417,16 +417,11 @@ def cmd_repo_watch_status(args) -> None:
     """Read-only status view -- shows every Repo operation this tool has
     tracked so far plus the trailing rolling total; run scan-repo-watch (or
     wait for the 6-hourly timer) to pull fresh operations."""
-    from datetime import datetime, timedelta
-    from zoneinfo import ZoneInfo
-
     from . import config, db
 
     conn = _open_conn()
     rows = db.get_recent_repo_watch_operations(conn, limit=15)
-    sydney = ZoneInfo("Australia/Sydney")
-    cutoff = (datetime.now(sydney).date() - timedelta(days=config.REPO_WATCH_ROLLING_WINDOW_DAYS - 1)).isoformat()
-    rolling_total = db.get_repo_watch_rolling_total(conn, cutoff)
+    rolling_total = db.get_repo_watch_rolling_total(conn, config.REPO_WATCH_ROLLING_WINDOW_DAYS)
     conn.close()
     if not rows:
         print("No Repo operations tracked yet. Run scan-repo-watch or wait for the 6-hourly timer.")

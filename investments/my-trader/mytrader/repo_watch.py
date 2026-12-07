@@ -13,7 +13,7 @@ re-poll of the same operation from double-alerting.
 from __future__ import annotations
 
 import sqlite3
-from datetime import datetime, timedelta
+from datetime import datetime
 from typing import Any
 from zoneinfo import ZoneInfo
 
@@ -77,10 +77,7 @@ def run_repo_watch(conn: sqlite3.Connection) -> dict[str, Any]:
                 "operation_id": operation_id, "operation_date": operation_date, "term": term, "amount": amount,
             })
 
-    cutoff = (
-        datetime.now(SYDNEY_TZ).date() - timedelta(days=config.REPO_WATCH_ROLLING_WINDOW_DAYS - 1)
-    ).isoformat()
-    rolling_total = db.get_repo_watch_rolling_total(conn, cutoff)
+    rolling_total = db.get_repo_watch_rolling_total(conn, config.REPO_WATCH_ROLLING_WINDOW_DAYS)
 
     return {"ok": True, "new_alerts": new_alerts, "rolling_total": rolling_total}
 
