@@ -2,12 +2,13 @@
 
 What this is: polls the NY Fed's public Repo Operations API every 6 hours for Repo (liquidity-adding) operations, pinging WhatsApp the moment a single operation's accepted amount clears $15B. Injections only -- Reverse Repo (draining) operations are out of scope. Advisor notes only; no trade action is ever suggested here (see SOUL.md).
 
-## Run: 2026-12-07
+## Run: 2026-12-08
 
-Trailing 3-day Repo total: $3.62B
+Trailing 3-day Repo total: $1.01B
 
 | Date | Term | Amount Accepted |
 |------|------|------------------|
+| 2026-12-07 | Overnight | $0.00B |
 | 2026-12-04 | Overnight | $0.00B |
 | 2026-12-04 | Overnight | $0.00B |
 | 2026-12-03 | Overnight | $0.01B |
@@ -22,4 +23,4 @@ Trailing 3-day Repo total: $3.62B
 ### New Alerts This Run
 No new alert-worthy operations this run.
 
-Last auto-generated: 2026-12-07.
+Last auto-generated: 2026-12-08.
