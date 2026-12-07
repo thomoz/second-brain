@@ -58,16 +58,13 @@ Hated since: 2026-12-04
 **Narrative:** Solar's dominant negative narrative is a policy-and-financing squeeze: curtailed U.S. solar tax credits, new import tariffs and elevated interest rates threaten installation economics and future orders, alongside weak global equipment demand. Recent company filings corroborate continuing demand pressure ([SolarEdge Q3 2026 filing](https://investors.solaredge.com/static-files/5b64637a-4445-4fa5-a22b-85eae2f182cc)).
 **Systemic read:** industry-wide -- The pressures affect multiple manufacturers, equipment suppliers and developers rather than originating in one or two constituent scandals; S&P Global documents a broad selloff despite several companies beating earnings expectations ([sector analysis](https://www.spglobal.com/market-intelligence/en/news-insights/articles/2026/9/solar-stocks-stumble-over-stroke-of-a-pen-105648067)). Exposure is uneven—residential solar is particularly vulnerable, while some domestic manufacturers benefit from trade protection—so systemic does not mean identical damage; holdings below are the five largest by weight as of December 3, 2026 ([holdings and weights](https://etfiq.com/funds/tan/holdings/)).
 
-**Fundamentals-divergence read:** fundamentals still growing despite the price decline
+**Fundamentals-divergence read:** insufficient constituent data to read a divergence signal
 
 Representative constituents (read-only — not staged as candidates):
 
 | Ticker | Name | Revenue growth | Earnings growth | Read |
 |--------|------|-----------------|-------------------|------|
 | NXT | Nextpower Inc | +22.5% | +11.3% | growing |
-| ENLT | Enlight Renewable Energy Ltd | +34.8% | +25.0% | growing |
-| FSLR | First Solar Inc | -22.8% | +25.0% | growing |
-| HASI | HA Sustainable Infrastructure Capital Inc | -48.3% | +69.2% | growing |
 
 ## Uranium (URA)
 
