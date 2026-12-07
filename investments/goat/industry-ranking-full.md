@@ -2,194 +2,239 @@
 
 Advisor notes only; no trade action is ever suggested here (see SOUL.md). Sourced from Finviz's own Groups performance view (finviz.com/groups.ashx?g=industry&v=140), covering all 144 Finviz industries -- not just the 39 with a dedicated, currently-trading ETF (see industry-ranking.md for that narrower, breakout-gated report). This is a pure informational ranking: no breakout signal, no candidate staging, no WhatsApp alert. Ranked throughout by Perf Week -- the nearest-term read on where money is moving into/out of an industry right now, not a longer trend (see industry-ranking.md for that).
 
-## Run: 2026-12-07
+## Run: 2026-12-08
 
 ## Top 10 Rising (by Perf Week)
 | Rank | Industry | Perf Week | Perf Month | Perf Quarter | Perf Half | Perf Year | Perf YTD |
 |------|----------|--- | --- | --- | --- | --- | ---|
-| 1 | Electrical Equipment & Parts | +11.73% | -1.08% | -22.54% | -31.03% | +13.21% | +21.16% |
-| 2 | Computer Hardware | +11.01% | -3.01% | -28.58% | -20.11% | +80.88% | +79.74% |
-| 3 | Utilities - Renewable | +11.01% | +7.79% | -2.17% | -21.59% | +1.26% | +2.29% |
-| 4 | Communication Equipment | +9.75% | +3.65% | -5.09% | -14.86% | +40.71% | +36.89% |
-| 5 | Software - Application | +7.68% | -3.59% | -3.74% | +12.82% | -13.66% | -11.80% |
-| 6 | Metal Fabrication | +7.58% | +4.88% | -13.50% | -10.61% | +15.84% | +11.08% |
-| 7 | Engineering & Construction | +7.06% | +4.93% | -6.18% | -20.57% | +6.45% | +10.48% |
-| 8 | Rental & Leasing Services | +6.76% | +2.32% | +10.87% | +5.81% | +23.19% | +23.10% |
-| 9 | Biotechnology | +6.03% | +6.68% | +3.51% | +27.37% | +7.27% | +17.83% |
-| 10 | Oil & Gas Refining & Marketing | +5.15% | -4.83% | -6.04% | +33.46% | +77.73% | +98.06% |
+| 1 | Communication Equipment | +6.33% | +11.92% | -8.16% | -16.71% | +38.13% | +35.71% |
+| 2 | Utilities - Renewable | +6.22% | +8.97% | -6.02% | -22.57% | -1.48% | -0.05% |
+| 3 | Silver | +5.96% | -9.26% | -34.06% | -12.26% | -7.44% | -17.67% |
+| 4 | Beverages - Wineries & Distilleries | +5.27% | +3.10% | +18.88% | +5.59% | -4.29% | +1.18% |
+| 5 | Gold | +5.16% | -4.03% | -15.64% | +4.44% | +4.08% | -1.66% |
+| 6 | Other Precious Metals & Mining | +5.13% | -8.78% | -28.71% | -16.46% | -20.80% | -25.39% |
+| 7 | Furnishings, Fixtures & Appliances | +5.01% | +6.60% | +16.77% | +40.11% | +24.22% | +25.14% |
+| 8 | Information Technology Services | +4.71% | +1.73% | +13.14% | +5.84% | -16.67% | -14.61% |
+| 9 | Marine Shipping | +4.23% | +4.61% | -4.32% | +9.16% | +39.90% | +45.51% |
+| 10 | Grocery Stores | +4.21% | -1.19% | +9.95% | -1.89% | -2.31% | +0.09% |
 
 ## Bottom 10 Falling (by Perf Week)
 | Rank | Industry | Perf Week | Perf Month | Perf Quarter | Perf Half | Perf Year | Perf YTD |
 |------|----------|--- | --- | --- | --- | --- | ---|
-| 144 | Department Stores | -8.01% | -10.95% | -6.01% | +2.06% | -7.36% | -1.11% |
-| 143 | Resorts & Casinos | -6.76% | -5.77% | -11.36% | -19.27% | -25.48% | -23.71% |
-| 142 | Thermal Coal | -6.48% | -6.82% | -24.31% | -21.13% | -17.08% | -18.66% |
-| 141 | Footwear & Accessories | -6.26% | -12.89% | -2.74% | -15.23% | -33.93% | -32.81% |
-| 140 | Apparel Retail | -5.95% | -9.22% | -1.24% | -11.03% | -4.67% | -7.85% |
-| 139 | Paper & Paper Products | -5.44% | -2.48% | -0.42% | +9.67% | -4.12% | -5.06% |
-| 138 | Financial Conglomerates | -5.38% | -11.58% | -14.24% | -7.90% | +18.89% | +15.78% |
-| 137 | Residential Construction | -4.97% | -7.16% | -0.18% | +1.29% | -14.03% | -3.09% |
-| 136 | Pharmaceutical Retailers | -4.92% | -21.36% | -17.76% | -8.39% | -23.68% | -22.11% |
-| 135 | Insurance - Reinsurance | -3.72% | -1.56% | +5.53% | +23.34% | +33.16% | +24.88% |
+| 144 | Department Stores | -15.40% | -14.88% | -10.73% | -6.50% | -13.66% | -8.74% |
+| 143 | Thermal Coal | -8.76% | -4.82% | -26.44% | -22.58% | -19.25% | -20.32% |
+| 142 | Auto Manufacturers | -8.10% | +3.90% | +0.24% | -6.81% | -15.55% | -15.51% |
+| 141 | Semiconductors | -7.34% | -9.36% | -30.45% | -29.80% | -0.51% | +0.04% |
+| 140 | Financial Conglomerates | -6.47% | -8.08% | -13.01% | -8.68% | +17.26% | +15.62% |
+| 139 | Coking Coal | -6.45% | +0.25% | -27.08% | -22.56% | -11.96% | -17.15% |
+| 138 | Footwear & Accessories | -5.58% | -12.19% | -3.12% | -17.95% | -35.24% | -34.28% |
+| 137 | Pharmaceutical Retailers | -5.03% | -17.15% | -22.36% | -10.67% | -23.48% | -23.26% |
+| 136 | Luxury Goods | -5.01% | -8.53% | +9.96% | -6.83% | +4.02% | -2.26% |
+| 135 | Apparel Retail | -5.00% | -7.36% | -1.95% | -12.65% | -6.70% | -9.91% |
 
 ## Full Ranking
 All 144/144 industries, ranked by Perf Week.
 
 | Rank | Industry | Perf Week | Perf Month | Perf Quarter | Perf Half | Perf Year | Perf YTD |
 |------|----------|--- | --- | --- | --- | --- | ---|
-| 1 | Electrical Equipment & Parts | +11.73% | -1.08% | -22.54% | -31.03% | +13.21% | +21.16% |
-| 2 | Computer Hardware | +11.01% | -3.01% | -28.58% | -20.11% | +80.88% | +79.74% |
-| 3 | Utilities - Renewable | +11.01% | +7.79% | -2.17% | -21.59% | +1.26% | +2.29% |
-| 4 | Communication Equipment | +9.75% | +3.65% | -5.09% | -14.86% | +40.71% | +36.89% |
-| 5 | Software - Application | +7.68% | -3.59% | -3.74% | +12.82% | -13.66% | -11.80% |
-| 6 | Metal Fabrication | +7.58% | +4.88% | -13.50% | -10.61% | +15.84% | +11.08% |
-| 7 | Engineering & Construction | +7.06% | +4.93% | -6.18% | -20.57% | +6.45% | +10.48% |
-| 8 | Rental & Leasing Services | +6.76% | +2.32% | +10.87% | +5.81% | +23.19% | +23.10% |
-| 9 | Biotechnology | +6.03% | +6.68% | +3.51% | +27.37% | +7.27% | +17.83% |
-| 10 | Oil & Gas Refining & Marketing | +5.15% | -4.83% | -6.04% | +33.46% | +77.73% | +98.06% |
-| 11 | Utilities - Independent Power Producers | +4.98% | +5.67% | -14.09% | -11.06% | -31.25% | -27.81% |
-| 12 | Other Precious Metals & Mining | +4.93% | -9.89% | -30.80% | -15.64% | -21.62% | -27.22% |
-| 13 | Copper | +4.87% | -13.61% | -23.42% | -11.86% | +17.06% | +8.73% |
-| 14 | Electronic Components | +4.76% | -2.65% | -15.25% | -20.56% | +10.70% | +10.99% |
-| 15 | Gold | +4.69% | -1.35% | -15.56% | +4.95% | +6.07% | -0.60% |
-| 16 | Trucking | +4.58% | +0.92% | -4.85% | -21.34% | +25.74% | +22.81% |
-| 17 | Information Technology Services | +4.46% | +1.69% | +11.36% | +5.94% | -14.77% | -13.65% |
-| 18 | Oil & Gas Midstream | +4.45% | +3.88% | -1.52% | +2.17% | +22.96% | +24.09% |
-| 19 | Marine Shipping | +4.25% | +0.28% | -6.54% | +8.91% | +39.05% | +44.60% |
-| 20 | Integrated Freight & Logistics | +4.12% | +2.31% | +4.50% | -1.56% | +22.88% | +19.83% |
-| 21 | Scientific & Technical Instruments | +4.07% | +4.88% | -4.25% | -8.80% | +28.67% | +27.56% |
-| 22 | Steel | +4.01% | -1.03% | -7.19% | -3.37% | +38.51% | +37.22% |
-| 23 | Specialty Industrial Machinery | +3.96% | -1.32% | -5.75% | -5.59% | +6.99% | +7.08% |
-| 24 | Furnishings, Fixtures & Appliances | +3.95% | +4.93% | +16.06% | +40.22% | +23.30% | +25.57% |
-| 25 | Other Industrial Metals & Mining | +3.67% | -5.65% | -22.38% | -18.86% | +8.27% | +4.57% |
-| 26 | Beverages - Wineries & Distilleries | +3.48% | +5.23% | +16.35% | +9.01% | -4.58% | +1.17% |
-| 27 | Health Information Services | +3.19% | -9.39% | +4.55% | +40.24% | +11.71% | +20.69% |
-| 28 | Textile Manufacturing | +3.13% | -5.13% | +6.84% | +1.86% | +36.33% | +30.12% |
-| 29 | Diagnostics & Research | +3.11% | -1.17% | +12.94% | +38.88% | +18.84% | +21.66% |
-| 30 | Farm & Heavy Construction Machinery | +3.08% | -0.04% | -18.04% | -17.79% | +11.26% | +14.03% |
-| 31 | REIT - Hotel & Motel | +3.03% | +1.32% | +17.49% | +15.94% | +53.86% | +53.19% |
-| 32 | Building Products & Equipment | +2.93% | +1.97% | -2.62% | -7.81% | +2.70% | +5.94% |
-| 33 | Uranium | +2.70% | -9.27% | -38.09% | -38.50% | -34.37% | -33.74% |
-| 34 | Silver | +2.65% | -13.62% | -34.18% | -12.90% | -1.28% | -7.93% |
-| 35 | Security & Protection Services | +2.59% | +3.88% | +10.82% | +28.33% | +19.79% | +21.36% |
-| 36 | Healthcare Plans | +2.45% | -7.87% | -6.74% | -5.94% | +14.12% | +13.34% |
-| 37 | Business Equipment & Supplies | +2.42% | -9.60% | +6.32% | +28.06% | +1.16% | +16.19% |
-| 38 | Electronics & Computer Distribution | +2.41% | -5.03% | -11.01% | -7.36% | +56.06% | +60.49% |
-| 39 | Internet Content & Information | +2.25% | -1.49% | -10.95% | -15.47% | -9.43% | -9.02% |
-| 40 | Tools & Accessories | +2.20% | -1.10% | +1.41% | +2.00% | +21.29% | +19.15% |
-| 41 | Railroads | +1.99% | -0.44% | +4.60% | +9.63% | +30.31% | +31.22% |
-| 42 | Aerospace & Defense | +1.91% | +0.70% | -5.27% | -10.15% | +1.69% | -4.82% |
-| 43 | Travel Services | +1.91% | -4.99% | -1.27% | +6.87% | -0.65% | -7.59% |
-| 44 | REIT - Healthcare Facilities | +1.83% | +2.39% | +5.11% | +16.45% | +19.25% | +27.38% |
-| 45 | Auto Manufacturers | +1.81% | +4.56% | +10.95% | +4.68% | -6.99% | -8.46% |
-| 46 | Industrial Distribution | +1.75% | +0.55% | +6.72% | +6.83% | +15.81% | +20.08% |
-| 47 | Pollution & Treatment Controls | +1.74% | +3.60% | +8.95% | +11.98% | +5.23% | +7.26% |
-| 48 | Aluminum | +1.62% | -7.78% | -28.13% | -46.39% | -7.78% | -22.22% |
-| 49 | Tobacco | +1.61% | -5.96% | +7.69% | +5.87% | +21.52% | +18.82% |
-| 50 | Utilities - Diversified | +1.59% | -0.80% | -3.09% | -8.95% | -7.14% | -4.53% |
-| 51 | Consulting Services | +1.51% | +2.07% | +13.39% | +16.13% | -2.56% | -4.40% |
-| 52 | REIT - Specialty | +1.46% | -5.45% | -2.37% | -8.72% | +9.30% | +9.74% |
-| 53 | Restaurants | +1.45% | +1.84% | +7.84% | +10.98% | +6.20% | +6.69% |
-| 54 | Drug Manufacturers - Specialty & Generic | +1.41% | +2.81% | +11.20% | +15.88% | +18.93% | +12.55% |
-| 55 | Semiconductor Equipment & Materials | +1.38% | -9.66% | -26.59% | -26.32% | +19.34% | +21.89% |
-| 56 | Oil & Gas Integrated | +1.32% | -4.68% | -1.15% | +6.23% | +35.66% | +37.03% |
-| 57 | Household & Personal Products | +1.18% | +3.20% | +13.86% | +19.44% | +16.19% | +17.45% |
-| 58 | Drug Manufacturers - General | +1.11% | -0.82% | +9.30% | +19.02% | +26.62% | +25.31% |
-| 59 | Oil & Gas Equipment & Services | +1.11% | -1.98% | -16.58% | -14.82% | +17.35% | +21.02% |
-| 60 | Utilities - Regulated Electric | +1.10% | +0.58% | +5.71% | +1.14% | +6.87% | +8.60% |
-| 61 | Financial Data & Stock Exchanges | +0.87% | -2.69% | +5.25% | +15.68% | +3.41% | +2.09% |
-| 62 | Agricultural Inputs | +0.85% | -3.34% | -14.34% | -1.25% | +12.64% | +10.28% |
-| 63 | Conglomerates | +0.83% | +0.02% | +8.61% | +8.62% | +8.30% | +12.44% |
-| 64 | Leisure | +0.81% | -2.62% | +8.18% | +7.70% | +0.74% | +2.12% |
-| 65 | Auto & Truck Dealerships | +0.77% | -4.76% | -7.19% | +5.11% | -4.52% | -6.63% |
-| 66 | Food Distribution | +0.75% | +4.72% | +5.70% | +14.87% | +25.30% | +25.74% |
-| 67 | Oil & Gas E&P | +0.66% | -1.91% | -5.83% | +1.97% | +21.83% | +27.62% |
-| 68 | REIT - Residential | +0.64% | +1.58% | -0.58% | -3.62% | +1.48% | +0.59% |
-| 69 | Mortgage Finance | +0.54% | -0.44% | +3.61% | +8.45% | -30.45% | -28.40% |
-| 70 | Lodging | +0.36% | +0.02% | +20.35% | +8.37% | +30.71% | +28.92% |
-| 71 | REIT - Industrial | +0.36% | -2.06% | +0.90% | -2.54% | +7.22% | +10.12% |
-| 72 | Broadcasting | +0.28% | +10.68% | +9.33% | +10.60% | -4.35% | -5.40% |
-| 73 | Grocery Stores | +0.26% | -1.77% | +6.35% | -2.11% | -5.59% | -0.09% |
-| 74 | Specialty Chemicals | +0.22% | -1.14% | +4.31% | +4.47% | +19.00% | +18.29% |
-| 75 | Semiconductors | +0.18% | -15.66% | -26.19% | -23.58% | +5.07% | +5.17% |
-| 76 | Electronic Gaming & Multimedia | +0.14% | +0.43% | +3.31% | +3.86% | -23.85% | -20.84% |
-| 77 | Asset Management | -0.06% | -4.45% | -5.58% | +4.65% | -3.66% | -4.87% |
-| 78 | Entertainment | -0.11% | -2.74% | -6.18% | -5.73% | -17.16% | -14.80% |
-| 79 | Shell Companies | -0.15% | +0.28% | -1.08% | +0.43% | +2.31% | +1.04% |
-| 80 | Chemicals | -0.20% | -7.82% | -1.34% | -14.10% | +18.01% | +19.29% |
-| 81 | Beverages - Brewers | -0.21% | -3.93% | -0.91% | -1.03% | +18.58% | +17.63% |
-| 82 | Insurance - Diversified | -0.21% | -0.32% | +12.58% | +17.09% | +14.64% | +14.01% |
-| 83 | Gambling | -0.26% | -11.91% | -22.60% | -22.57% | -48.10% | -49.09% |
-| 84 | Publishing | -0.30% | +1.19% | +5.71% | -0.73% | +20.66% | +14.76% |
-| 85 | Utilities - Regulated Water | -0.36% | +4.94% | +6.00% | +14.08% | +13.26% | +16.35% |
-| 86 | Building Materials | -0.51% | -2.61% | +1.91% | -5.98% | -10.35% | -11.69% |
-| 87 | Internet Retail | -0.57% | -6.08% | -4.92% | -0.15% | -2.78% | -0.98% |
-| 88 | Credit Services | -0.59% | -3.61% | +6.39% | +22.51% | +9.67% | +5.90% |
-| 89 | Personal Services | -0.74% | -4.71% | -1.34% | -2.17% | -20.36% | -20.58% |
-| 90 | Solar | -0.77% | -26.90% | -24.52% | -49.06% | -38.29% | -39.44% |
-| 91 | Utilities - Regulated Gas | -0.81% | -2.56% | +3.56% | -0.03% | +3.78% | +5.32% |
-| 92 | Staffing & Employment Services | -0.83% | -7.17% | -11.54% | +20.77% | +27.49% | +25.94% |
-| 93 | Home Improvement Retail | -0.84% | +1.30% | +12.48% | +14.32% | -1.44% | +2.14% |
-| 94 | Luxury Goods | -0.86% | -2.88% | +8.46% | -4.05% | +8.01% | -0.09% |
-| 95 | Telecom Services | -0.94% | +2.31% | -6.06% | -2.05% | -3.14% | -3.11% |
-| 96 | Waste Management | -0.99% | +0.52% | +9.08% | +14.70% | +9.87% | +10.02% |
-| 97 | Beverages - Non-Alcoholic | -1.01% | -1.22% | +6.52% | +11.79% | +19.83% | +21.28% |
-| 98 | Capital Markets | -1.03% | -11.12% | -24.00% | -17.15% | -12.18% | -12.08% |
-| 99 | Medical Distribution | -1.05% | +1.04% | +12.46% | +33.04% | +24.82% | +22.60% |
-| 100 | REIT - Retail | -1.11% | +0.59% | +2.69% | +1.38% | +14.03% | +14.39% |
-| 101 | Oil & Gas Drilling | -1.13% | -3.52% | -14.30% | -12.00% | +22.15% | +30.04% |
-| 102 | Farm Products | -1.24% | -3.95% | -14.20% | -15.56% | +1.54% | +4.65% |
-| 103 | Banks - Diversified | -1.27% | -8.72% | -15.32% | -2.78% | +8.49% | +2.77% |
-| 104 | Real Estate - Diversified | -1.30% | -4.24% | +7.76% | +8.68% | +0.03% | +6.16% |
-| 105 | Packaged Foods | -1.32% | -2.27% | -2.90% | +3.86% | -9.73% | -8.17% |
-| 106 | Specialty Business Services | -1.39% | -2.15% | +6.38% | +11.58% | +1.40% | +0.58% |
-| 107 | Advertising Agencies | -1.60% | +29.30% | +17.67% | -19.53% | -31.83% | -33.66% |
-| 108 | Medical Instruments & Supplies | -1.60% | -5.39% | +8.28% | +14.46% | -4.22% | -3.69% |
-| 109 | REIT - Diversified | -1.62% | -1.77% | -6.47% | -12.59% | -8.78% | -7.52% |
-| 110 | Airlines | -1.70% | -4.12% | +1.83% | +2.72% | +4.63% | -1.51% |
-| 111 | Software - Infrastructure | -1.79% | -10.15% | -5.78% | +6.48% | +0.72% | +1.24% |
-| 112 | Insurance Brokers | -1.85% | +0.85% | +9.33% | +24.51% | +8.72% | +6.55% |
-| 113 | Packaging & Containers | -1.85% | -4.64% | -0.70% | +11.98% | +9.44% | +6.51% |
-| 114 | Confectioners | -1.88% | -0.52% | +7.01% | +4.44% | +12.97% | +16.16% |
-| 115 | Airports & Air Services | -1.90% | -7.45% | -4.94% | -16.83% | -28.90% | -30.50% |
-| 116 | Medical Devices | -2.03% | -5.76% | +2.41% | +12.48% | -12.67% | -10.64% |
-| 117 | Insurance - Life | -2.06% | -4.35% | -3.51% | +7.20% | +11.38% | +8.21% |
-| 118 | Real Estate Services | -2.10% | -3.40% | -4.36% | +4.28% | -19.96% | -18.36% |
-| 119 | Medical Care Facilities | -2.14% | -5.11% | +10.26% | +26.21% | +12.81% | +15.63% |
-| 120 | Insurance - Property & Casualty | -2.15% | -0.81% | +6.44% | +16.82% | +16.47% | +13.77% |
-| 121 | Auto Parts | -2.51% | -2.85% | -7.28% | -9.13% | -10.47% | -5.49% |
-| 122 | Coking Coal | -2.52% | -0.00% | -24.82% | -20.74% | -8.17% | -14.54% |
-| 123 | Discount Stores | -2.58% | +1.56% | +18.97% | +12.10% | +17.51% | +20.96% |
-| 124 | Banks - Regional | -2.82% | -3.93% | -9.23% | +1.09% | +1.65% | +0.29% |
-| 125 | Lumber & Wood Production | -2.96% | -5.16% | +0.14% | +3.54% | +3.02% | +6.56% |
-| 126 | REIT - Mortgage | -3.04% | -9.52% | -24.68% | -24.11% | -29.74% | -28.75% |
-| 127 | Education & Training Services | -3.15% | -9.37% | -17.87% | -15.26% | -15.21% | -15.83% |
-| 128 | Specialty Retail | -3.15% | -5.41% | +2.29% | +6.92% | +2.28% | +4.46% |
-| 129 | Insurance - Specialty | -3.53% | -4.81% | -7.41% | +0.01% | -6.63% | -7.72% |
-| 130 | Apparel Manufacturing | -3.54% | -5.36% | +9.60% | +2.22% | +3.26% | +6.75% |
-| 131 | Recreational Vehicles | -3.58% | -5.71% | +0.45% | +2.13% | -9.55% | -9.75% |
-| 132 | Consumer Electronics | -3.61% | -0.98% | +8.01% | +12.65% | +20.26% | +25.99% |
-| 133 | REIT - Office | -3.64% | -7.42% | -10.97% | -6.17% | -8.92% | -4.69% |
-| 134 | Real Estate - Development | -3.67% | -8.01% | -18.71% | -12.97% | -21.92% | -13.66% |
-| 135 | Insurance - Reinsurance | -3.72% | -1.56% | +5.53% | +23.34% | +33.16% | +24.88% |
-| 136 | Pharmaceutical Retailers | -4.92% | -21.36% | -17.76% | -8.39% | -23.68% | -22.11% |
-| 137 | Residential Construction | -4.97% | -7.16% | -0.18% | +1.29% | -14.03% | -3.09% |
-| 138 | Financial Conglomerates | -5.38% | -11.58% | -14.24% | -7.90% | +18.89% | +15.78% |
-| 139 | Paper & Paper Products | -5.44% | -2.48% | -0.42% | +9.67% | -4.12% | -5.06% |
-| 140 | Apparel Retail | -5.95% | -9.22% | -1.24% | -11.03% | -4.67% | -7.85% |
-| 141 | Footwear & Accessories | -6.26% | -12.89% | -2.74% | -15.23% | -33.93% | -32.81% |
-| 142 | Thermal Coal | -6.48% | -6.82% | -24.31% | -21.13% | -17.08% | -18.66% |
-| 143 | Resorts & Casinos | -6.76% | -5.77% | -11.36% | -19.27% | -25.48% | -23.71% |
-| 144 | Department Stores | -8.01% | -10.95% | -6.01% | +2.06% | -7.36% | -1.11% |
+| 1 | Communication Equipment | +6.33% | +11.92% | -8.16% | -16.71% | +38.13% | +35.71% |
+| 2 | Utilities - Renewable | +6.22% | +8.97% | -6.02% | -22.57% | -1.48% | -0.05% |
+| 3 | Silver | +5.96% | -9.26% | -34.06% | -12.26% | -7.44% | -17.67% |
+| 4 | Beverages - Wineries & Distilleries | +5.27% | +3.10% | +18.88% | +5.59% | -4.29% | +1.18% |
+| 5 | Gold | +5.16% | -4.03% | -15.64% | +4.44% | +4.08% | -1.66% |
+| 6 | Other Precious Metals & Mining | +5.13% | -8.78% | -28.71% | -16.46% | -20.80% | -25.39% |
+| 7 | Furnishings, Fixtures & Appliances | +5.01% | +6.60% | +16.77% | +40.11% | +24.22% | +25.14% |
+| 8 | Information Technology Services | +4.71% | +1.73% | +13.14% | +5.84% | -16.67% | -14.61% |
+| 9 | Marine Shipping | +4.23% | +4.61% | -4.32% | +9.16% | +39.90% | +45.51% |
+| 10 | Grocery Stores | +4.21% | -1.19% | +9.95% | -1.89% | -2.31% | +0.09% |
+| 11 | REIT - Hotel & Motel | +4.11% | +6.72% | +19.09% | +16.45% | +58.22% | +53.42% |
+| 12 | Health Information Services | +3.99% | -6.67% | +7.00% | +41.51% | +11.47% | +21.03% |
+| 13 | Consulting Services | +3.87% | -0.05% | +18.15% | +18.62% | -2.76% | -3.77% |
+| 14 | Biotechnology | +3.50% | +10.88% | +3.69% | +27.20% | +4.86% | +16.62% |
+| 15 | REIT - Healthcare Facilities | +2.95% | +2.82% | +3.85% | +18.27% | +17.38% | +25.58% |
+| 16 | Oil & Gas Midstream | +2.91% | +6.07% | -2.62% | +2.14% | +20.34% | +23.32% |
+| 17 | Other Industrial Metals & Mining | +2.90% | -4.32% | -23.89% | -19.67% | +5.82% | +3.95% |
+| 18 | Rental & Leasing Services | +2.86% | +6.51% | +9.84% | +3.60% | +23.38% | +22.83% |
+| 19 | Mortgage Finance | +2.84% | -0.23% | +4.76% | +9.91% | -30.15% | -28.94% |
+| 20 | Tobacco | +2.60% | -3.90% | +6.79% | +6.37% | +21.92% | +18.23% |
+| 21 | Copper | +2.50% | -9.48% | -28.95% | -13.85% | +13.30% | +5.98% |
+| 22 | Personal Services | +2.39% | -3.76% | +2.44% | -0.79% | -19.37% | -19.98% |
+| 23 | Electronic Gaming & Multimedia | +2.24% | +0.53% | +4.94% | +6.50% | -22.90% | -19.12% |
+| 24 | Agricultural Inputs | +2.22% | -3.60% | -15.62% | -0.65% | +11.82% | +9.39% |
+| 25 | Broadcasting | +2.08% | +14.52% | +16.70% | +16.48% | -0.45% | -2.16% |
+| 26 | Beverages - Brewers | +2.04% | -3.77% | +1.21% | +0.25% | +21.14% | +18.94% |
+| 27 | Metal Fabrication | +2.04% | +7.44% | -7.54% | -4.06% | +16.58% | +12.11% |
+| 28 | Household & Personal Products | +2.02% | +3.45% | +15.43% | +21.18% | +17.42% | +17.90% |
+| 29 | Financial Data & Stock Exchanges | +2.00% | +0.13% | +9.17% | +18.46% | +4.62% | +3.28% |
+| 30 | Engineering & Construction | +1.96% | +12.32% | -12.53% | -23.10% | +1.01% | +6.63% |
+| 31 | Steel | +1.87% | +4.25% | -7.37% | -4.39% | +37.83% | +35.05% |
+| 32 | Diagnostics & Research | +1.84% | +2.96% | +14.83% | +39.66% | +19.44% | +21.55% |
+| 33 | Food Distribution | +1.80% | +6.22% | +5.89% | +13.63% | +24.20% | +24.97% |
+| 34 | Auto & Truck Dealerships | +1.78% | -0.06% | -4.88% | +3.56% | -3.94% | -5.79% |
+| 35 | Gambling | +1.73% | -12.12% | -22.03% | -23.20% | -48.08% | -48.81% |
+| 36 | Security & Protection Services | +1.73% | +6.91% | +10.79% | +29.24% | +18.83% | +19.49% |
+| 37 | Restaurants | +1.54% | +2.94% | +8.48% | +11.21% | +6.36% | +6.20% |
+| 38 | Software - Application | +1.50% | -3.98% | -3.15% | +9.45% | -16.50% | -14.36% |
+| 39 | Drug Manufacturers - General | +1.46% | +1.81% | +13.24% | +19.76% | +27.92% | +25.19% |
+| 40 | Trucking | +1.45% | +3.72% | -6.44% | -25.23% | +21.05% | +19.71% |
+| 41 | Drug Manufacturers - Specialty & Generic | +1.42% | +4.65% | +11.50% | +15.07% | +16.86% | +11.55% |
+| 42 | REIT - Specialty | +1.41% | -2.37% | -2.86% | -7.12% | +8.34% | +9.34% |
+| 43 | Publishing | +1.32% | +3.13% | +6.33% | +1.98% | +21.76% | +15.22% |
+| 44 | Utilities - Independent Power Producers | +1.32% | +8.21% | -16.19% | -11.49% | -34.23% | -28.93% |
+| 45 | Oil & Gas Refining & Marketing | +1.30% | -1.79% | -9.35% | +30.80% | +76.25% | +95.65% |
+| 46 | Utilities - Regulated Electric | +1.20% | +0.31% | +4.31% | +2.73% | +7.11% | +8.12% |
+| 47 | Lodging | +1.06% | +2.07% | +23.88% | +9.42% | +34.78% | +29.47% |
+| 48 | Travel Services | +0.94% | -1.74% | +2.24% | +8.26% | -0.36% | -7.85% |
+| 49 | Oil & Gas Integrated | +0.88% | -2.39% | -2.49% | +5.29% | +36.42% | +37.26% |
+| 50 | REIT - Residential | +0.87% | +0.09% | -1.11% | -3.25% | +1.70% | -0.16% |
+| 51 | Utilities - Diversified | +0.85% | +2.62% | -4.18% | -6.42% | -6.13% | -4.11% |
+| 52 | Pollution & Treatment Controls | +0.84% | +5.21% | +7.53% | +11.56% | +3.29% | +6.11% |
+| 53 | Railroads | +0.78% | +1.26% | +3.67% | +8.70% | +28.01% | +29.51% |
+| 54 | Beverages - Non-Alcoholic | +0.76% | -0.89% | +6.73% | +12.43% | +20.83% | +21.62% |
+| 55 | Utilities - Regulated Water | +0.74% | +4.57% | +5.92% | +16.29% | +14.91% | +16.97% |
+| 56 | Electronics & Computer Distribution | +0.63% | +3.75% | -11.62% | -9.28% | +54.05% | +58.11% |
+| 57 | Integrated Freight & Logistics | +0.62% | +3.10% | +3.21% | -4.87% | +20.67% | +16.68% |
+| 58 | REIT - Industrial | +0.60% | -1.21% | -0.06% | -2.48% | +7.27% | +9.50% |
+| 59 | Business Equipment & Supplies | +0.59% | -5.22% | +6.41% | +24.15% | -1.05% | +14.82% |
+| 60 | Staffing & Employment Services | +0.59% | -5.80% | -7.05% | +19.93% | +27.88% | +24.98% |
+| 61 | Telecom Services | +0.58% | +3.41% | -5.31% | -0.89% | -2.43% | -2.19% |
+| 62 | Entertainment | +0.52% | +0.29% | -3.81% | -4.50% | -15.94% | -13.50% |
+| 63 | Healthcare Plans | +0.33% | -7.46% | -7.94% | -8.77% | +13.08% | +11.66% |
+| 64 | Packaged Foods | +0.32% | -1.90% | -2.65% | +3.55% | -9.68% | -8.45% |
+| 65 | Credit Services | +0.31% | -0.42% | +8.61% | +23.97% | +10.84% | +6.48% |
+| 66 | Real Estate Services | +0.21% | -0.30% | -1.07% | +4.84% | -19.68% | -18.11% |
+| 67 | Shell Companies | +0.16% | +0.95% | -0.17% | +1.18% | +2.48% | +1.83% |
+| 68 | Industrial Distribution | +0.14% | +2.20% | +5.43% | +5.55% | +13.56% | +17.65% |
+| 69 | Scientific & Technical Instruments | +0.14% | +10.22% | -7.09% | -12.16% | +24.78% | +25.61% |
+| 70 | Conglomerates | +0.10% | +3.05% | +8.15% | +8.17% | +8.57% | +11.31% |
+| 71 | Insurance - Diversified | +0.10% | +0.32% | +11.98% | +16.81% | +13.91% | +13.04% |
+| 72 | Specialty Business Services | +0.10% | -1.82% | +8.15% | +13.30% | +1.15% | +0.28% |
+| 73 | Leisure | +0.06% | -1.89% | +10.07% | +6.52% | +1.20% | +1.46% |
+| 74 | Computer Hardware | -0.00% | +8.04% | -33.40% | -26.43% | +65.71% | +70.56% |
+| 75 | Utilities - Regulated Gas | -0.06% | -1.82% | +2.03% | +0.65% | +3.90% | +4.65% |
+| 76 | Confectioners | -0.10% | +0.02% | +6.86% | +6.58% | +13.32% | +16.50% |
+| 77 | Insurance Brokers | -0.11% | +1.40% | +13.28% | +26.89% | +8.74% | +6.89% |
+| 78 | Tools & Accessories | -0.20% | -0.38% | -0.05% | -0.60% | +18.33% | +16.84% |
+| 79 | Medical Distribution | -0.29% | +1.68% | +15.02% | +34.12% | +24.10% | +22.70% |
+| 80 | Medical Devices | -0.32% | -3.39% | +6.71% | +13.61% | -12.25% | -10.20% |
+| 81 | Medical Instruments & Supplies | -0.45% | -3.27% | +11.92% | +15.15% | -3.75% | -3.42% |
+| 82 | Insurance - Property & Casualty | -0.49% | -0.07% | +8.11% | +18.82% | +16.85% | +13.76% |
+| 83 | REIT - Retail | -0.53% | +0.22% | +1.35% | +1.26% | +13.11% | +13.38% |
+| 84 | Building Products & Equipment | -0.54% | +4.70% | -4.60% | -10.49% | +0.40% | +3.06% |
+| 85 | Real Estate - Diversified | -0.54% | -4.26% | +8.47% | +7.42% | -0.56% | +5.15% |
+| 86 | Medical Care Facilities | -0.61% | -4.64% | +10.58% | +28.85% | +12.54% | +15.39% |
+| 87 | REIT - Diversified | -0.63% | -2.23% | -6.30% | -11.63% | -8.17% | -7.00% |
+| 88 | Farm & Heavy Construction Machinery | -0.67% | +1.44% | -20.08% | -20.57% | +7.23% | +10.78% |
+| 89 | Waste Management | -0.70% | -0.83% | +9.37% | +16.37% | +9.99% | +9.55% |
+| 90 | Specialty Chemicals | -0.73% | -0.29% | +3.99% | +3.89% | +18.48% | +16.59% |
+| 91 | Internet Content & Information | -0.91% | +2.95% | -9.18% | -12.92% | -8.33% | -7.46% |
+| 92 | Specialty Industrial Machinery | -1.02% | +1.00% | -9.66% | -9.45% | +2.17% | +3.51% |
+| 93 | Home Improvement Retail | -1.11% | +1.07% | +13.11% | +13.17% | -1.63% | +0.46% |
+| 94 | Farm Products | -1.13% | -4.94% | -16.46% | -15.59% | +0.87% | +3.40% |
+| 95 | Oil & Gas E&P | -1.13% | -0.48% | -7.26% | +0.02% | +20.65% | +26.89% |
+| 96 | REIT - Office | -1.16% | -4.39% | -6.74% | -5.36% | -6.60% | -3.13% |
+| 97 | Internet Retail | -1.21% | -3.45% | -3.51% | +0.98% | -1.18% | -0.38% |
+| 98 | Textile Manufacturing | -1.23% | -2.46% | +2.99% | -4.14% | +29.70% | +24.86% |
+| 99 | Discount Stores | -1.31% | +1.38% | +19.41% | +10.55% | +17.02% | +20.14% |
+| 100 | Auto Parts | -1.38% | -0.96% | -5.63% | -9.41% | -10.97% | -5.79% |
+| 101 | Consumer Electronics | -1.40% | +1.36% | +10.51% | +15.88% | +22.93% | +27.28% |
+| 102 | Oil & Gas Equipment & Services | -1.49% | +0.74% | -18.37% | -19.19% | +13.87% | +18.53% |
+| 103 | Solar | -1.54% | -26.26% | -28.58% | -49.13% | -40.75% | -40.68% |
+| 104 | Banks - Diversified | -1.62% | -6.34% | -15.11% | -3.58% | +6.53% | +1.91% |
+| 105 | Electrical Equipment & Parts | -1.78% | +6.37% | -30.44% | -34.89% | +1.47% | +13.80% |
+| 106 | Airports & Air Services | -1.81% | -8.92% | -5.63% | -17.59% | -31.29% | -31.35% |
+| 107 | Education & Training Services | -1.84% | -3.69% | -15.69% | -14.41% | -17.57% | -15.98% |
+| 108 | Insurance - Life | -1.88% | -2.27% | -2.01% | +7.25% | +10.75% | +7.66% |
+| 109 | Packaging & Containers | -1.94% | -2.96% | +0.67% | +12.05% | +8.91% | +5.36% |
+| 110 | Oil & Gas Drilling | -2.09% | +1.43% | -14.07% | -15.22% | +22.59% | +29.72% |
+| 111 | Uranium | -2.11% | -6.86% | -40.36% | -40.79% | -39.38% | -35.20% |
+| 112 | Asset Management | -2.15% | -2.76% | -5.88% | +3.04% | -6.04% | -6.76% |
+| 113 | Advertising Agencies | -2.22% | +9.22% | +21.12% | -19.69% | -33.23% | -33.30% |
+| 114 | Aluminum | -2.23% | -4.50% | -32.22% | -49.22% | -10.68% | -24.55% |
+| 115 | Aerospace & Defense | -2.24% | +4.80% | -8.37% | -11.43% | -1.65% | -6.61% |
+| 116 | Semiconductor Equipment & Materials | -2.36% | +1.06% | -30.29% | -32.55% | +18.49% | +19.59% |
+| 117 | Insurance - Specialty | -2.37% | -5.71% | -6.77% | +0.36% | -7.10% | -8.69% |
+| 118 | Lumber & Wood Production | -2.37% | -3.50% | +0.18% | +2.31% | +3.12% | +5.21% |
+| 119 | Building Materials | -2.62% | -1.76% | +1.09% | -5.60% | -13.15% | -14.40% |
+| 120 | Insurance - Reinsurance | -2.62% | -0.83% | +8.19% | +25.21% | +32.01% | +24.92% |
+| 121 | Software - Infrastructure | -2.62% | -5.65% | -5.40% | +7.32% | -0.50% | +0.97% |
+| 122 | Residential Construction | -2.78% | -7.06% | +2.40% | +0.71% | -12.49% | -3.94% |
+| 123 | REIT - Mortgage | -2.95% | -10.63% | -26.00% | -24.96% | -31.14% | -30.42% |
+| 124 | Chemicals | -3.20% | -8.74% | -5.39% | -16.90% | +18.01% | +15.44% |
+| 125 | Capital Markets | -3.21% | -7.02% | -24.19% | -18.93% | -14.34% | -13.10% |
+| 126 | Recreational Vehicles | -3.27% | -3.68% | +2.42% | -0.43% | -11.45% | -11.23% |
+| 127 | Specialty Retail | -3.35% | -6.42% | +0.77% | +3.85% | -0.45% | +1.49% |
+| 128 | Resorts & Casinos | -3.49% | -4.56% | -10.27% | -19.51% | -24.33% | -23.62% |
+| 129 | Banks - Regional | -3.52% | -3.23% | -9.17% | +0.60% | +0.19% | -0.74% |
+| 130 | Airlines | -3.64% | -4.05% | +0.45% | +0.54% | +1.99% | -4.72% |
+| 131 | Electronic Components | -3.73% | +3.88% | -20.60% | -26.08% | +3.94% | +6.17% |
+| 132 | Real Estate - Development | -3.73% | -7.84% | -17.66% | -14.62% | -20.26% | -15.09% |
+| 133 | Paper & Paper Products | -4.09% | -2.00% | -0.98% | +10.07% | -4.81% | -5.29% |
+| 134 | Apparel Manufacturing | -4.82% | -1.36% | +9.01% | -1.59% | +1.55% | +3.56% |
+| 135 | Apparel Retail | -5.00% | -7.36% | -1.95% | -12.65% | -6.70% | -9.91% |
+| 136 | Luxury Goods | -5.01% | -8.53% | +9.96% | -6.83% | +4.02% | -2.26% |
+| 137 | Pharmaceutical Retailers | -5.03% | -17.15% | -22.36% | -10.67% | -23.48% | -23.26% |
+| 138 | Footwear & Accessories | -5.58% | -12.19% | -3.12% | -17.95% | -35.24% | -34.28% |
+| 139 | Coking Coal | -6.45% | +0.25% | -27.08% | -22.56% | -11.96% | -17.15% |
+| 140 | Financial Conglomerates | -6.47% | -8.08% | -13.01% | -8.68% | +17.26% | +15.62% |
+| 141 | Semiconductors | -7.34% | -9.36% | -30.45% | -29.80% | -0.51% | +0.04% |
+| 142 | Auto Manufacturers | -8.10% | +3.90% | +0.24% | -6.81% | -15.55% | -15.51% |
+| 143 | Thermal Coal | -8.76% | -4.82% | -26.44% | -22.58% | -19.25% | -20.32% |
+| 144 | Department Stores | -15.40% | -14.88% | -10.73% | -6.50% | -13.66% | -8.74% |
 
 ### Rotation Flow
-0 newly rising, 0 newly falling since the prior snapshot (79 still rising, 65 still falling unchanged).
+4 newly rising, 6 newly falling since the prior snapshot (73 still rising, 61 still falling unchanged).
 
-No transitions since the prior snapshot.
+| Ticker | Label | From | To |
+|--------|-------|------|----|
+| Beverages - Brewers | Beverages - Brewers | Falling | Rising |
+| Publishing | Publishing | Falling | Rising |
+| Utilities - Regulated Gas | Utilities - Regulated Gas | Falling | Rising |
+| Tools & Accessories | Tools & Accessories | Rising | Falling |
+| Internet Retail | Internet Retail | Falling | Rising |
+| Textile Manufacturing | Textile Manufacturing | Rising | Falling |
+| Recreational Vehicles | Recreational Vehicles | Rising | Falling |
+| Apparel Manufacturing | Apparel Manufacturing | Rising | Falling |
+| Auto Manufacturers | Auto Manufacturers | Rising | Falling |
+| Department Stores | Department Stores | Rising | Falling |
 
 ### Short-Window Flow (1-Week)
-0 newly rising, 0 newly falling since the prior snapshot (76 still rising, 68 still falling unchanged).
+15 newly rising, 18 newly falling since the prior snapshot (58 still rising, 53 still falling unchanged).
 
-No transitions since the prior snapshot.
+| Ticker | Label | From | To |
+|--------|-------|------|----|
+| Personal Services | Personal Services | Falling | Rising |
+| Beverages - Brewers | Beverages - Brewers | Falling | Rising |
+| Gambling | Gambling | Falling | Rising |
+| Publishing | Publishing | Falling | Rising |
+| Beverages - Non-Alcoholic | Beverages - Non-Alcoholic | Falling | Rising |
+| Utilities - Regulated Water | Utilities - Regulated Water | Falling | Rising |
+| Staffing & Employment Services | Staffing & Employment Services | Falling | Rising |
+| Telecom Services | Telecom Services | Falling | Rising |
+| Entertainment | Entertainment | Falling | Rising |
+| Packaged Foods | Packaged Foods | Falling | Rising |
+| Credit Services | Credit Services | Falling | Rising |
+| Real Estate Services | Real Estate Services | Falling | Rising |
+| Shell Companies | Shell Companies | Falling | Rising |
+| Insurance - Diversified | Insurance - Diversified | Falling | Rising |
+| Specialty Business Services | Specialty Business Services | Falling | Rising |
+| Computer Hardware | Computer Hardware | Rising | Falling |
+| Tools & Accessories | Tools & Accessories | Rising | Falling |
+| Building Products & Equipment | Building Products & Equipment | Rising | Falling |
+| Farm & Heavy Construction Machinery | Farm & Heavy Construction Machinery | Rising | Falling |
+| Specialty Chemicals | Specialty Chemicals | Rising | Falling |
+| Internet Content & Information | Internet Content & Information | Rising | Falling |
+| Specialty Industrial Machinery | Specialty Industrial Machinery | Rising | Falling |
+| Oil & Gas E&P | Oil & Gas E&P | Rising | Falling |
+| Textile Manufacturing | Textile Manufacturing | Rising | Falling |
+| Oil & Gas Equipment & Services | Oil & Gas Equipment & Services | Rising | Falling |
+| Electrical Equipment & Parts | Electrical Equipment & Parts | Rising | Falling |
+| Uranium | Uranium | Rising | Falling |
+| Aluminum | Aluminum | Rising | Falling |
+| Aerospace & Defense | Aerospace & Defense | Rising | Falling |
+| Semiconductor Equipment & Materials | Semiconductor Equipment & Materials | Rising | Falling |
+| Electronic Components | Electronic Components | Rising | Falling |
+| Semiconductors | Semiconductors | Rising | Falling |
+| Auto Manufacturers | Auto Manufacturers | Rising | Falling |
 
-Last auto-generated: 2026-12-07.
+Last auto-generated: 2026-12-08.
