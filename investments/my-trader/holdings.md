@@ -4,19 +4,19 @@ Auto-generated from the shared database by my-trader — edits here are overwrit
 
 | Ticker | Name | Qty | Mkt Value | Avg Price | Unrealized P&L | Bucket |
 |--------|------|-----|-----------|-----------|-----------------|--------|
-| AG |  | 40.0264 | $510.74 | $20.98 | $-329.01 | unassigned |
+| AG |  | 40.0264 | $507.53 | $20.98 | $-332.21 | unassigned |
 | BMS |  | 250.0 | — | $2.32 | — | unassigned |
-| CYL.AX |  | 200.0 | $950.00 | $5.86 | $-221.05 | unassigned |
-| GOLD.AX |  | 20.0 | $1,046.40 | $59.31 | $-139.85 | unassigned |
-| GXLD.AX |  | 25.0 | $1,426.00 | $61.82 | $-119.56 | unassigned |
+| CYL.AX |  | 200.0 | $990.00 | $5.86 | $-181.05 | unassigned |
+| GOLD.AX |  | 20.0 | $1,050.80 | $59.31 | $-135.45 | unassigned |
+| GXLD.AX |  | 25.0 | $1,432.75 | $61.82 | $-112.81 | unassigned |
 | LLY | Eli Lilly & Co | 0.0001 | $0.14 | $1,148.00 | +$0.03 | 1 |
-| LULU | lululemon athletica inc. | 22.0 | $2,131.58 | $113.22 | $-359.15 | 1 |
-| LYV | Live Nation Entertainment Inc | 0.4 | $76.55 | $167.29 | +$9.63 | 1 |
-| PDD |  | 10.0 | $866.80 | $92.53 | $-58.54 | unassigned |
+| LULU | lululemon athletica inc. | 22.0 | $2,114.64 | $113.22 | $-376.09 | 1 |
+| LYV | Live Nation Entertainment Inc | 0.4 | $76.94 | $167.29 | +$10.03 | 1 |
+| PDD |  | 10.0 | $891.50 | $92.53 | $-33.84 | unassigned |
 | PMGOLD.AX |  | 50.0 | $897.00 | $62.06 | $-2,206.18 | 3b |
-| SILJ |  | 25.0 | $567.75 | $32.27 | $-239.09 | unassigned |
-| SOFI |  | 50.0 | $634.50 | $19.01 | $-315.83 | unassigned |
-| UBER |  | 10.0 | $638.60 | $79.08 | $-152.16 | unassigned |
-| V | Visa Inc (Class A) | 0.1002 | $43.44 | $318.47 | +$11.53 | 1 |
+| SILJ |  | 25.0 | $559.50 | $32.27 | $-247.34 | unassigned |
+| SOFI |  | 50.0 | $654.00 | $19.01 | $-296.33 | unassigned |
+| UBER |  | 10.0 | $623.80 | $79.08 | $-166.96 | unassigned |
+| V | Visa Inc (Class A) | 0.1002 | $43.83 | $318.47 | +$11.92 | 1 |
 
-Last auto-generated: 2026-12-08.
+Last auto-generated: 2026-12-09.
