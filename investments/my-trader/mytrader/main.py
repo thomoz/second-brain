@@ -432,13 +432,13 @@ def cmd_repo_watch_status(args) -> None:
 
 
 def cmd_scan_repo_watch(args) -> None:
-    from .repo_watch import maybe_notify, run_repo_watch, write_report
+    from .repo_watch import notify, run_repo_watch, write_report
 
     conn = _open_conn()
     result = run_repo_watch(conn)
     write_report(conn, result)
     conn.close()
-    maybe_notify(result)
+    notify(result)
     print(
         f"Repo watch complete: {len(result['new_alerts'])} new alert-worthy operation(s). "
         "See investments/my-trader/repo-watch-report.md"

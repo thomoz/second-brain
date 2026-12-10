@@ -1,7 +1,10 @@
 """Repo Watch -- polls the NY Fed's public Repo Operations API every 6 hours
-(second-brain-mytrader-repowatch.timer) and pings WhatsApp the moment a single
-Repo (liquidity-adding) operation clears REPO_WATCH_ALERT_THRESHOLD_USD. See
-config.py's Repo Watch block for the full context behind this tool.
+(second-brain-mytrader-repowatch.timer) and sends exactly one WhatsApp message
+every run, regardless of outcome (Shaun's explicit request, 2026-12-10: he
+wants positive confirmation the tool fired, not silence-on-nothing-found) --
+"🚨 LARGE"/"⚠️ ELEVATED" when a Repo (liquidity-adding) operation clears
+REPO_WATCH_ALERT_THRESHOLD_USD, otherwise a quiet "✅ no injections found".
+See config.py's Repo Watch block for the full context behind this tool.
 
 Dedupe + the rolling-total context both read from repo_watch_operations
 (db.py), which accumulates every Repo-type operation this tool has ever
@@ -127,9 +130,13 @@ def write_report(conn: sqlite3.Connection, result: dict[str, Any]) -> None:
     config.REPO_WATCH_REPORT_PATH.write_text(render_repo_watch_report(conn, result), encoding="utf-8")
 
 
-def maybe_notify(result: dict[str, Any]) -> None:
-    if not result["new_alerts"]:
-        return
+def notify(result: dict[str, Any]) -> None:
+    """Sends exactly one WhatsApp message every run -- Shaun's explicit request
+    (2026-12-10): he wants positive confirmation the tool actually fired each
+    poll, not silence-on-nothing-found like every other scanner in this
+    codebase. Three states: new alert-worthy injection(s), a clean run with
+    nothing new, or a failed API fetch (so a dead run isn't mistaken for a
+    quiet one)."""
     import sys
     from pathlib import Path
 
@@ -137,16 +144,28 @@ def maybe_notify(result: dict[str, Any]) -> None:
     sys.path.insert(0, str(_scripts_dir))
     from notifications import send_toast_notification, send_whatsapp_notification
 
-    biggest = max(a["amount"] for a in result["new_alerts"])
-    is_large = biggest >= config.REPO_WATCH_LARGE_THRESHOLD_USD
-    header = "🚨🚨 FED REPO INJECTION -- LARGE 🚨🚨" if is_large else "⚠️ FED REPO INJECTION -- ELEVATED ⚠️"
+    rolling_line = (
+        f"Trailing {config.REPO_WATCH_ROLLING_WINDOW_DAYS}-day total: ${result['rolling_total'] / 1e9:,.2f}B"
+    )
 
-    lines = [header, ""]
-    for a in result["new_alerts"]:
-        lines.append(f"${a['amount'] / 1e9:,.2f}B accepted ({a['term'] or 'Overnight'}) -- {a['operation_date']}")
-    lines += [
-        "", f"Trailing {config.REPO_WATCH_ROLLING_WINDOW_DAYS}-day total: ${result['rolling_total'] / 1e9:,.2f}B",
-    ]
+    if not result["ok"]:
+        header = "⚠️ Repo Watch -- check failed"
+        body = f"{header}\n\nCouldn't fetch the NY Fed API this run -- will retry next poll."
+    elif result["new_alerts"]:
+        biggest = max(a["amount"] for a in result["new_alerts"])
+        is_large = biggest >= config.REPO_WATCH_LARGE_THRESHOLD_USD
+        header = "🚨🚨 FED REPO INJECTION -- LARGE 🚨🚨" if is_large else "⚠️ FED REPO INJECTION -- ELEVATED ⚠️"
+        lines = [header, ""]
+        for a in result["new_alerts"]:
+            lines.append(f"${a['amount'] / 1e9:,.2f}B accepted ({a['term'] or 'Overnight'}) -- {a['operation_date']}")
+        lines += ["", rolling_line]
+        body = "\n".join(lines)
+    else:
+        header = "✅ Repo Watch -- no injections found"
+        body = (
+            f"{header}\n\nNo Repo operation at/above "
+            f"${config.REPO_WATCH_ALERT_THRESHOLD_USD / 1e9:,.0f}B this run.\n\n{rolling_line}"
+        )
 
     send_toast_notification("Repo Watch", header)
-    send_whatsapp_notification("\n".join(lines))
+    send_whatsapp_notification(body)

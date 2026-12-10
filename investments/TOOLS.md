@@ -31,7 +31,7 @@ Freshest reports worth actually opening most days:
 | [investments/ai-resistant-moat-scanner/moat-candidates-pending-review.md](ai-resistant-moat-scanner/moat-candidates-pending-review.md) | AI-Resistant Moat Scan (daily, 23:30 UTC) | [→](#ai-moat-scan) |
 | [investments/my-trader/earnings-watch-report.md](my-trader/earnings-watch-report.md) | Earnings Deterioration Watch (daily, 23:55 UTC) | [→](#earnings-watch) |
 | [investments/my-trader/price-check-report.md](my-trader/price-check-report.md) | Price Check — ad-hoc ticker/target-price watch list (every 4 hours) | [→](#price-check) |
-| [investments/my-trader/repo-watch-report.md](my-trader/repo-watch-report.md) | Repo Watch — NY Fed Repo (liquidity-injection) operations (every 6 hours) | [→](#repo-watch) |
+| [investments/my-trader/repo-watch-report.md](my-trader/repo-watch-report.md) | Repo Watch — NY Fed Repo (liquidity-injection) operations; WhatsApp every run, found or not (every 6 hours) | [→](#repo-watch) |
 
 Staging files (only worth checking when you want to review pending candidates, not a
 daily habit): `investments/my-trader/synced-candidates-pending-review.md`,
@@ -61,7 +61,7 @@ alerts/discoveries as they fire — these files are for batch review, not discov
 | <a id="ai-moat-scan"></a>[↑](#daily-read) **AI-Resistant Moat Scan** ([details + tuning ↓](#ai-moat-scan-how)) | Ranks US-listed firms by how AI-durable their embedded-software moat is (Salesforce-style lock-in). Scores 1/5 of a Finviz sector-screen → industry-allow-list universe (rotating by date) + all seed names + all staged names; blended 0–100 (50% quant yfinance margins/Rule-of-40/revenue-durability, 50% an LLM 6-part rubric against the latest 10-K, cached per accession). Stages fresh names ≥ 80 into `moat_pending_candidates`, one WhatsApp + toast "AI-Resistant Moat Alert" on a fresh name, silent on zero. Advisor notes only. | VPS systemd (`second-brain-ai-moat-scan.timer`) | Daily, 23:30 UTC (after the 22:45 Goat Heartbeat) | `moat-scan-report.md` (full ranked table) + `moat-candidates-pending-review.md` (fresh ≥ 80) |
 | <a id="earnings-watch"></a>[↑](#daily-read) **Earnings Deterioration Watch** | Daily early-warning check on **holdings only** (never watchlist) for signs earnings may be deteriorating before the next 10-Q/10-K confirms it — analyst estimate-revision trend (daily-recorded `yfinance` eps_trend/estimate/revisions history), earnings-relevant SEC 8-Ks (Item-code allowlist filter before any document fetch), and a guidance/management-commentary web search. Also wired as an always-on opt-in check into `find --ticker X`. Advisor notes only, never a sell verdict. | VPS systemd (`second-brain-mytrader-earnings-watch.timer`) | Daily, 23:55 UTC (after the 23:50 Goat Hated Industries Scan) | `investments/my-trader/earnings-watch-report.md` |
 | <a id="price-check"></a>[↑](#daily-read) **Price Check** | Tracks `investments/my-trader/price-check-list.md` — a plain hand-edited table (Ticker / Target Price / Name) you edit directly or ask Claude to edit for you. Every run re-syncs the DB from that file (add/remove/change a row there, it's picked up next run — no separate CLI add/remove step). Direction-agnostic: pings WhatsApp the moment a tracked ticker's price crosses its target in either direction, every time it crosses (not a one-time alert like the breakout scans). Separate from watchlist/holdings. First check after a ticker's added (or its target changes) just establishes a baseline side (no alert). | VPS systemd (`second-brain-mytrader-pricecheck.timer`) | Every 4 hours (00:00/04:00/08:00/12:00/16:00/20:00 UTC) | `investments/my-trader/price-check-report.md` |
-| <a id="repo-watch"></a>[↑](#daily-read) **Repo Watch** ([details ↓](#repo-watch-how)) | Polls the NY Fed's public Repo Operations API for Repo (liquidity-injection) operations; pings WhatsApp the moment a single operation's accepted amount clears $15B ("⚠️ ELEVATED"), bumping to "🚨 LARGE" at $30B+. Reverse Repo (draining) operations are out of scope — injections only. | VPS systemd (`second-brain-mytrader-repowatch.timer`) | Every 6 hours (00:00/06:00/12:00/18:00 UTC) | `investments/my-trader/repo-watch-report.md` |
+| <a id="repo-watch"></a>[↑](#daily-read) **Repo Watch** ([details ↓](#repo-watch-how)) | Polls the NY Fed's public Repo Operations API for Repo (liquidity-injection) operations. Sends exactly one WhatsApp message every run regardless of outcome: "🚨 LARGE"/"⚠️ ELEVATED" at $30B+/$15B+, otherwise a quiet "✅ no injections found". Reverse Repo (draining) operations are out of scope — injections only. | VPS systemd (`second-brain-mytrader-repowatch.timer`) | Every 6 hours (00:00/06:00/12:00/18:00 UTC) | `investments/my-trader/repo-watch-report.md` |
 
 ## Manual / on-demand only
 
@@ -260,12 +260,15 @@ ones) is upserted into `repo_watch_operations` keyed by `operation_id` — the A
 double-alerts. That same table is the source for the trailing 3-day rolling total
 shown in both the report and the WhatsApp alert, for context (not itself a trigger).
 
-**Alert.** A single operation's `totalAmtAccepted` at/above `REPO_WATCH_ALERT_THRESHOLD_USD`
-fires one WhatsApp message: "⚠️ FED REPO INJECTION — ELEVATED" at $15B+, bumping to
-"🚨🚨 FED REPO INJECTION — LARGE 🚨🚨" at `REPO_WATCH_LARGE_THRESHOLD_USD` ($30B+).
-Below $15B (routine Standing Repo Facility baseline / test transactions) stays silent —
-no report-file spam either way; `repo_watch_operations` still records it for the
-rolling total.
+**Alert.** Unlike every other scanner in this codebase, this one does NOT stay silent
+on a clean run — Shaun explicitly wants confirmation the tool fired every single poll
+(2026-12-10), so exactly one WhatsApp message goes out every 6 hours regardless of
+outcome: a single operation's `totalAmtAccepted` at/above `REPO_WATCH_ALERT_THRESHOLD_USD`
+fires "⚠️ FED REPO INJECTION — ELEVATED" ($15B+), bumping to
+"🚨🚨 FED REPO INJECTION — LARGE 🚨🚨" at `REPO_WATCH_LARGE_THRESHOLD_USD` ($30B+);
+otherwise a quiet "✅ Repo Watch — no injections found" with the rolling total for
+context. A failed API fetch sends its own "⚠️ Repo Watch — check failed" message
+rather than going silent, so a dead run is never mistaken for a quiet one.
 
 **Tweakable config** — all in `investments/my-trader/mytrader/config.py`:
 

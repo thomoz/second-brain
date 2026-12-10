@@ -796,12 +796,16 @@ PRICE_CHECK_REPORT_PATH = MY_TRADER_DIR / "price-check-report.md"
 
 # ---------------------------------------------------------------------------
 # Repo Watch -- mytrader/repo_watch.py. Polls the NY Fed's public Repo
-# Operations API every 6 hours (second-brain-mytrader-repowatch.timer),
-# pinging WhatsApp the moment a single Repo (liquidity-adding) operation's
-# totalAmtAccepted clears REPO_WATCH_ALERT_THRESHOLD_USD. Shaun's own request
-# 2026-12-07, triggered by the Nov 27-Dec 1 2026 $98.83B three-day injection
-# (live-confirmed against this same API: $23.15B + $41.67B + $34.01B) -- a
-# daily/weekly cadence would have caught the rally too late to act on it.
+# Operations API every 6 hours (second-brain-mytrader-repowatch.timer) and
+# sends exactly one WhatsApp message every run, regardless of outcome (Shaun's
+# explicit request 2026-12-10 -- positive confirmation the tool fired, not
+# silence-on-nothing-found): "LARGE"/"ELEVATED" when a single Repo
+# (liquidity-adding) operation's totalAmtAccepted clears
+# REPO_WATCH_ALERT_THRESHOLD_USD, otherwise a quiet "no injections found".
+# Built 2026-12-07, triggered by the Nov 27-Dec 1 2026 $98.83B three-day
+# injection (live-confirmed against this same API: $23.15B + $41.67B +
+# $34.01B) -- a daily/weekly cadence would have caught the rally too late to
+# act on it.
 #
 # Injections only -- Reverse Repo (liquidity-draining) operations are
 # deliberately out of scope per Shaun's explicit "just injections" (2026-12-07).
