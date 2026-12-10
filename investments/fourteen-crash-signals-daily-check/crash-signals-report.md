@@ -50,18 +50,18 @@ Dynamically recomputed every run from currently-rising GICS sectors + S&P 500 me
 | 4 | Capex outruns cash flow (ABBV) | ok | ABBV: Free Cash Flow $+17.8B, Capital Expenditure $1.2B (period ending 2025-12-31) |
 | 4 | Capex outruns cash flow (COST) | ok | COST: Free Cash Flow $+9.4B, Capital Expenditure $6.4B (period ending 2026-08-31) |
 | 5 | Margin debt YoY growth | ok | Margin debt $1.45T as of 2026-10-01, +22.4% YoY vs 2025-10-01 |
-| 6 | Record IPO/equity issuance | ok | S-1 (intent to register): 142 filing(s) in the trailing 30d vs 229 in the same window a year ago (0.62x); 424B4 (priced IPO): 27 filing(s) in the trailing 30d vs 45 in the same window a year ago (0.60x) |
-| 7 | Retail piles into leverage | ok | Equity put/call ratio 0.61 (z=0.06 vs trailing 88d mean 0.61) -- options positioning proxy, not the video's ETF/fund-flow mechanism |
+| 6 | Record IPO/equity issuance | ok | S-1 (intent to register): 138 filing(s) in the trailing 30d vs 242 in the same window a year ago (0.57x); 424B4 (priced IPO): 28 filing(s) in the trailing 30d vs 48 in the same window a year ago (0.58x) |
+| 7 | Retail piles into leverage | ok | Equity put/call ratio 0.61 (z=0.07 vs trailing 88d mean 0.60) -- options positioning proxy, not the video's ETF/fund-flow mechanism |
 | 8 | Insider selling (GOOGL) | flag | GOOGL: $91,072,761 sold vs $0 bought, trailing 365 days |
 | 8 | Insider selling (AMZN) | flag | AMZN: $449,783,666 sold vs $0 bought, trailing 365 days |
-| 8 | Insider selling (META) | flag | META: $271,494,819 sold vs $0 bought, trailing 365 days |
+| 8 | Insider selling (META) | flag | META: $272,430,831 sold vs $0 bought, trailing 365 days |
 | 8 | Insider selling (TSLA) | flag | TSLA: $87,574,576 sold vs $0 bought, trailing 365 days |
 | 8 | Insider selling (LLY) | flag | LLY: $15,798,026 sold vs $0 bought, trailing 365 days |
 | 8 | Insider selling (WMT) | flag | WMT: $2,533,597,967 sold vs $0 bought, trailing 365 days |
 | 8 | Insider selling (JNJ) | flag | JNJ: $154,384,808 sold vs $0 bought, trailing 365 days |
 | 8 | Insider selling (ABBV) | flag | ABBV: $30,847,936 sold vs $0 bought, trailing 365 days |
 | 8 | Insider selling (COST) | flag | COST: $13,466,818 sold vs $0 bought, trailing 365 days |
-| 9 | The Super Bowl signal | unknown | Next Super Bowl is 2027-02-14 (67 day(s) away) -- ad-share content is not automatable, nothing to check yet |
+| 9 | The Super Bowl signal | unknown | Next Super Bowl is 2027-02-14 (66 day(s) away) -- ad-share content is not automatable, nothing to check yet |
 | 10 | Most-valuable-company milestone | flag | GOOGL is the largest company in the current hot-sector watchlist ($3.47T, most recently crossed the $3.0T rung) |
 | 11 | Regulators sound the alarm | ok | No new matching regulator statements this run. |
 | 12 | Credit turns in the hot sector while broad market stays calm (AMZN) | unknown | AMZN: bond CUSIP 023135EA0 found, but no live or manually-entered yield reading available -- run `record-bond-yield AMZN <yield_pct>` |
