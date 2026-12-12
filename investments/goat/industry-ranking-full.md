@@ -2,7 +2,7 @@
 
 Advisor notes only; no trade action is ever suggested here (see SOUL.md). Sourced from Finviz's own Groups performance view (finviz.com/groups.ashx?g=industry&v=140), covering all 144 Finviz industries -- not just the 39 with a dedicated, currently-trading ETF (see industry-ranking.md for that narrower, breakout-gated report). This is a pure informational ranking: no breakout signal, no candidate staging, no WhatsApp alert. Ranked throughout by Perf Week -- the nearest-term read on where money is moving into/out of an industry right now, not a longer trend (see industry-ranking.md for that).
 
-## Run: 2026-12-12
+## Run: 2026-12-13
 
 ## Top 10 Rising (by Perf Week)
 | Rank | Industry | Perf Week | Perf Month | Perf Quarter | Perf Half | Perf Year | Perf YTD |
@@ -135,7 +135,7 @@ All 144/144 industries, ranked by Perf Week.
 | 96 | Electronics & Computer Distribution | -4.58% | -9.68% | -14.81% | -14.77% | +46.03% | +53.02% |
 | 97 | Lumber & Wood Production | -4.70% | -4.95% | -1.80% | -5.68% | -0.92% | +1.56% |
 | 98 | Gold | -4.72% | -7.22% | -15.35% | -0.34% | -1.45% | -5.28% |
-| 99 | Banks - Regional | -4.75% | -9.15% | -12.36% | -7.97% | -4.46% | -4.48% |
+| 99 | Banks - Regional | -4.75% | -9.15% | -12.35% | -7.96% | -4.45% | -4.47% |
 | 100 | Health Information Services | -4.82% | -13.59% | +1.32% | +34.24% | +10.77% | +14.89% |
 | 101 | Utilities - Regulated Gas | -4.82% | -7.49% | +0.57% | -4.89% | +0.25% | +0.25% |
 | 102 | Insurance - Property & Casualty | -4.85% | -4.80% | +0.93% | +10.32% | +12.04% | +8.26% |
@@ -183,34 +183,13 @@ All 144/144 industries, ranked by Perf Week.
 | 144 | Department Stores | -12.62% | -20.04% | -14.51% | -16.56% | -22.07% | -12.97% |
 
 ### Rotation Flow
-1 newly rising, 4 newly falling since the prior snapshot (57 still rising, 82 still falling unchanged).
+0 newly rising, 0 newly falling since the prior snapshot (58 still rising, 86 still falling unchanged).
 
-| Ticker | Label | From | To |
-|--------|-------|------|----|
-| Leisure | Leisure | Falling | Rising |
-| Oil & Gas Midstream | Oil & Gas Midstream | Rising | Falling |
-| Gold | Gold | Rising | Falling |
-| Tobacco | Tobacco | Rising | Falling |
-| Oil & Gas E&P | Oil & Gas E&P | Rising | Falling |
+No transitions since the prior snapshot.
 
 ### Short-Window Flow (1-Week)
-7 newly rising, 7 newly falling since the prior snapshot (7 still rising, 123 still falling unchanged).
+0 newly rising, 0 newly falling since the prior snapshot (14 still rising, 130 still falling unchanged).
 
-| Ticker | Label | From | To |
-|--------|-------|------|----|
-| Aerospace & Defense | Aerospace & Defense | Falling | Rising |
-| Airlines | Airlines | Falling | Rising |
-| Mortgage Finance | Mortgage Finance | Falling | Rising |
-| Communication Equipment | Communication Equipment | Falling | Rising |
-| REIT - Office | REIT - Office | Falling | Rising |
-| REIT - Mortgage | REIT - Mortgage | Falling | Rising |
-| Shell Companies | Shell Companies | Falling | Rising |
-| Telecom Services | Telecom Services | Rising | Falling |
-| Medical Distribution | Medical Distribution | Rising | Falling |
-| Publishing | Publishing | Rising | Falling |
-| Medical Care Facilities | Medical Care Facilities | Rising | Falling |
-| Specialty Business Services | Specialty Business Services | Rising | Falling |
-| Financial Data & Stock Exchanges | Financial Data & Stock Exchanges | Rising | Falling |
-| Marine Shipping | Marine Shipping | Rising | Falling |
+No transitions since the prior snapshot.
 
-Last auto-generated: 2026-12-12.
+Last auto-generated: 2026-12-13.
