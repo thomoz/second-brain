@@ -2,7 +2,7 @@
 
 What this is: tracks `price-check-list.md` (edit that file directly, or ask Shaun's Second Brain to add/remove a row) -- pings WhatsApp the moment a ticker's price crosses its target in either direction, every time it crosses. Advisor notes only; no trade action is ever suggested here (see SOUL.md).
 
-## Run: 2026-12-12
+## Run: 2026-12-13
 
 | Ticker | Name | Target | Current Price | Side |
 |--------|------|--------|----------------|------|
@@ -13,4 +13,4 @@ What this is: tracks `price-check-list.md` (edit that file directly, or ask Shau
 ### Crossed This Run
 No crossings this run.
 
-Last auto-generated: 2026-12-12.
+Last auto-generated: 2026-12-13.
