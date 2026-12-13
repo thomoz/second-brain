@@ -8,7 +8,7 @@ Scanned 742 ticker(s) across the combined universe.
 
 | Ticker | Company | Exchange | Industry | Signal | Flagged |
 |--------|---------|----------|----------|--------|---------|
-| JETS | U.S. Global Jets ETF | NYSEArca | Airlines | JETS (Airlines): crossed above its 150-day MA 0 trading day(s) ago, now +0.4% above it (MA currently rising) -- DMA breakout discovery signal; survival context: not applicable — fund | 2026-12-12 |
-| CAR.AX | CAR Group | ASX | Internet Content & Information | CAR.AX (Communication Services): crossed above its 150-day MA 10 trading day(s) ago, now +4.5% above it (MA currently rising) -- DMA breakout discovery signal; survival context: debt/equity 57.0 (below flag threshold), N/A — cash generative, gross margin 87.9%, operating margin 38.4%, revenue growth +3.8% YoY, cash-generating | 2026-12-12 |
+| JETS | U.S. Global Jets ETF | NYSEArca | Airlines | JETS (Airlines): crossed above its 150-day MA 0 trading day(s) ago, now +0.4% above it (MA currently rising) -- DMA breakout discovery signal; survival context: not applicable — fund | 2026-12-13 |
+| CAR.AX | CAR Group | ASX | Internet Content & Information | CAR.AX (Communication Services): crossed above its 150-day MA 10 trading day(s) ago, now +4.5% above it (MA currently rising) -- DMA breakout discovery signal; survival context: debt/equity 57.0 (below flag threshold), N/A — cash generative, gross margin 87.9%, operating margin 38.4%, revenue growth +3.8% YoY, cash-generating | 2026-12-13 |
 
-Last auto-generated: 2026-12-13.
+Last auto-generated: 2026-12-14.
