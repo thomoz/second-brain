@@ -208,3 +208,6 @@ Skip drafts for: Newsletters, automated notifications, spam
 
 ## 2026-11-25 Reflection
 - HY OAS history tracking deployed to VPS; daily checks record signals_hyoas_history at 22:05 UTC.
+
+## 2026-12-14 Reflection
+- Outlook junk rules are stored in `.claude/data/outlook_junk_rules.json`.
