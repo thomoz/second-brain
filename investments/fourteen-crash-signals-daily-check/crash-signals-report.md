@@ -4,23 +4,23 @@ What this is: 14 historical market-crash warning markers, checked daily so an ea
 
 Auto-generated daily -- overwritten every run. Advisor notes only; no trade action is ever suggested here (see SOUL.md). Per-marker source: investments/my-trader/14-signals-crash-warning-handoff.md.
 
-## Run: 2026-12-16
+## Run: 2026-12-17
 
 ## Hot Company Watchlist (shared input for markers 1-4, 8, 10-13)
 Dynamically recomputed every run from currently-rising GICS sectors + S&P 500 mega-cap constituents -- never hardcoded to a fixed ticker list.
 
 | Rank | Ticker | Sector | Market Cap |
 |------|--------|--------|------------|
-| 1 | AMZN | Consumer Discretionary | $2713B |
-| 2 | TSLA | Consumer Discretionary | $1447B |
-| 3 | LLY | Health Care | $1200B |
-| 4 | WMT | Consumer Staples | $953B |
-| 5 | JNJ | Health Care | $615B |
-| 6 | ABBV | Health Care | $496B |
-| 7 | COST | Consumer Staples | $449B |
+| 1 | AMZN | Consumer Discretionary | $2706B |
+| 2 | TSLA | Consumer Discretionary | $1437B |
+| 3 | LLY | Health Care | $1186B |
+| 4 | WMT | Consumer Staples | $946B |
+| 5 | JNJ | Health Care | $610B |
+| 6 | ABBV | Health Care | $503B |
+| 7 | COST | Consumer Staples | $450B |
 | 8 | KO | Consumer Staples | $401B |
-| 9 | PG | Consumer Staples | $398B |
-| 10 | MRK | Health Care | $335B |
+| 9 | PG | Consumer Staples | $400B |
+| 10 | MRK | Health Care | $331B |
 
 ## Markers
 
@@ -28,6 +28,7 @@ Dynamically recomputed every run from currently-rising GICS sectors + S&P 500 me
 |---|--------|--------|--------|
 | 1 | Record debt issuance, hot sector (AMZN) | ok | AMZN: 6 debt-prospectus filing(s) in the trailing 180d (own 730d average: 4.4/period) -- counts filing events, not dollar principal |
 | 1 | Record debt issuance, hot sector (TSLA) | ok | TSLA: 0 debt-prospectus filing(s) in the trailing 180d (own 730d average: 0.0/period) -- counts filing events, not dollar principal |
+| 1 | Record debt issuance, hot sector (LLY) | ok | LLY: 0 debt-prospectus filing(s) in the trailing 180d (own 730d average: 2.2/period) -- counts filing events, not dollar principal |
 | 1 | Record debt issuance, hot sector (WMT) | flag | WMT: 6 debt-prospectus filing(s) in the trailing 180d (own 730d average: 3.0/period) -- counts filing events, not dollar principal |
 | 1 | Record debt issuance, hot sector (JNJ) | ok | JNJ: 0 debt-prospectus filing(s) in the trailing 180d (own 730d average: 1.5/period) -- counts filing events, not dollar principal |
 | 1 | Record debt issuance, hot sector (ABBV) | ok | ABBV: 3 debt-prospectus filing(s) in the trailing 180d (own 730d average: 2.5/period) -- counts filing events, not dollar principal |
@@ -48,8 +49,8 @@ Dynamically recomputed every run from currently-rising GICS sectors + S&P 500 me
 | 4 | Capex outruns cash flow (PG) | ok | PG: Free Cash Flow $+15.1B, Capital Expenditure $4.4B (period ending 2026-06-30) |
 | 4 | Capex outruns cash flow (MRK) | ok | MRK: Free Cash Flow $+12.4B, Capital Expenditure $4.1B (period ending 2025-12-31) |
 | 5 | Margin debt YoY growth | ok | Margin debt $1.36T as of 2026-11-01, +12.1% YoY vs 2025-11-01 |
-| 6 | Record IPO/equity issuance | ok | S-1 (intent to register): 136 filing(s) in the trailing 30d vs 248 in the same window a year ago (0.55x); 424B4 (priced IPO): 22 filing(s) in the trailing 30d vs 43 in the same window a year ago (0.51x) |
-| 7 | Retail piles into leverage | ok | Equity put/call ratio 0.67 (z=0.84 vs trailing 88d mean 0.60) -- options positioning proxy, not the video's ETF/fund-flow mechanism |
+| 6 | Record IPO/equity issuance | ok | S-1 (intent to register): 142 filing(s) in the trailing 30d vs 261 in the same window a year ago (0.54x); 424B4 (priced IPO): 22 filing(s) in the trailing 30d vs 44 in the same window a year ago (0.50x) |
+| 7 | Retail piles into leverage | ok | Equity put/call ratio 0.66 (z=0.70 vs trailing 88d mean 0.61) -- options positioning proxy, not the video's ETF/fund-flow mechanism |
 | 8 | Insider selling (AMZN) | flag | AMZN: $449,783,666 sold vs $0 bought, trailing 365 days |
 | 8 | Insider selling (TSLA) | flag | TSLA: $61,968,075 sold vs $0 bought, trailing 365 days |
 | 8 | Insider selling (LLY) | flag | LLY: $15,798,026 sold vs $0 bought, trailing 365 days |
@@ -60,12 +61,12 @@ Dynamically recomputed every run from currently-rising GICS sectors + S&P 500 me
 | 8 | Insider selling (KO) | flag | KO: $265,409,298 sold vs $0 bought, trailing 365 days |
 | 8 | Insider selling (PG) | flag | PG: $93,911,490 sold vs $0 bought, trailing 365 days |
 | 8 | Insider selling (MRK) | flag | MRK: $79,289,252 sold vs $0 bought, trailing 365 days |
-| 9 | The Super Bowl signal | unknown | Next Super Bowl is 2027-02-14 (61 day(s) away) -- ad-share content is not automatable, nothing to check yet |
+| 9 | The Super Bowl signal | unknown | Next Super Bowl is 2027-02-14 (60 day(s) away) -- ad-share content is not automatable, nothing to check yet |
 | 10 | Most-valuable-company milestone | flag | AMZN is the largest company in the current hot-sector watchlist ($2.71T, most recently crossed the $2.5T rung) |
-| 11 | Regulators sound the alarm | flag | Bowman, Introductory Remarks (https://www.federalreserve.gov/newsevents/speech/bowman20261215a.htm) |
+| 11 | Regulators sound the alarm | flag | SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election (https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested) |
 | 12 | Credit turns in the hot sector while broad market stays calm (AMZN) | unknown | AMZN: bond CUSIP 023135EA0 found, but no live or manually-entered yield reading available -- run `record-bond-yield AMZN <yield_pct>` |
 | 12 | Credit turns in the hot sector while broad market stays calm (JNJ) | unknown | JNJ: bond CUSIP 478160CY8 found, but no live or manually-entered yield reading available -- run `record-bond-yield JNJ <yield_pct>` |
 | 12 | Credit turns in the hot sector while broad market stays calm (ABBV) | unknown | ABBV: bond CUSIP 00287YDR7 found, but no live or manually-entered yield reading available -- run `record-bond-yield ABBV <yield_pct>` |
 | 12 | Credit turns in the hot sector while broad market stays calm (MRK) | unknown | MRK: bond CUSIP 58933YCD5 found, but no live or manually-entered yield reading available -- run `record-bond-yield MRK <yield_pct>` |
-| 13 | Funding markets start choking | flag | CP-Treasury spread (DCPN3M-DTB3) 0.11pp (z=1.04 vs trailing 365d); corroborating stress index(es) elevated: NFCI=-0.422 (z=2.16) |
-| 14 | High-yield credit spread streak | ok | ICE BofA US HY OAS at 3.85pp (as of 2026-12-14); 7 consecutive day(s) at/above 3.5pp (needs 21 to flag) -- WATCH: within 0.3pp of the flag threshold (WATCH) |
+| 13 | Funding markets start choking | ok | CP-Treasury spread (DCPN3M-DTB3) 0.03pp (z=-0.46 vs trailing 365d) |
+| 14 | High-yield credit spread streak | ok | ICE BofA US HY OAS at 3.91pp (as of 2026-12-15); 8 consecutive day(s) at/above 3.5pp (needs 21 to flag) -- WATCH: within 0.3pp of the flag threshold (WATCH) |
