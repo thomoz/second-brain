@@ -4,7 +4,7 @@ What this is: 14 historical market-crash warning markers, checked daily so an ea
 
 Auto-generated daily -- overwritten every run. Advisor notes only; no trade action is ever suggested here (see SOUL.md). Per-marker source: investments/my-trader/14-signals-crash-warning-handoff.md.
 
-## Run: 2026-12-19
+## Run: 2026-12-20
 
 ## Hot Company Watchlist (shared input for markers 1-4, 8, 10-13)
 Dynamically recomputed every run from currently-rising GICS sectors + S&P 500 mega-cap constituents -- never hardcoded to a fixed ticker list.
@@ -49,21 +49,12 @@ Dynamically recomputed every run from currently-rising GICS sectors + S&P 500 me
 | 4 | Capex outruns cash flow (KO) | ok | KO: Free Cash Flow $+5.3B, Capital Expenditure $2.1B (period ending 2025-12-31) |
 | 4 | Capex outruns cash flow (MRK) | ok | MRK: Free Cash Flow $+12.4B, Capital Expenditure $4.1B (period ending 2025-12-31) |
 | 5 | Margin debt YoY growth | ok | Margin debt $1.36T as of 2026-11-01, +12.1% YoY vs 2025-11-01 |
-| 6 | Record IPO/equity issuance | ok | S-1 (intent to register): 143 filing(s) in the trailing 30d vs 260 in the same window a year ago (0.55x); 424B4 (priced IPO): 23 filing(s) in the trailing 30d vs 49 in the same window a year ago (0.47x) |
-| 7 | Retail piles into leverage | ok | Equity put/call ratio 0.58 (z=-0.35 vs trailing 88d mean 0.61) -- options positioning proxy, not the video's ETF/fund-flow mechanism |
-| 8 | Insider selling (AMZN) | flag | AMZN: $449,783,666 sold vs $0 bought, trailing 365 days |
-| 8 | Insider selling (TSLA) | flag | TSLA: $73,991,121 sold vs $0 bought, trailing 365 days |
-| 8 | Insider selling (LLY) | flag | LLY: $15,798,026 sold vs $0 bought, trailing 365 days |
-| 8 | Insider selling (WMT) | flag | WMT: $2,503,336,156 sold vs $0 bought, trailing 365 days |
-| 8 | Insider selling (JNJ) | flag | JNJ: $154,384,808 sold vs $0 bought, trailing 365 days |
-| 8 | Insider selling (ABBV) | flag | ABBV: $30,847,936 sold vs $0 bought, trailing 365 days |
-| 8 | Insider selling (COST) | flag | COST: $21,624,191 sold vs $0 bought, trailing 365 days |
-| 8 | Insider selling (PG) | flag | PG: $93,911,490 sold vs $0 bought, trailing 365 days |
-| 8 | Insider selling (KO) | flag | KO: $265,409,298 sold vs $0 bought, trailing 365 days |
-| 8 | Insider selling (MRK) | flag | MRK: $79,289,252 sold vs $0 bought, trailing 365 days |
-| 9 | The Super Bowl signal | unknown | Next Super Bowl is 2027-02-14 (58 day(s) away) -- ad-share content is not automatable, nothing to check yet |
+| 6 | Record IPO/equity issuance | ok | S-1 (intent to register): 142 filing(s) in the trailing 30d vs 270 in the same window a year ago (0.53x); 424B4 (priced IPO): 24 filing(s) in the trailing 30d vs 55 in the same window a year ago (0.44x) |
+| 7 | Retail piles into leverage | ok | Equity put/call ratio 0.52 (z=-1.13 vs trailing 88d mean 0.61) -- options positioning proxy, not the video's ETF/fund-flow mechanism |
+| 8 | Insider selling (?) | unknown | OpenInsider fetch failed for both purchases and sales |
+| 9 | The Super Bowl signal | unknown | Next Super Bowl is 2027-02-14 (57 day(s) away) -- ad-share content is not automatable, nothing to check yet |
 | 10 | Most-valuable-company milestone | flag | AMZN is the largest company in the current hot-sector watchlist ($2.86T, most recently crossed the $2.5T rung) |
-| 11 | Regulators sound the alarm | flag | SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings (https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings) |
+| 11 | Regulators sound the alarm | flag | SEC Rescinds Regulation NMS Rules 611 and 610(e) (https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e) |
 | 12 | Credit turns in the hot sector while broad market stays calm (AMZN) | unknown | AMZN: bond CUSIP 023135EA0 found, but no live or manually-entered yield reading available -- run `record-bond-yield AMZN <yield_pct>` |
 | 12 | Credit turns in the hot sector while broad market stays calm (JNJ) | unknown | JNJ: bond CUSIP 478160CY8 found, but no live or manually-entered yield reading available -- run `record-bond-yield JNJ <yield_pct>` |
 | 12 | Credit turns in the hot sector while broad market stays calm (ABBV) | unknown | ABBV: bond CUSIP 00287YDR7 found, but no live or manually-entered yield reading available -- run `record-bond-yield ABBV <yield_pct>` |
