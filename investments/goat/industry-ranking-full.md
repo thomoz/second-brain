@@ -2,7 +2,7 @@
 
 Advisor notes only; no trade action is ever suggested here (see SOUL.md). Sourced from Finviz's own Groups performance view (finviz.com/groups.ashx?g=industry&v=140), covering all 144 Finviz industries -- not just the 39 with a dedicated, currently-trading ETF (see industry-ranking.md for that narrower, breakout-gated report). This is a pure informational ranking: no breakout signal, no candidate staging, no WhatsApp alert. Ranked throughout by Perf Week -- the nearest-term read on where money is moving into/out of an industry right now, not a longer trend (see industry-ranking.md for that).
 
-## Run: 2026-12-19
+## Run: 2026-12-20
 
 ## Top 10 Rising (by Perf Week)
 | Rank | Industry | Perf Week | Perf Month | Perf Quarter | Perf Half | Perf Year | Perf YTD |
@@ -86,7 +86,7 @@ All 144/144 industries, ranked by Perf Week.
 | 47 | Department Stores | +1.83% | -16.03% | -11.70% | -11.11% | -16.84% | -11.38% |
 | 48 | Medical Instruments & Supplies | +1.78% | -1.37% | +7.91% | +15.97% | -4.23% | -4.65% |
 | 49 | Auto & Truck Dealerships | +1.29% | +6.38% | +8.99% | +8.81% | -6.28% | -1.87% |
-| 50 | Drug Manufacturers - Specialty & Generic | +1.23% | -0.30% | +7.48% | +14.12% | +11.90% | +8.89% |
+| 50 | Drug Manufacturers - Specialty & Generic | +1.23% | -0.30% | +7.49% | +14.12% | +11.91% | +8.89% |
 | 51 | Oil & Gas Integrated | +1.14% | -3.50% | -5.57% | +8.85% | +33.00% | +30.25% |
 | 52 | Beverages - Non-Alcoholic | +1.00% | -3.27% | +7.45% | +9.17% | +17.39% | +19.07% |
 | 53 | Medical Devices | +0.99% | -1.63% | +5.82% | +14.09% | -12.05% | -11.74% |
@@ -134,14 +134,14 @@ All 144/144 industries, ranked by Perf Week.
 | 95 | Entertainment | -0.78% | +5.03% | +0.37% | +3.22% | -11.61% | -12.20% |
 | 96 | Specialty Business Services | -0.79% | +1.00% | +10.96% | +16.96% | -1.27% | -1.11% |
 | 97 | Banks - Regional | -0.80% | -6.59% | -11.50% | -9.18% | -4.91% | -5.23% |
-| 98 | Financial Data & Stock Exchanges | -0.84% | +0.75% | +7.72% | +18.67% | +0.86% | +0.15% |
-| 99 | Tools & Accessories | -0.85% | -2.78% | +0.46% | -9.25% | +13.07% | +13.02% |
+| 98 | Financial Data & Stock Exchanges | -0.85% | +0.74% | +7.71% | +18.66% | +0.85% | +0.14% |
+| 99 | Tools & Accessories | -0.85% | -2.77% | +0.46% | -9.26% | +13.06% | +13.02% |
 | 100 | Restaurants | -0.86% | +0.56% | +12.92% | +6.66% | +1.25% | +3.88% |
 | 101 | Copper | -0.89% | -1.68% | -27.75% | -24.24% | +5.76% | +1.67% |
 | 102 | Information Technology Services | -0.96% | +7.32% | +10.49% | +15.43% | -18.24% | -16.95% |
 | 103 | Real Estate - Diversified | -0.99% | -9.23% | +2.80% | +1.72% | -2.28% | +0.37% |
 | 104 | Industrial Distribution | -1.00% | -2.71% | +3.98% | -1.08% | +11.25% | +14.12% |
-| 105 | Other Industrial Metals & Mining | -1.07% | +2.36% | -21.13% | -24.09% | +2.58% | +0.29% |
+| 105 | Other Industrial Metals & Mining | -1.06% | +2.34% | -21.18% | -24.14% | +2.52% | +0.23% |
 | 106 | Medical Distribution | -1.19% | -1.73% | +16.23% | +31.69% | +22.51% | +21.29% |
 | 107 | Pharmaceutical Retailers | -1.25% | -11.18% | -24.24% | -19.98% | -47.87% | -45.96% |
 | 108 | REIT - Diversified | -1.27% | -2.36% | -3.93% | -11.02% | -10.25% | -9.09% |
@@ -183,56 +183,13 @@ All 144/144 industries, ranked by Perf Week.
 | 144 | Residential Construction | -9.15% | -11.50% | -9.12% | -16.37% | -19.97% | -15.97% |
 
 ### Rotation Flow
-6 newly rising, 0 newly falling since the prior snapshot (52 still rising, 86 still falling unchanged).
+0 newly rising, 0 newly falling since the prior snapshot (58 still rising, 86 still falling unchanged).
 
-| Ticker | Label | From | To |
-|--------|-------|------|----|
-| Telecom Services | Telecom Services | Falling | Rising |
-| Mortgage Finance | Mortgage Finance | Falling | Rising |
-| Entertainment | Entertainment | Falling | Rising |
-| Travel Services | Travel Services | Falling | Rising |
-| Electronic Gaming & Multimedia | Electronic Gaming & Multimedia | Falling | Rising |
-| Home Improvement Retail | Home Improvement Retail | Falling | Rising |
+No transitions since the prior snapshot.
 
 ### Short-Window Flow (1-Week)
-30 newly rising, 5 newly falling since the prior snapshot (46 still rising, 63 still falling unchanged).
+0 newly rising, 0 newly falling since the prior snapshot (76 still rising, 68 still falling unchanged).
 
-| Ticker | Label | From | To |
-|--------|-------|------|----|
-| Oil & Gas Drilling | Oil & Gas Drilling | Falling | Rising |
-| Oil & Gas Refining & Marketing | Oil & Gas Refining & Marketing | Falling | Rising |
-| Oil & Gas Equipment & Services | Oil & Gas Equipment & Services | Falling | Rising |
-| Oil & Gas Midstream | Oil & Gas Midstream | Falling | Rising |
-| Financial Conglomerates | Financial Conglomerates | Falling | Rising |
-| Steel | Steel | Falling | Rising |
-| Thermal Coal | Thermal Coal | Falling | Rising |
-| Staffing & Employment Services | Staffing & Employment Services | Falling | Rising |
-| Broadcasting | Broadcasting | Falling | Rising |
-| Marine Shipping | Marine Shipping | Falling | Rising |
-| Department Stores | Department Stores | Falling | Rising |
-| Oil & Gas Integrated | Oil & Gas Integrated | Falling | Rising |
-| Beverages - Non-Alcoholic | Beverages - Non-Alcoholic | Falling | Rising |
-| Utilities - Regulated Electric | Utilities - Regulated Electric | Falling | Rising |
-| Healthcare Plans | Healthcare Plans | Falling | Rising |
-| Utilities - Diversified | Utilities - Diversified | Falling | Rising |
-| Agricultural Inputs | Agricultural Inputs | Falling | Rising |
-| Chemicals | Chemicals | Falling | Rising |
-| Grocery Stores | Grocery Stores | Falling | Rising |
-| Asset Management | Asset Management | Falling | Rising |
-| Specialty Retail | Specialty Retail | Falling | Rising |
-| Insurance - Specialty | Insurance - Specialty | Falling | Rising |
-| Oil & Gas E&P | Oil & Gas E&P | Falling | Rising |
-| Insurance - Property & Casualty | Insurance - Property & Casualty | Falling | Rising |
-| Tobacco | Tobacco | Falling | Rising |
-| Insurance - Reinsurance | Insurance - Reinsurance | Falling | Rising |
-| Luxury Goods | Luxury Goods | Falling | Rising |
-| Airports & Air Services | Airports & Air Services | Falling | Rising |
-| Insurance - Life | Insurance - Life | Falling | Rising |
-| Integrated Freight & Logistics | Integrated Freight & Logistics | Falling | Rising |
-| REIT - Residential | REIT - Residential | Rising | Falling |
-| REIT - Office | REIT - Office | Rising | Falling |
-| Publishing | Publishing | Rising | Falling |
-| Tools & Accessories | Tools & Accessories | Rising | Falling |
-| Airlines | Airlines | Rising | Falling |
+No transitions since the prior snapshot.
 
-Last auto-generated: 2026-12-19.
+Last auto-generated: 2026-12-20.
