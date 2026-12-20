@@ -34,6 +34,7 @@ $TIMERS = @(
     "second-brain-mytrader-monitor.timer",
     "second-brain-mytrader-pricecheck.timer",
     "second-brain-mytrader-repowatch.timer",
+    "second-brain-mytrader-balancesheetwatch.timer",
     "second-brain-superinvestor-edgar.timer",
     "second-brain-superinvestor-sast.timer",
     "second-brain-volume-earnings-scan.timer"

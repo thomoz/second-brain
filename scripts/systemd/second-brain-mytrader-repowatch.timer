@@ -1,0 +1,10 @@
+[Unit]
+Description=my-trader Repo Watch Timer
+Requires=second-brain-mytrader-repowatch.service
+
+[Timer]
+OnCalendar=*-*-* 0/6:00:00 UTC
+Persistent=true
+
+[Install]
+WantedBy=timers.target

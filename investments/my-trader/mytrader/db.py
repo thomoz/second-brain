@@ -198,6 +198,16 @@ def init_mytrader_tables(conn: sqlite3.Connection) -> None:
                 amount_accepted   REAL NOT NULL,
                 first_seen_at     TEXT NOT NULL
             );
+            CREATE TABLE IF NOT EXISTS balance_sheet_watch_operations (
+                operation_id        TEXT PRIMARY KEY,
+                security_type       TEXT NOT NULL,
+                operation_type      TEXT NOT NULL,
+                operation_direction TEXT,
+                operation_date      TEXT NOT NULL,
+                settlement_date     TEXT,
+                amount_accepted     REAL NOT NULL,
+                first_seen_at       TEXT NOT NULL
+            );
         """)
     _ensure_watchlist_return_columns(conn)
 
@@ -865,3 +875,85 @@ def get_repo_watch_rolling_total(conn: sqlite3.Connection, window_days: int) -> 
         (window_days,),
     ).fetchone()
     return float(row["total"])
+
+
+# ---------------------------------------------------------------------------
+# Balance Sheet Watch (mytrader/balance_sheet_watch.py) -- accumulates every
+# operation (Treasury + Agency MBS, any operationType) this tool has ever
+# polled from the NY Fed's two public SOMA APIs, not just alert-worthy
+# Outright-purchase ones -- Dollar Roll / Coupon Swap operations are logged
+# here too, for completeness, but operation_direction is nullable because
+# those operation types carry no top-level direction at all (per the handoff).
+# INSERT OR IGNORE by operation_id keyed dedupe (the API's "last N" window
+# overlaps every 6-hourly poll) doubles as the source for the trailing
+# rolling purchase/sale totals shown in both the report and the WhatsApp
+# alert -- always filtered to operation_type LIKE 'Outright%' so a NULL
+# operation_direction (Dollar Roll / Coupon Swap) never matches either the
+# purchases or sales bucket. That's correct, not a bug: those operation types
+# simply never count toward either total.
+
+
+def has_seen_balance_sheet_operation(conn: sqlite3.Connection, operation_id: str) -> bool:
+    return conn.execute(
+        "SELECT 1 FROM balance_sheet_watch_operations WHERE operation_id = ?", (operation_id,)
+    ).fetchone() is not None
+
+
+def insert_balance_sheet_watch_operation(
+    conn: sqlite3.Connection,
+    *,
+    operation_id: str,
+    security_type: str,
+    operation_type: str,
+    operation_direction: str | None,
+    operation_date: str,
+    settlement_date: str | None,
+    amount_accepted: float,
+) -> None:
+    with conn:
+        conn.execute(
+            "INSERT OR IGNORE INTO balance_sheet_watch_operations "
+            "(operation_id, security_type, operation_type, operation_direction, operation_date, "
+            "settlement_date, amount_accepted, first_seen_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
+            (
+                operation_id, security_type, operation_type, operation_direction, operation_date,
+                settlement_date, amount_accepted, _now(),
+            ),
+        )
+
+
+def get_recent_balance_sheet_watch_operations(conn: sqlite3.Connection, limit: int = 15) -> list[sqlite3.Row]:
+    return conn.execute(
+        "SELECT * FROM balance_sheet_watch_operations ORDER BY operation_date DESC, operation_id DESC LIMIT ?",
+        (limit,),
+    ).fetchall()
+
+
+def get_balance_sheet_watch_rolling_totals(conn: sqlite3.Connection, window_days: int) -> dict[str, float]:
+    """Sums outright purchase/sale amounts over the N most recent TRADING days
+    actually present in the table -- not N calendar days back from today, same
+    weekend-gap reasoning as get_repo_watch_rolling_total. Dollar Roll / Coupon
+    Swap rows (operation_direction IS NULL) never match either bucket."""
+    purchases_row = conn.execute(
+        """SELECT COALESCE(SUM(amount_accepted), 0) AS total FROM balance_sheet_watch_operations
+           WHERE operation_type LIKE 'Outright%' AND operation_direction = 'P'
+           AND operation_date >= (
+               SELECT MIN(operation_date) FROM (
+                   SELECT DISTINCT operation_date FROM balance_sheet_watch_operations
+                   ORDER BY operation_date DESC LIMIT ?
+               )
+           )""",
+        (window_days,),
+    ).fetchone()
+    sales_row = conn.execute(
+        """SELECT COALESCE(SUM(amount_accepted), 0) AS total FROM balance_sheet_watch_operations
+           WHERE operation_type LIKE 'Outright%' AND operation_direction = 'S'
+           AND operation_date >= (
+               SELECT MIN(operation_date) FROM (
+                   SELECT DISTINCT operation_date FROM balance_sheet_watch_operations
+                   ORDER BY operation_date DESC LIMIT ?
+               )
+           )""",
+        (window_days,),
+    ).fetchone()
+    return {"purchases": float(purchases_row["total"]), "sales": float(sales_row["total"])}

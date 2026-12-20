@@ -817,3 +817,48 @@ REPO_WATCH_REPORT_PATH = MY_TRADER_DIR / "repo-watch-report.md"
 REPO_WATCH_ALERT_THRESHOLD_USD = 15_000_000_000.0  # single-op accepted amount at/above this triggers a WhatsApp alert
 REPO_WATCH_LARGE_THRESHOLD_USD = 30_000_000_000.0  # bumps the alert to the more urgent "LARGE" tier/emoji
 REPO_WATCH_ROLLING_WINDOW_DAYS = 3  # trailing window shown for context -- matches the 3-day event above
+
+# ---------------------------------------------------------------------------
+# Balance Sheet Watch -- mytrader/balance_sheet_watch.py. Polls the NY Fed's
+# public SOMA Treasury + Agency MBS outright-operation APIs every 6 hours
+# (second-brain-mytrader-balancesheetwatch.timer) for genuine balance-sheet
+# expansion (outright securities purchases -- the real QE/QT signal), as
+# distinct from Repo Watch's short-term repo plumbing above. Same
+# every-run-regardless-of-outcome WhatsApp behavior as Repo Watch (Shaun's
+# explicit answer, 2026-12-20: "Mirror repo notification -- it helps me to
+# know it's still working").
+#
+# Built 2026-12-20. Research finding this same session (live NY Fed API data):
+# the Nov 27-Dec 1 2026 $98.83B event that triggered Repo Watch above was a
+# Repo event, not a SOMA outright operation -- checking the same window on the
+# Treasury SOMA endpoint found no outright purchase/sale at all between
+# 2026-11-20 and 2026-12-05 (nearest ops: $1.76B on 11-18, $3.51B on 11-24,
+# both inside the routine range below). No SOMA-side threshold was breached in
+# that window -- these thresholds are NOT informed by that event the way Repo
+# Watch's are.
+#
+# Live-sampled Treasury outright bill purchases (last ~20 ops, several weeks)
+# cluster $1.7B-$4.2B per operation, roughly every 2-4 days -- the Fed's
+# ongoing reserve-management purchase program, not stimulus-style QE.
+# Live-sampled Agency MBS outright operations are far smaller (tens of
+# millions per op) and were mostly sales (continuing QT) in the sampled
+# window, with no outright purchases observed live.
+#
+# Only operationType starting with "Outright" carries a real net change in
+# SOMA holdings -- Dollar Roll / Coupon Swap are balance-sheet-neutral
+# technical operations, logged for completeness but never counted toward
+# either threshold below. Endpoint response shapes confirmed live:
+# {"treasury": {"auctions": [...]}} / {"ambs": {"auctions": [...]}}.
+# ---------------------------------------------------------------------------
+BALANCE_SHEET_WATCH_TSY_API_URL = "https://markets.newyorkfed.org/api/tsy/all/results/details/last/10.json"
+BALANCE_SHEET_WATCH_AMBS_API_URL = "https://markets.newyorkfed.org/api/ambs/all/results/details/last/10.json"
+BALANCE_SHEET_WATCH_REPORT_PATH = MY_TRADER_DIR / "balance-sheet-watch-report.md"
+BALANCE_SHEET_WATCH_ALERT_THRESHOLD_USD = 6_000_000_000.0  # single outright-purchase op at/above this triggers a WhatsApp alert -- clearly above the observed $1.7-4.2B routine ceiling
+BALANCE_SHEET_WATCH_ROLLING_ALERT_THRESHOLD_USD = 20_000_000_000.0  # trailing rolling outright-purchase total at/above this triggers a WhatsApp alert -- routine run-rate is roughly $7-14B/week given the observed cadence, so $20B+ is a clear step-up
+BALANCE_SHEET_WATCH_ROLLING_WINDOW_DAYS = 7  # deliberately longer than Repo Watch's 3 -- Treasury outright ops are smaller/more frequent than repo ops
+
+# Shared across Repo Watch + Balance Sheet Watch. Changing this alone does NOT
+# change the deployed poll cadence -- run `render-liquidity-timers` then redeploy
+# both .timer files (see scripts/systemd/). Shaun's 2026-12-20 request for one
+# shared frequency knob instead of hand-editing two systemd .timer files.
+LIQUIDITY_TOOLS_POLL_INTERVAL_HOURS = 6

@@ -445,6 +445,52 @@ def cmd_scan_repo_watch(args) -> None:
     )
 
 
+def cmd_balance_sheet_watch_status(args) -> None:
+    """Read-only status view -- shows every SOMA operation this tool has
+    tracked so far plus the trailing rolling purchase/sale totals; run
+    scan-balance-sheet-watch (or wait for the 6-hourly timer) to pull fresh
+    operations."""
+    from . import config, db
+
+    conn = _open_conn()
+    rows = db.get_recent_balance_sheet_watch_operations(conn, limit=15)
+    rolling = db.get_balance_sheet_watch_rolling_totals(conn, config.BALANCE_SHEET_WATCH_ROLLING_WINDOW_DAYS)
+    conn.close()
+    if not rows:
+        print("No Balance Sheet Watch operations tracked yet. Run scan-balance-sheet-watch or wait for the timer.")
+        return
+    print(
+        f"Trailing {config.BALANCE_SHEET_WATCH_ROLLING_WINDOW_DAYS}-day outright totals: "
+        f"${rolling['purchases'] / 1e9:,.2f}B purchases, ${rolling['sales'] / 1e9:,.2f}B sales"
+    )
+    for r in rows:
+        print(
+            f"{r['operation_date']}  {r['security_type']:<4} {r['operation_type']:<30} "
+            f"{r['operation_direction'] or '—':<2} ${r['amount_accepted'] / 1e9:,.2f}B"
+        )
+
+
+def cmd_scan_balance_sheet_watch(args) -> None:
+    from .balance_sheet_watch import notify, run_balance_sheet_watch, write_report
+
+    conn = _open_conn()
+    result = run_balance_sheet_watch(conn)
+    write_report(conn, result)
+    conn.close()
+    notify(result)
+    print(
+        f"Balance sheet watch complete: {len(result['new_alerts'])} new alert-worthy operation(s). "
+        "See investments/my-trader/balance-sheet-watch-report.md"
+    )
+
+
+def cmd_render_liquidity_timers(args) -> None:
+    from .render_liquidity_timers import render_liquidity_timers
+
+    written = render_liquidity_timers()
+    print(f"Regenerated {len(written)} timer file(s).")
+
+
 def cmd_monitor(args) -> None:
     from .monitor import maybe_notify, run_monitor, write_report
 
@@ -571,6 +617,23 @@ def main() -> None:
              "(writes repo-watch-report.md)",
     )
 
+    subparsers.add_parser(
+        "balance-sheet-watch-status",
+        help="List tracked NY Fed SOMA Treasury/MBS outright operations + trailing rolling "
+             "purchase/sale totals (read-only)",
+    )
+    subparsers.add_parser(
+        "scan-balance-sheet-watch",
+        help="Poll the NY Fed SOMA Treasury + Agency MBS APIs, pinging WhatsApp on any new "
+             "outright purchase at/above BALANCE_SHEET_WATCH_ALERT_THRESHOLD_USD or a rolling "
+             "total breach (writes balance-sheet-watch-report.md)",
+    )
+    subparsers.add_parser(
+        "render-liquidity-timers",
+        help="Regenerate both Repo Watch + Balance Sheet Watch systemd .timer files from "
+             "config.LIQUIDITY_TOOLS_POLL_INTERVAL_HOURS",
+    )
+
     p_promote = subparsers.add_parser(
         "promote-candidate", help="Move a pending synced candidate into the real watchlist",
     )
@@ -620,6 +683,9 @@ def main() -> None:
         "scan-price-check": cmd_scan_price_check,
         "repo-watch-status": cmd_repo_watch_status,
         "scan-repo-watch": cmd_scan_repo_watch,
+        "balance-sheet-watch-status": cmd_balance_sheet_watch_status,
+        "scan-balance-sheet-watch": cmd_scan_balance_sheet_watch,
+        "render-liquidity-timers": cmd_render_liquidity_timers,
         "promote-candidate": cmd_promote_candidate,
         "dismiss-candidate": cmd_dismiss_candidate,
         "refresh-watchlist-data": cmd_refresh_watchlist_data,
