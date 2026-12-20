@@ -67,4 +67,4 @@ Filings where the price has fallen since the trade, biggest drop first.
 
 No holdings filings have moved down since their trade yet.
 
-Last auto-generated: 2026-12-21 08:51 AEDT.
+Last auto-generated: 2026-12-21 09:47 AEDT.
