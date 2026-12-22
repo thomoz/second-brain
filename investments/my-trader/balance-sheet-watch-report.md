@@ -2,7 +2,7 @@
 
 What this is: polls the NY Fed's public SOMA Treasury + Agency MBS results APIs every 6 hours for OUTRIGHT purchase/sale operations -- the operations that permanently change the Fed's actual securities holdings (the real QE/QT signal), as distinct from Repo Watch's short-term repo plumbing. Dollar Roll / Coupon Swap operations are balance-sheet-neutral and are logged below but never alert-eligible. Pings WhatsApp the moment a single outright purchase clears $6B, or the trailing 7-day outright purchase total clears $20B. Advisor notes only; no trade action is ever suggested here (see SOUL.md).
 
-## Run: 2026-12-22
+## Run: 2026-12-23
 
 Trailing 7-day outright totals: $19.98B purchases (QE), $0.07B sales (QT)
 
@@ -27,4 +27,4 @@ Trailing 7-day outright totals: $19.98B purchases (QE), $0.07B sales (QT)
 ### New Alerts This Run
 No new alert-worthy operations this run.
 
-Last auto-generated: 2026-12-22.
+Last auto-generated: 2026-12-23.
