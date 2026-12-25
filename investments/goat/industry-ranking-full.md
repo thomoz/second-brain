@@ -2,14 +2,14 @@
 
 Advisor notes only; no trade action is ever suggested here (see SOUL.md). Sourced from Finviz's own Groups performance view (finviz.com/groups.ashx?g=industry&v=140), covering all 144 Finviz industries -- not just the 39 with a dedicated, currently-trading ETF (see industry-ranking.md for that narrower, breakout-gated report). This is a pure informational ranking: no breakout signal, no candidate staging, no WhatsApp alert. Ranked throughout by Perf Week -- the nearest-term read on where money is moving into/out of an industry right now, not a longer trend (see industry-ranking.md for that).
 
-## Run: 2026-12-25
+## Run: 2026-12-26
 
 ## Top 10 Rising (by Perf Week)
 | Rank | Industry | Perf Week | Perf Month | Perf Quarter | Perf Half | Perf Year | Perf YTD |
 |------|----------|--- | --- | --- | --- | --- | ---|
 | 1 | Coking Coal | +11.35% | +11.39% | -3.27% | +2.51% | -10.15% | -9.08% |
-| 2 | Advertising Agencies | +10.19% | +24.84% | +49.64% | +10.03% | -23.99% | -19.38% |
-| 3 | Steel | +7.62% | +8.58% | -1.29% | +5.91% | +35.43% | +36.83% |
+| 2 | Advertising Agencies | +10.20% | +24.84% | +49.65% | +10.02% | -23.96% | -19.35% |
+| 3 | Steel | +7.59% | +8.56% | -1.31% | +5.89% | +35.40% | +36.79% |
 | 4 | Entertainment | +7.23% | +11.88% | +7.55% | +8.88% | -7.03% | -7.06% |
 | 5 | Thermal Coal | +7.00% | +2.17% | -12.98% | -7.79% | -16.43% | -14.75% |
 | 6 | Oil & Gas Equipment & Services | +6.73% | +6.15% | -8.92% | -7.64% | +21.08% | +20.97% |
@@ -30,7 +30,7 @@ Advisor notes only; no trade action is ever suggested here (see SOUL.md). Source
 | 138 | Real Estate - Development | -1.11% | -11.62% | -23.78% | -34.26% | -21.59% | -23.10% |
 | 137 | Pharmaceutical Retailers | -1.09% | -5.03% | -29.17% | -18.86% | -50.97% | -46.02% |
 | 136 | Electronic Components | -0.88% | +10.02% | -17.43% | -26.56% | +10.06% | +12.64% |
-| 135 | Biotechnology | -0.87% | +1.91% | +4.67% | +9.10% | +8.11% | +13.85% |
+| 135 | Biotechnology | -0.87% | +1.91% | +4.67% | +9.11% | +8.09% | +13.82% |
 
 ## Full Ranking
 All 144/144 industries, ranked by Perf Week.
@@ -38,8 +38,8 @@ All 144/144 industries, ranked by Perf Week.
 | Rank | Industry | Perf Week | Perf Month | Perf Quarter | Perf Half | Perf Year | Perf YTD |
 |------|----------|--- | --- | --- | --- | --- | ---|
 | 1 | Coking Coal | +11.35% | +11.39% | -3.27% | +2.51% | -10.15% | -9.08% |
-| 2 | Advertising Agencies | +10.19% | +24.84% | +49.64% | +10.03% | -23.99% | -19.38% |
-| 3 | Steel | +7.62% | +8.58% | -1.29% | +5.91% | +35.43% | +36.83% |
+| 2 | Advertising Agencies | +10.20% | +24.84% | +49.65% | +10.02% | -23.96% | -19.35% |
+| 3 | Steel | +7.59% | +8.56% | -1.31% | +5.89% | +35.40% | +36.79% |
 | 4 | Entertainment | +7.23% | +11.88% | +7.55% | +8.88% | -7.03% | -7.06% |
 | 5 | Thermal Coal | +7.00% | +2.17% | -12.98% | -7.79% | -16.43% | -14.75% |
 | 6 | Oil & Gas Equipment & Services | +6.73% | +6.15% | -8.92% | -7.64% | +21.08% | +20.97% |
@@ -73,7 +73,7 @@ All 144/144 industries, ranked by Perf Week.
 | 34 | Medical Care Facilities | +4.44% | +5.57% | +13.18% | +22.62% | +19.71% | +21.33% |
 | 35 | Oil & Gas Refining & Marketing | +4.31% | +6.48% | -7.68% | +36.67% | +96.01% | +97.77% |
 | 36 | Financial Data & Stock Exchanges | +4.27% | +2.94% | +12.55% | +26.65% | +1.68% | +2.92% |
-| 37 | Aerospace & Defense | +4.24% | +15.88% | +5.35% | -1.93% | +1.90% | +3.98% |
+| 37 | Aerospace & Defense | +4.24% | +15.87% | +5.34% | -1.94% | +1.90% | +3.97% |
 | 38 | Consulting Services | +4.14% | +4.79% | +27.12% | +26.07% | -2.93% | -2.92% |
 | 39 | Farm & Heavy Construction Machinery | +4.14% | +6.48% | -18.27% | -25.60% | +10.46% | +12.06% |
 | 40 | REIT - Residential | +4.12% | +5.05% | +8.54% | -2.86% | +4.59% | +3.26% |
@@ -88,11 +88,11 @@ All 144/144 industries, ranked by Perf Week.
 | 49 | Airlines | +3.93% | +0.93% | -0.24% | -14.20% | -1.45% | -0.32% |
 | 50 | Auto & Truck Dealerships | +3.88% | +11.68% | +12.42% | +11.59% | -3.25% | -0.24% |
 | 51 | Integrated Freight & Logistics | +3.88% | +3.23% | +11.40% | -2.41% | +14.33% | +16.24% |
-| 52 | Real Estate Services | +3.86% | +2.49% | +6.04% | +2.05% | -19.14% | -18.22% |
+| 52 | Real Estate Services | +3.86% | +2.49% | +6.04% | +2.05% | -19.15% | -18.22% |
 | 53 | Insurance - Diversified | +3.77% | +1.14% | +14.03% | +15.30% | +15.08% | +14.72% |
 | 54 | Insurance Brokers | +3.76% | -0.84% | +21.50% | +18.99% | +4.67% | +5.11% |
 | 55 | Medical Instruments & Supplies | +3.74% | -0.15% | +9.20% | +12.96% | -3.75% | -2.07% |
-| 56 | Communication Equipment | +3.73% | +28.88% | +5.56% | +3.32% | +51.54% | +54.58% |
+| 56 | Communication Equipment | +3.73% | +28.88% | +5.54% | +3.30% | +51.53% | +54.57% |
 | 57 | Utilities - Diversified | +3.73% | +5.21% | +5.29% | -10.24% | -3.24% | -3.10% |
 | 58 | Asset Management | +3.71% | -0.40% | -1.76% | +3.99% | -9.53% | -7.93% |
 | 59 | Real Estate - Diversified | +3.66% | -1.05% | +5.08% | +1.74% | +4.37% | +4.01% |
@@ -111,7 +111,7 @@ All 144/144 industries, ranked by Perf Week.
 | 72 | Utilities - Regulated Electric | +2.85% | -0.54% | +10.91% | -5.17% | +6.44% | +6.04% |
 | 73 | Waste Management | +2.85% | -2.27% | +12.62% | +7.76% | +6.96% | +7.76% |
 | 74 | REIT - Industrial | +2.77% | +1.63% | +4.84% | -2.45% | +10.88% | +10.91% |
-| 75 | Specialty Business Services | +2.75% | +2.19% | +13.64% | +15.78% | -0.06% | +1.39% |
+| 75 | Specialty Business Services | +2.76% | +2.20% | +13.65% | +15.77% | -1.40% | -0.03% |
 | 76 | Trucking | +2.75% | +3.57% | +0.05% | -18.94% | +15.11% | +17.19% |
 | 77 | Textile Manufacturing | +2.74% | -2.82% | +1.19% | -16.26% | +18.72% | +20.18% |
 | 78 | Tools & Accessories | +2.71% | +0.97% | +0.15% | -7.95% | +13.66% | +15.62% |
@@ -123,7 +123,7 @@ All 144/144 industries, ranked by Perf Week.
 | 84 | Utilities - Regulated Gas | +2.38% | -3.24% | +6.01% | -5.89% | +1.74% | +2.12% |
 | 85 | Confectioners | +2.35% | -3.86% | +5.54% | +2.98% | +11.46% | +12.07% |
 | 86 | REIT - Diversified | +2.32% | -0.18% | +0.60% | -11.84% | -5.45% | -6.48% |
-| 87 | Food Distribution | +2.26% | +0.27% | +7.88% | +0.84% | +20.97% | +22.07% |
+| 87 | Food Distribution | +2.26% | +0.27% | +7.88% | +0.84% | +20.97% | +22.06% |
 | 88 | Specialty Chemicals | +2.23% | -1.90% | +2.27% | -3.53% | +12.37% | +12.62% |
 | 89 | Agricultural Inputs | +2.17% | -0.67% | -7.32% | -0.68% | +5.31% | +5.70% |
 | 90 | Drug Manufacturers - Specialty & Generic | +2.15% | +1.18% | +10.48% | +12.36% | +9.79% | +10.85% |
@@ -137,8 +137,8 @@ All 144/144 industries, ranked by Perf Week.
 | 98 | Engineering & Construction | +1.96% | +9.47% | -4.23% | -19.27% | +9.97% | +13.11% |
 | 99 | Chemicals | +1.93% | -5.48% | -7.66% | -11.74% | +9.22% | +8.08% |
 | 100 | Capital Markets | +1.89% | +1.80% | -15.77% | -16.45% | -12.64% | -10.37% |
-| 101 | Beverages - Non-Alcoholic | +1.88% | -1.68% | +7.98% | +6.59% | +19.65% | +19.95% |
-| 102 | Travel Services | +1.88% | +2.81% | +10.68% | -2.18% | -9.83% | -7.86% |
+| 101 | Travel Services | +1.88% | +2.81% | +10.68% | -2.18% | -9.83% | -7.86% |
+| 102 | Beverages - Non-Alcoholic | +1.87% | -1.69% | +7.97% | +6.58% | +19.64% | +19.93% |
 | 103 | Building Products & Equipment | +1.83% | +2.19% | -4.01% | -14.46% | +2.00% | +3.04% |
 | 104 | Industrial Distribution | +1.70% | +0.41% | +3.92% | -1.89% | +11.06% | +14.86% |
 | 105 | Security & Protection Services | +1.70% | +3.38% | +13.77% | +19.91% | +17.79% | +18.74% |
@@ -161,17 +161,17 @@ All 144/144 industries, ranked by Perf Week.
 | 122 | Apparel Manufacturing | +0.45% | -8.65% | +6.58% | -8.89% | -3.32% | -1.84% |
 | 123 | Beverages - Brewers | +0.40% | -4.51% | -1.83% | -11.58% | +12.77% | +12.01% |
 | 124 | Electronics & Computer Distribution | +0.29% | +8.50% | -12.80% | -3.59% | +65.49% | +68.17% |
-| 125 | Utilities - Renewable | +0.26% | +20.91% | +12.69% | -13.56% | +6.69% | +7.08% |
+| 125 | Utilities - Renewable | +0.24% | +20.89% | +12.67% | -13.57% | +6.67% | +7.07% |
 | 126 | Furnishings, Fixtures & Appliances | +0.12% | -0.24% | +11.79% | +11.56% | +15.18% | +16.12% |
-| 127 | Shell Companies | +0.09% | +0.39% | +0.42% | +0.77% | +2.41% | +1.54% |
+| 127 | Shell Companies | +0.11% | +0.41% | +0.45% | +0.79% | +2.43% | +1.57% |
 | 128 | Utilities - Regulated Water | +0.03% | +2.07% | +8.25% | +4.56% | +12.17% | +13.36% |
-| 129 | Specialty Retail | -0.11% | -8.49% | +0.48% | -4.98% | -4.15% | -1.68% |
+| 129 | Specialty Retail | -0.11% | -8.49% | +0.49% | -4.97% | -4.15% | -1.68% |
 | 130 | Electrical Equipment & Parts | -0.36% | +14.71% | -23.66% | -31.09% | +17.03% | +21.03% |
 | 131 | Leisure | -0.48% | -3.34% | +10.66% | -5.40% | -3.97% | -2.90% |
 | 132 | Apparel Retail | -0.59% | -7.67% | -2.10% | -10.64% | -10.80% | -9.73% |
 | 133 | Staffing & Employment Services | -0.83% | -9.08% | -9.26% | +5.38% | +17.55% | +16.48% |
 | 134 | Footwear & Accessories | -0.84% | -9.25% | -5.77% | -18.71% | -34.45% | -38.65% |
-| 135 | Biotechnology | -0.87% | +1.91% | +4.67% | +9.10% | +8.11% | +13.85% |
+| 135 | Biotechnology | -0.87% | +1.91% | +4.67% | +9.11% | +8.09% | +13.82% |
 | 136 | Electronic Components | -0.88% | +10.02% | -17.43% | -26.56% | +10.06% | +12.64% |
 | 137 | Pharmaceutical Retailers | -1.09% | -5.03% | -29.17% | -18.86% | -50.97% | -46.02% |
 | 138 | Real Estate - Development | -1.11% | -11.62% | -23.78% | -34.26% | -21.59% | -23.10% |
@@ -183,33 +183,13 @@ All 144/144 industries, ranked by Perf Week.
 | 144 | Semiconductor Equipment & Materials | -7.32% | -2.28% | -31.98% | -41.94% | +15.49% | +16.97% |
 
 ### Rotation Flow
-4 newly rising, 1 newly falling since the prior snapshot (61 still rising, 78 still falling unchanged).
+0 newly rising, 0 newly falling since the prior snapshot (65 still rising, 79 still falling unchanged).
 
-| Ticker | Label | From | To |
-|--------|-------|------|----|
-| Rental & Leasing Services | Rental & Leasing Services | Falling | Rising |
-| Conglomerates | Conglomerates | Falling | Rising |
-| Communication Equipment | Communication Equipment | Falling | Rising |
-| Beverages - Wineries & Distilleries | Beverages - Wineries & Distilleries | Falling | Rising |
-| REIT - Hotel & Motel | REIT - Hotel & Motel | Rising | Falling |
+No transitions since the prior snapshot.
 
 ### Short-Window Flow (1-Week)
-4 newly rising, 9 newly falling since the prior snapshot (124 still rising, 7 still falling unchanged).
+0 newly rising, 0 newly falling since the prior snapshot (128 still rising, 16 still falling unchanged).
 
-| Ticker | Label | From | To |
-|--------|-------|------|----|
-| Mortgage Finance | Mortgage Finance | Falling | Rising |
-| Beverages - Wineries & Distilleries | Beverages - Wineries & Distilleries | Falling | Rising |
-| Beverages - Brewers | Beverages - Brewers | Falling | Rising |
-| Utilities - Regulated Water | Utilities - Regulated Water | Falling | Rising |
-| Specialty Retail | Specialty Retail | Rising | Falling |
-| Electrical Equipment & Parts | Electrical Equipment & Parts | Rising | Falling |
-| Biotechnology | Biotechnology | Rising | Falling |
-| Electronic Components | Electronic Components | Rising | Falling |
-| REIT - Hotel & Motel | REIT - Hotel & Motel | Rising | Falling |
-| Semiconductors | Semiconductors | Rising | Falling |
-| Department Stores | Department Stores | Rising | Falling |
-| Scientific & Technical Instruments | Scientific & Technical Instruments | Rising | Falling |
-| Semiconductor Equipment & Materials | Semiconductor Equipment & Materials | Rising | Falling |
+No transitions since the prior snapshot.
 
-Last auto-generated: 2026-12-25.
+Last auto-generated: 2026-12-26.
