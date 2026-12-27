@@ -30,6 +30,7 @@ Dynamically recomputed every run from currently-rising GICS sectors + S&P 500 me
 | 1 | Record debt issuance, hot sector (GOOG) | ok | GOOG: 10 debt-prospectus filing(s) in the trailing 180d (own 730d average: 11.6/period) -- counts filing events, not dollar principal |
 | 1 | Record debt issuance, hot sector (AMZN) | ok | AMZN: 6 debt-prospectus filing(s) in the trailing 180d (own 730d average: 4.4/period) -- counts filing events, not dollar principal |
 | 1 | Record debt issuance, hot sector (META) | flag | META: 12 debt-prospectus filing(s) in the trailing 180d (own 730d average: 4.4/period) -- counts filing events, not dollar principal |
+| 1 | Record debt issuance, hot sector (TSLA) | ok | TSLA: 0 debt-prospectus filing(s) in the trailing 180d (own 730d average: 0.0/period) -- counts filing events, not dollar principal |
 | 1 | Record debt issuance, hot sector (BRK-B) | ok | BRK-B: 3 debt-prospectus filing(s) in the trailing 180d (own 730d average: 3.0/period) -- counts filing events, not dollar principal |
 | 1 | Record debt issuance, hot sector (LLY) | ok | LLY: 0 debt-prospectus filing(s) in the trailing 180d (own 730d average: 2.2/period) -- counts filing events, not dollar principal |
 | 1 | Record debt issuance, hot sector (WMT) | flag | WMT: 6 debt-prospectus filing(s) in the trailing 180d (own 730d average: 3.0/period) -- counts filing events, not dollar principal |
@@ -50,7 +51,7 @@ Dynamically recomputed every run from currently-rising GICS sectors + S&P 500 me
 | 4 | Capex outruns cash flow (JPM) | ok | JPM: Free Cash Flow $-147.8B, Capital Expenditure $0.0B (period ending 2025-12-31) |
 | 5 | Margin debt YoY growth | ok | Margin debt $1.36T as of 2026-11-01, +12.1% YoY vs 2025-11-01 |
 | 6 | Record IPO/equity issuance | ok | S-1 (intent to register): 131 filing(s) in the trailing 30d vs 256 in the same window a year ago (0.51x); 424B4 (priced IPO): 22 filing(s) in the trailing 30d vs 48 in the same window a year ago (0.46x) |
-| 7 | Retail piles into leverage | flag | Equity put/call ratio 0.44 (z=-2.10 vs trailing 88d mean 0.61) -- options positioning proxy, not the video's ETF/fund-flow mechanism |
+| 7 | Retail piles into leverage | flag | Equity put/call ratio 0.44 (z=-2.04 vs trailing 89d mean 0.60) -- options positioning proxy, not the video's ETF/fund-flow mechanism |
 | 8 | Insider selling (GOOGL) | flag | GOOGL: $80,276,904 sold vs $0 bought, trailing 365 days |
 | 8 | Insider selling (AMZN) | flag | AMZN: $449,783,666 sold vs $0 bought, trailing 365 days |
 | 8 | Insider selling (META) | flag | META: $272,083,151 sold vs $0 bought, trailing 365 days |
