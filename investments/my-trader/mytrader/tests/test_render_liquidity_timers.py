@@ -12,11 +12,13 @@ def test_render_liquidity_timers_writes_both_files_with_configured_interval(monk
 
     written = render_liquidity_timers()
 
-    assert len(written) == 2
+    assert len(written) == 3
     repo_timer = systemd_dir / "second-brain-mytrader-repowatch.timer"
     bsw_timer = systemd_dir / "second-brain-mytrader-balancesheetwatch.timer"
+    lw_timer = systemd_dir / "second-brain-mytrader-liquiditywatch.timer"
     assert repo_timer.exists()
     assert bsw_timer.exists()
+    assert lw_timer.exists()
 
     repo_content = repo_timer.read_text(encoding="utf-8")
     assert "OnCalendar=*-*-* 0/8:00:00 UTC" in repo_content
@@ -27,3 +29,7 @@ def test_render_liquidity_timers_writes_both_files_with_configured_interval(monk
     bsw_content = bsw_timer.read_text(encoding="utf-8")
     assert "OnCalendar=*-*-* 0/8:00:00 UTC" in bsw_content
     assert "Requires=second-brain-mytrader-balancesheetwatch.service" in bsw_content
+
+    lw_content = lw_timer.read_text(encoding="utf-8")
+    assert "OnCalendar=*-*-* 0/8:00:00 UTC" in lw_content
+    assert "Requires=second-brain-mytrader-liquiditywatch.service" in lw_content

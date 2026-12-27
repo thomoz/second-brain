@@ -8,6 +8,9 @@ go ahead and create the structured plan, asking me questions if you need to, for
 
 
 
+
+
+
 ready for execution: 
 
 adds etfs to breakouts:

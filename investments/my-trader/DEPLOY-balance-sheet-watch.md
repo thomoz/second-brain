@@ -56,8 +56,6 @@ updated unit file re-copied and reloaded, not just the repo file changed).
 
 ## Not yet done (explicit follow-ups, not part of this build)
 
-- No TGA (Treasury General Account) tracking — that's the separate "Liquidity Watch"
-  handoff (`investments/tga-reserves-watch-handoff.md`), unbuilt, awaiting its own
-  `/plan-feature` run.
-- No weekly H.4.1 full balance-sheet tracker — discussed as a possible future
-  complement, out of scope here.
+- No TGA (Treasury General Account) or weekly reserve-balance tracking — that's the
+  separate "Liquidity Watch" tool (`mytrader/liquidity_watch.py`), built 2026-12-21,
+  see `DEPLOY-liquidity-watch.md` for its own install block.

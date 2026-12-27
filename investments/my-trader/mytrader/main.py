@@ -484,6 +484,47 @@ def cmd_scan_balance_sheet_watch(args) -> None:
     )
 
 
+def cmd_liquidity_watch_status(args) -> None:
+    """Read-only status view -- shows recent TGA closing balance and reserve
+    balance observations this tool has tracked so far; run
+    scan-liquidity-watch (or wait for the 6-hourly timer) to pull fresh
+    observations."""
+    from . import db
+
+    conn = _open_conn()
+    tga_rows = db.get_recent_liquidity_watch_observations(conn, "tga", limit=15)
+    reserves_rows = db.get_recent_liquidity_watch_observations(conn, "reserves", limit=15)
+    conn.close()
+    if not tga_rows and not reserves_rows:
+        print("No Liquidity Watch observations tracked yet. Run scan-liquidity-watch or wait for the timer.")
+        return
+    print("TGA closing balance (recent):")
+    for r in tga_rows:
+        delta = f"${r['delta_vs_prior_usd'] / 1e9:+,.2f}B" if r["delta_vs_prior_usd"] is not None else "—"
+        print(f"  {r['as_of_date']}  ${r['value_usd'] / 1e9:,.2f}B  {delta}")
+    print("Reserve balance (recent):")
+    for r in reserves_rows:
+        delta = f"${r['delta_vs_prior_usd'] / 1e9:+,.2f}B" if r["delta_vs_prior_usd"] is not None else "—"
+        print(f"  {r['as_of_date']}  ${r['value_usd'] / 1e9:,.2f}B  {delta}")
+
+
+def cmd_scan_liquidity_watch(args) -> None:
+    from .liquidity_watch import notify, run_liquidity_watch, write_report
+
+    conn = _open_conn()
+    result = run_liquidity_watch(conn)
+    write_report(conn, result)
+    conn.close()
+    notified = False
+    if result["should_notify"]:
+        notify(result)
+        notified = True
+    print(
+        f"Liquidity watch complete: new_tga={result['new_tga']}, new_reserves={result['new_reserves']}, "
+        f"WhatsApp sent={notified}. See investments/my-trader/liquidity-watch-report.md"
+    )
+
+
 def cmd_render_liquidity_timers(args) -> None:
     from .render_liquidity_timers import render_liquidity_timers
 
@@ -629,9 +670,20 @@ def main() -> None:
              "total breach (writes balance-sheet-watch-report.md)",
     )
     subparsers.add_parser(
+        "liquidity-watch-status",
+        help="List tracked TGA closing balance + reserve balance observations (read-only)",
+    )
+    subparsers.add_parser(
+        "scan-liquidity-watch",
+        help="Poll the Treasury Fiscal Data API (TGA) + Fed H.4.1 XML (reserves), pinging "
+             "WhatsApp only when a source has new data at/above its alert threshold, new data "
+             "with no threshold breach, or when both sources fail to fetch "
+             "(writes liquidity-watch-report.md)",
+    )
+    subparsers.add_parser(
         "render-liquidity-timers",
-        help="Regenerate both Repo Watch + Balance Sheet Watch systemd .timer files from "
-             "config.LIQUIDITY_TOOLS_POLL_INTERVAL_HOURS",
+        help="Regenerate all three (Repo Watch + Balance Sheet Watch + Liquidity Watch) systemd "
+             ".timer files from config.LIQUIDITY_TOOLS_POLL_INTERVAL_HOURS",
     )
 
     p_promote = subparsers.add_parser(
@@ -685,6 +737,8 @@ def main() -> None:
         "scan-repo-watch": cmd_scan_repo_watch,
         "balance-sheet-watch-status": cmd_balance_sheet_watch_status,
         "scan-balance-sheet-watch": cmd_scan_balance_sheet_watch,
+        "liquidity-watch-status": cmd_liquidity_watch_status,
+        "scan-liquidity-watch": cmd_scan_liquidity_watch,
         "render-liquidity-timers": cmd_render_liquidity_timers,
         "promote-candidate": cmd_promote_candidate,
         "dismiss-candidate": cmd_dismiss_candidate,

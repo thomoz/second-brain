@@ -857,8 +857,58 @@ BALANCE_SHEET_WATCH_ALERT_THRESHOLD_USD = 6_000_000_000.0  # single outright-pur
 BALANCE_SHEET_WATCH_ROLLING_ALERT_THRESHOLD_USD = 20_000_000_000.0  # trailing rolling outright-purchase total at/above this triggers a WhatsApp alert -- routine run-rate is roughly $7-14B/week given the observed cadence, so $20B+ is a clear step-up
 BALANCE_SHEET_WATCH_ROLLING_WINDOW_DAYS = 7  # deliberately longer than Repo Watch's 3 -- Treasury outright ops are smaller/more frequent than repo ops
 
-# Shared across Repo Watch + Balance Sheet Watch. Changing this alone does NOT
-# change the deployed poll cadence -- run `render-liquidity-timers` then redeploy
-# both .timer files (see scripts/systemd/). Shaun's 2026-12-20 request for one
-# shared frequency knob instead of hand-editing two systemd .timer files.
+# ---------------------------------------------------------------------------
+# Liquidity Watch -- mytrader/liquidity_watch.py. Polls two independent public
+# sources every 6 hours (second-brain-mytrader-liquiditywatch.timer) that
+# neither Repo Watch nor Balance Sheet Watch cover: the Treasury General
+# Account (TGA) daily closing balance and the Fed's weekly H.4.1 bank reserve
+# balance. A draining TGA injects liquidity similarly to QE even with zero
+# Fed balance-sheet growth; reserves are the confirming read on whether the
+# system overall is gaining or losing liquidity. Built 2026-12-21.
+#
+# Unlike Repo Watch/Balance Sheet Watch, WhatsApp fires only when a source has
+# genuinely new data to report (TGA updates daily, reserves weekly -- an
+# every-6-hour cadence would otherwise ping about unchanged numbers), with one
+# exception: both sources failing to fetch always notifies (a dead run must
+# never read as a quiet one).
+#
+# TGA: Treasury Fiscal Data API's operating_cash_balance endpoint, filtered to
+# account_type == "Treasury General Account (TGA) Closing Balance". Daily
+# series, ~1-business-day publication lag. Field quirk: open_today_bal carries
+# the day's CLOSING balance despite its name. Live-sampled Sept-Dec 2026 daily
+# drawdowns cluster $10-37B, with three recurring ~$88-90B month-boundary
+# drawdowns (2026-10-01, 2026-10-30, 2026-12-01) -- routine Treasury
+# disbursement activity, not QE-style. Only a drawdown (falling balance) is
+# alert-eligible, matching Repo Watch's injections-only scoping -- a rising
+# TGA is logged for context but never alerts.
+#
+# Reserves: the Fed's weekly H.4.1 release, machine-readable via
+# FRB_h41_xml.zip (no FRED API key needed). The exact series, live-confirmed
+# 2026-12-21 by downloading and parsing the real zip and matching its tail
+# value against the Fed's own published $2,995,713M for the week ended
+# 2026-12-16: SERIES_NAME="RESH4R_XAW_N.WW", COMPONENT="RBFRB",
+# SERIESTYPE="A" ("week average" -- this is the FRED WRESBAL series). A
+# same-COMPONENT sibling series (SERIESTYPE="L", Wednesday point level) exists
+# in the same file and must NOT be used -- its values don't match the live
+# headline number. Alerts on the absolute week-over-week change in EITHER
+# direction (both a rise and a fall are a meaningful confirming signal). Live
+# H.4.1 data for the four weeks ended 2026-11-25 through 2026-12-16 showed
+# changes of -$16.0B, -$58.2B, +$86.9B, +$3.4B -- the +$86.9B week was
+# independently reported as ~96% driven by a TGA drawdown that same week,
+# exactly the kind of move this leg exists to confirm.
+# ---------------------------------------------------------------------------
+TGA_API_URL = "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/dts/operating_cash_balance"
+FED_H41_XML_URL = "https://www.federalreserve.gov/releases/h41/data/FRB_h41_xml.zip"
+LIQUIDITY_WATCH_REPORT_PATH = MY_TRADER_DIR / "liquidity-watch-report.md"
+TGA_DAILY_DRAWDOWN_ALERT_USD = 100_000_000_000.0  # single-day TGA fall at/above this triggers a WhatsApp alert -- clearly above the observed ~$90B recurring monthly-disbursement ceiling (2026-10-01/10-30/12-01)
+RESERVES_WEEKLY_CHANGE_ALERT_USD = 50_000_000_000.0  # week-over-week |change| at/above this triggers a WhatsApp alert -- above the "routine" $20-30B band, below the live-observed $58B/$87B TGA-driven swings so a real TGA-driven week still confirms here
+
+# Shared across Repo Watch, Balance Sheet Watch + Liquidity Watch. Changing
+# this alone does NOT change the deployed poll cadence -- run
+# `render-liquidity-timers` then redeploy all three .timer files (see
+# scripts/systemd/). Shaun's 2026-12-20 request for one shared frequency knob
+# instead of hand-editing multiple systemd .timer files. Liquidity Watch's two
+# sources don't update faster than their own native (daily/weekly) cadence
+# regardless of this value -- it only bounds how often we check, not how often
+# new data actually shows up.
 LIQUIDITY_TOOLS_POLL_INTERVAL_HOURS = 6

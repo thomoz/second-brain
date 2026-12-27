@@ -1,9 +1,10 @@
-"""Regenerates the Repo Watch + Balance Sheet Watch systemd .timer files from
-one shared config value, config.LIQUIDITY_TOOLS_POLL_INTERVAL_HOURS -- so
-Shaun can change both tools' poll cadence by editing one number instead of
-hand-editing two systemd .timer files (his explicit 2026-12-20 request).
-Changing the config value alone does NOT change the deployed cadence -- this
-must be re-run, then both regenerated .timer files committed and redeployed.
+"""Regenerates the Repo Watch + Balance Sheet Watch + Liquidity Watch systemd
+.timer files from one shared config value, config.LIQUIDITY_TOOLS_POLL_INTERVAL_HOURS
+-- so Shaun can change all three tools' poll cadence by editing one number
+instead of hand-editing multiple systemd .timer files (his explicit
+2026-12-20 request). Changing the config value alone does NOT change the
+deployed cadence -- this must be re-run, then all regenerated .timer files
+committed and redeployed.
 
 NOTE: OnCalendar=*-*-* 0/{N}:00:00 UTC is only validated against N values that
 evenly divide 24 (matching the pre-existing pricecheck.timer's proven shape,
@@ -25,6 +26,11 @@ _TIMERS = [
         "second-brain-mytrader-balancesheetwatch",
         "my-trader Balance Sheet Watch Timer",
         "second-brain-mytrader-balancesheetwatch.service",
+    ),
+    (
+        "second-brain-mytrader-liquiditywatch",
+        "my-trader Liquidity Watch Timer",
+        "second-brain-mytrader-liquiditywatch.service",
     ),
 ]
 

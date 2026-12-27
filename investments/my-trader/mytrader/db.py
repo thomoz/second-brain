@@ -208,6 +208,14 @@ def init_mytrader_tables(conn: sqlite3.Connection) -> None:
                 amount_accepted     REAL NOT NULL,
                 first_seen_at       TEXT NOT NULL
             );
+            CREATE TABLE IF NOT EXISTS liquidity_watch_observations (
+                source              TEXT NOT NULL,
+                as_of_date          TEXT NOT NULL,
+                value_usd           REAL NOT NULL,
+                delta_vs_prior_usd  REAL,
+                fetched_at          TEXT NOT NULL,
+                PRIMARY KEY (source, as_of_date)
+            );
         """)
     _ensure_watchlist_return_columns(conn)
 
@@ -957,3 +965,55 @@ def get_balance_sheet_watch_rolling_totals(conn: sqlite3.Connection, window_days
         (window_days,),
     ).fetchone()
     return {"purchases": float(purchases_row["total"]), "sales": float(sales_row["total"])}
+
+
+# ---------------------------------------------------------------------------
+# Liquidity Watch (mytrader/liquidity_watch.py) -- tracks two independent
+# sources (TGA closing balance, weekly reserve balance) with a composite
+# (source, as_of_date) key instead of a single operation_id, since neither
+# source exposes a per-event ID. Each source only ever has one "latest"
+# observation per poll, so dedupe + delta-vs-prior both key off this pair
+# rather than a rolling-window SUM() like Repo Watch/Balance Sheet Watch.
+
+
+def has_seen_liquidity_observation(conn: sqlite3.Connection, source: str, as_of_date: str) -> bool:
+    return conn.execute(
+        "SELECT 1 FROM liquidity_watch_observations WHERE source = ? AND as_of_date = ?",
+        (source, as_of_date),
+    ).fetchone() is not None
+
+
+def get_latest_liquidity_observation(conn: sqlite3.Connection, source: str) -> sqlite3.Row | None:
+    """The single most-recent-prior observation to diff a new one against --
+    must be read BEFORE inserting the new observation for the same source in
+    the same run, or the "prior" row will be the one just inserted and every
+    delta will read as 0.0."""
+    return conn.execute(
+        "SELECT * FROM liquidity_watch_observations WHERE source = ? ORDER BY as_of_date DESC LIMIT 1",
+        (source,),
+    ).fetchone()
+
+
+def insert_liquidity_watch_observation(
+    conn: sqlite3.Connection,
+    *,
+    source: str,
+    as_of_date: str,
+    value_usd: float,
+    delta_vs_prior_usd: float | None,
+) -> None:
+    with conn:
+        conn.execute(
+            "INSERT OR IGNORE INTO liquidity_watch_observations "
+            "(source, as_of_date, value_usd, delta_vs_prior_usd, fetched_at) VALUES (?, ?, ?, ?, ?)",
+            (source, as_of_date, value_usd, delta_vs_prior_usd, _now()),
+        )
+
+
+def get_recent_liquidity_watch_observations(
+    conn: sqlite3.Connection, source: str, limit: int = 15
+) -> list[sqlite3.Row]:
+    return conn.execute(
+        "SELECT * FROM liquidity_watch_observations WHERE source = ? ORDER BY as_of_date DESC LIMIT ?",
+        (source, limit),
+    ).fetchall()
