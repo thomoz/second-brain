@@ -6,9 +6,9 @@ What this is: tracks `price-check-list.md` (edit that file directly, or ask Shau
 
 | Ticker | Name | Target | Current Price | Side |
 |--------|------|--------|----------------|------|
-| AEM | Agnico Eagle Mines (USD) | 160.00 | 169.06 | above |
-| FNV | Franco-Nevada Corporation (USD) | 185.00 | 253.90 | above |
-| ORLY | O'Reilly Automotive | 87.50 | 90.69 | above |
+| AEM | Agnico Eagle Mines (USD) | 160.00 | 169.69 | above |
+| FNV | Franco-Nevada Corporation (USD) | 185.00 | 253.92 | above |
+| ORLY | O'Reilly Automotive | 87.50 | 90.56 | above |
 
 ### Crossed This Run
 No crossings this run.
