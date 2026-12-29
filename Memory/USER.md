@@ -211,3 +211,9 @@ Skip drafts for: Newsletters, automated notifications, spam
 
 ## 2026-12-14 Reflection
 - Outlook junk rules are stored in `.claude/data/outlook_junk_rules.json`.
+
+## 2026-12-29 Reflection
+- Liquidity Watch is live on VPS; its first baseline run sent WhatsApp.
+- Deploy script syncs repo files; systemd units require manual sudo installation and enabling.
+- Liquidity Watch TGA alert threshold: daily drop of at least USD 100B.
+- Liquidity Watch reserves alert threshold: weekly move of at least USD 50B in either direction.
