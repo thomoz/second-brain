@@ -2,15 +2,15 @@
 
 What this is: tracks `price-check-list.md` (edit that file directly, or ask Shaun's Second Brain to add/remove a row) -- pings WhatsApp the moment a ticker's price crosses its target in either direction, every time it crosses. Advisor notes only; no trade action is ever suggested here (see SOUL.md).
 
-## Run: 2026-12-30
+## Run: 2026-12-31
 
 | Ticker | Name | Target | Current Price | Side |
 |--------|------|--------|----------------|------|
-| AEM | Agnico Eagle Mines (USD) | 160.00 | 166.67 | above |
-| FNV | Franco-Nevada Corporation (USD) | 185.00 | 252.98 | above |
-| ORLY | O'Reilly Automotive | 87.50 | 90.84 | above |
+| AEM | Agnico Eagle Mines (USD) | 160.00 | 165.22 | above |
+| FNV | Franco-Nevada Corporation (USD) | 185.00 | 253.37 | above |
+| ORLY | O'Reilly Automotive | 87.50 | 90.22 | above |
 
 ### Crossed This Run
 No crossings this run.
 
-Last auto-generated: 2026-12-30.
+Last auto-generated: 2026-12-31.
