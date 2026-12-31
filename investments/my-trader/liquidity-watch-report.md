@@ -4,7 +4,7 @@ What this is: tracks two public sources neither Repo Watch nor Balance Sheet Wat
 
 ## Run: 2026-12-31
 
-Latest TGA closing balance (2026-12-29): $913.95B -- $-33.62B (draining)
+Latest TGA closing balance (2026-12-29): $913.95B (no new data this run)
 Latest reserve balance (week of 2026-12-23): $2,950.37B (no new data this run)
 
 ### TGA Closing Balance (recent)
