@@ -8,6 +8,7 @@ Trailing 3-day Repo total: $20.50B
 
 | Date | Term | Amount Accepted |
 |------|------|------------------|
+| 2026-12-31 | Overnight | $0.00B |
 | 2026-12-31 | Overnight | $20.50B |
 | 2026-12-30 | Overnight | $0.00B |
 | 2026-12-30 | Overnight | $0.00B |
@@ -22,9 +23,8 @@ Trailing 3-day Repo total: $20.50B
 | 2026-12-22 | Overnight | $0.00B |
 | 2026-12-22 | Overnight | $0.00B |
 | 2026-12-21 | Overnight | $0.00B |
-| 2026-12-21 | Overnight | $0.00B |
 
 ### New Alerts This Run
-- **2026-12-31** (Overnight) -- $20.50B accepted
+No new alert-worthy operations this run.
 
 Last auto-generated: 2027-01-01.
