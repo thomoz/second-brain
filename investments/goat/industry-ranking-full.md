@@ -2,7 +2,7 @@
 
 Advisor notes only; no trade action is ever suggested here (see SOUL.md). Sourced from Finviz's own Groups performance view (finviz.com/groups.ashx?g=industry&v=140), covering all 144 Finviz industries -- not just the 39 with a dedicated, currently-trading ETF (see industry-ranking.md for that narrower, breakout-gated report). This is a pure informational ranking: no breakout signal, no candidate staging, no WhatsApp alert. Ranked throughout by Perf Week -- the nearest-term read on where money is moving into/out of an industry right now, not a longer trend (see industry-ranking.md for that).
 
-## Run: 2027-01-01
+## Run: 2027-01-02
 
 ## Top 10 Rising (by Perf Week)
 | Rank | Industry | Perf Week | Perf Month | Perf Quarter | Perf Half | Perf Year | Perf YTD |
@@ -183,77 +183,13 @@ All 144/144 industries, ranked by Perf Week.
 | 144 | Mortgage Finance | -5.71% | -3.56% | +17.34% | -12.22% | -32.21% | -30.24% |
 
 ### Rotation Flow
-2 newly rising, 7 newly falling since the prior snapshot (55 still rising, 80 still falling unchanged).
+0 newly rising, 0 newly falling since the prior snapshot (57 still rising, 87 still falling unchanged).
 
-| Ticker | Label | From | To |
-|--------|-------|------|----|
-| Electronics & Computer Distribution | Electronics & Computer Distribution | Falling | Rising |
-| Tobacco | Tobacco | Rising | Falling |
-| Publishing | Publishing | Rising | Falling |
-| Grocery Stores | Grocery Stores | Rising | Falling |
-| Auto Manufacturers | Auto Manufacturers | Falling | Rising |
-| Asset Management | Asset Management | Rising | Falling |
-| Real Estate - Diversified | Real Estate - Diversified | Rising | Falling |
-| Gold | Gold | Rising | Falling |
-| Rental & Leasing Services | Rental & Leasing Services | Rising | Falling |
+No transitions since the prior snapshot.
 
 ### Short-Window Flow (1-Week)
-2 newly rising, 51 newly falling since the prior snapshot (26 still rising, 65 still falling unchanged).
+0 newly rising, 0 newly falling since the prior snapshot (28 still rising, 116 still falling unchanged).
 
-| Ticker | Label | From | To |
-|--------|-------|------|----|
-| Copper | Copper | Falling | Rising |
-| Staffing & Employment Services | Staffing & Employment Services | Falling | Rising |
-| Insurance - Life | Insurance - Life | Rising | Falling |
-| Oil & Gas Equipment & Services | Oil & Gas Equipment & Services | Rising | Falling |
-| Discount Stores | Discount Stores | Rising | Falling |
-| Electronic Gaming & Multimedia | Electronic Gaming & Multimedia | Rising | Falling |
-| Drug Manufacturers - General | Drug Manufacturers - General | Rising | Falling |
-| Information Technology Services | Information Technology Services | Rising | Falling |
-| Integrated Freight & Logistics | Integrated Freight & Logistics | Rising | Falling |
-| Resorts & Casinos | Resorts & Casinos | Rising | Falling |
-| Telecom Services | Telecom Services | Rising | Falling |
-| Specialty Business Services | Specialty Business Services | Rising | Falling |
-| Tobacco | Tobacco | Rising | Falling |
-| Diagnostics & Research | Diagnostics & Research | Rising | Falling |
-| Lodging | Lodging | Rising | Falling |
-| Publishing | Publishing | Rising | Falling |
-| Medical Devices | Medical Devices | Rising | Falling |
-| Railroads | Railroads | Rising | Falling |
-| Beverages - Non-Alcoholic | Beverages - Non-Alcoholic | Rising | Falling |
-| Apparel Retail | Apparel Retail | Rising | Falling |
-| Health Information Services | Health Information Services | Rising | Falling |
-| Conglomerates | Conglomerates | Rising | Falling |
-| Auto Parts | Auto Parts | Rising | Falling |
-| Steel | Steel | Rising | Falling |
-| Medical Care Facilities | Medical Care Facilities | Rising | Falling |
-| Financial Conglomerates | Financial Conglomerates | Rising | Falling |
-| REIT - Hotel & Motel | REIT - Hotel & Motel | Rising | Falling |
-| Pollution & Treatment Controls | Pollution & Treatment Controls | Rising | Falling |
-| Business Equipment & Supplies | Business Equipment & Supplies | Rising | Falling |
-| Personal Services | Personal Services | Rising | Falling |
-| Utilities - Regulated Electric | Utilities - Regulated Electric | Rising | Falling |
-| Banks - Diversified | Banks - Diversified | Rising | Falling |
-| Paper & Paper Products | Paper & Paper Products | Rising | Falling |
-| Packaging & Containers | Packaging & Containers | Rising | Falling |
-| Department Stores | Department Stores | Rising | Falling |
-| Food Distribution | Food Distribution | Rising | Falling |
-| Credit Services | Credit Services | Rising | Falling |
-| Software - Application | Software - Application | Rising | Falling |
-| Utilities - Diversified | Utilities - Diversified | Rising | Falling |
-| Aerospace & Defense | Aerospace & Defense | Rising | Falling |
-| REIT - Retail | REIT - Retail | Rising | Falling |
-| Trucking | Trucking | Rising | Falling |
-| Recreational Vehicles | Recreational Vehicles | Rising | Falling |
-| Computer Hardware | Computer Hardware | Rising | Falling |
-| Engineering & Construction | Engineering & Construction | Rising | Falling |
-| REIT - Healthcare Facilities | REIT - Healthcare Facilities | Rising | Falling |
-| Specialty Industrial Machinery | Specialty Industrial Machinery | Rising | Falling |
-| Industrial Distribution | Industrial Distribution | Rising | Falling |
-| Building Materials | Building Materials | Rising | Falling |
-| Airlines | Airlines | Rising | Falling |
-| REIT - Industrial | REIT - Industrial | Rising | Falling |
-| Rental & Leasing Services | Rental & Leasing Services | Rising | Falling |
-| Metal Fabrication | Metal Fabrication | Rising | Falling |
+No transitions since the prior snapshot.
 
-Last auto-generated: 2027-01-01.
+Last auto-generated: 2027-01-02.
